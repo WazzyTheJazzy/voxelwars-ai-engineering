@@ -5,7 +5,25 @@
 589 real captures of the Claude desktop app, from 25 sessions. Start here. The folder has its own
 [index](app-window/README.md), which says how they were taken and what they cover.
 
-Two sets of prompt pages: `prompts/` for VoxelWars and `prompts-studio/` for the games before it. 471 prompts in all.
+Three sets of prompt pages: `prompts/` for VoxelWars, `prompts-studio/` for the games before it, and `prompts-laptop/` for the sessions on my second PC. 526 prompts in all.
+
+## prompts-laptop/
+
+The 55 prompts I typed on my laptop, 22 October to 2 November 2026, numbered L001 to L055 on 6 pages:
+the whole Hype Drop build (L001 to L053) and the start of Hooked After Dark (L054, L055). Exported
+from that PC's saved transcripts on 6 December and rendered the same way as the other pages; the text
+is in [`../docs/context/prompt-log-laptop.md`](../docs/context/prompt-log-laptop.md). The questions
+Claude asked me there, my answers, and the story plan I rejected are in
+[`../other-games/hype-drop/docs/decisions/`](../other-games/hype-drop/docs/decisions/).
+
+| Page | Prompts | Notable |
+|---|---|---|
+| [01](prompts-laptop/laptop-01_2026-10-22_L001-L009.png) | L001 to L009 | Kick-off; "I want to plan everything possible before we start building"; the Meshy budget and the cap of 200 credits |
+| [02](prompts-laptop/laptop-02_2026-10-22_L010-L019.png) | L010 to L019 | Meshy key set up without pasting it into chat; handing the Studio import to computer use |
+| [03](prompts-laptop/laptop-03_2026-10-22_L020-L029.png) | L020 to L029 | "You have a total limit of 1000" credits; production phases inside the credits left |
+| [04](prompts-laptop/laptop-04_2026-10-23_L030-L039.png) | L030 to L039 | Saves; "can I test it?"; asking for cutscenes and picking 11 of the ideas offered |
+| [05](prompts-laptop/laptop-05_2026-10-26_L040-L049.png) | L040 to L049 | More character variety; "We need cutscenes, we need a reason the player is djing. Write a story." |
+| [06](prompts-laptop/laptop-06_2026-10-27_L050-L055.png) | L050 to L055 | Character picks; "No, keep every agent on its current model."; Hooked After Dark handed in |
 
 ## prompts/
 
@@ -57,8 +75,7 @@ S232 on 28 pages. Each is tagged with its game. Rendered the same way as the Vox
 the saved session transcripts; the text is in
 [`../docs/context/prompt-log-studio.md`](../docs/context/prompt-log-studio.md).
 
-Not here: prompts from before 22 September. Their transcripts no longer exist; the app's input history keeps five from the night of 21 September, the first being "Read T-Interactive/docs/prompts/phase1-kickoff.md and execute it." and the last "Studio is open now, run the smoke cycle" (both files are in `docs/context/`). Also not here: prompts from the Hype Drop
-build sessions, which ran on a second PC.
+Not here: prompts from before 22 September. Their transcripts no longer exist; the app's input history keeps five from the night of 21 September, the first being "Read T-Interactive/docs/prompts/phase1-kickoff.md and execute it." and the last "Studio is open now, run the smoke cycle" (both files are in `docs/context/`). The Hype Drop build sessions ran on a second PC; they are in `prompts-laptop/`, below.
 
 | Page | Dates | Prompts | Notable |
 |---|---|---|---|

@@ -13,7 +13,7 @@ failed in a way that changed how the next was built.
 | VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
 | The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public on Roblox), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
-| My prompts | 471, every one shown in [`screenshots/`](screenshots/) |
+| My prompts | 526, every one shown in [`screenshots/`](screenshots/) |
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
 | AI work records | About 1,850 agent reports and gate results across the four games |
 
@@ -378,7 +378,7 @@ I also chose save format v4 against the AI's recommendation of v3, and declined 
 
 **What worked**
 
-- **Standing context over long prompts.** Most of my 471 prompts are short. The context was in
+- **Standing context over long prompts.** Most of my 526 prompts are short. The context was in
   [`CLAUDE.md`](CLAUDE.md), ten agent files with exact report formats, a state file each session
   resumes from, and lesson files the AI kept between sessions.
 - **A handoff prompt written with the AI.** S096 (475 words) opens a new session with exact
@@ -490,7 +490,7 @@ code or write 63,000 lines of tests.
 | [`architecture.md`](architecture.md), [`security.md`](security.md) | Root pointers to the two documents above |
 | [`docs/best-prompts.md`](docs/best-prompts.md) | Twelve prompts quoted in full, with what each shows and what came of it |
 | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) | The five layers of a prompt, real before-and-after prompts, and a map of course practices to evidence |
-| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md) | All 471 prompts as text |
+| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md), [`prompt-log-laptop.md`](docs/context/prompt-log-laptop.md) | All 526 prompts as text |
 | [`docs/context/interaction-log.md`](docs/context/interaction-log.md) | Every prompt with the AI's closing reply |
 | [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) | Nine sample prompts from the orchestrator to its subagents, a list of all 1,281, and a workflow script |
 | [`docs/planning/approved-plans/`](docs/planning/approved-plans/) | The 14 plans in full |
@@ -509,10 +509,11 @@ code or write 63,000 lines of tests.
   paths (`gamemaster/` is Hold Fast; `T-Interactive/games/...` are the others).
 - There are two kinds of prompt image. [`screenshots/app-window/`](screenshots/app-window/) holds real captures
   of the Claude app, for the part of each session the app still displays. `screenshots/prompts/` and
-  `screenshots/prompts-studio/` hold every prompt rendered word for word from the saved transcripts, because the
+  `screenshots/prompts-studio/` and `screenshots/prompts-laptop/` hold every prompt rendered word for word from the saved transcripts, because the
   app no longer loads the early part of the longest sessions. See [`screenshots/README.md`](screenshots/README.md).
-- Prompts from before 22 September, and from the Hype Drop sessions on a second PC, were not
-  recoverable. My words from those survive as quotes in the state files.
+- Prompts from before 22 September were not recoverable. My words from those survive as quotes in the
+  state files. The Hype Drop sessions ran on my laptop; its 55 prompts were exported from that PC on
+  6 December and are L001 to L055 in `screenshots/prompts-laptop/`.
 - [`docs/requirements.md`](docs/requirements.md), the personas and the user stories were written
   at submission from earlier records, and say so.
 - The structure of the agent system is adapted from ClaudeBlox (MIT); see

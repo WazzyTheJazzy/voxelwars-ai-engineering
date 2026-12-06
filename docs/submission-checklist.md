@@ -37,7 +37,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | Requirement | Status | Where |
 |---|---|---|
 | Real screenshots of prompts and interactions | Met for what the app still displays | `screenshots/app-window/` (589 captures, 25 sessions) |
-| Screenshots of all prompts | Met as renders | `screenshots/prompts/` (239), `screenshots/prompts-studio/` (232). See "Gaps" |
+| Screenshots of all prompts | Met as renders | `screenshots/prompts/` (239), `screenshots/prompts-studio/` (232), `screenshots/prompts-laptop/` (55). See "Gaps" |
 | Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
 | Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
 | Iterations: improving prompts | Met | `docs/prompt-engineering.md` section 2 |
@@ -51,7 +51,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 
 | Requirement | Status | Where |
 |---|---|---|
-| Public GitHub repository | **Open** | The repository exists locally. Making it public is my last step |
+| Public GitHub repository | Met | https://github.com/WazzyTheJazzy/voxelwars-ai-engineering |
 | All source code | Met | `src/`, `studio-build/`, `tools/`, `other-games/*/src/` |
 | All required assets | Partly. See "Gaps" | Scripts and build chunks are here; binary art is not |
 | A `/screenshots` folder | Met | `screenshots/`, with an index in `screenshots/README.md` |
@@ -75,7 +75,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 |---|---|---|
 | Real app captures do not reach the start of the longest sessions | The app itself says "Earlier messages aren't shown. This session is too large to load in full" | 589 real captures of everything the app still displays, plus every prompt rendered word for word and timestamped from the app's own saved transcripts |
 | No prompts before 22 September 2026 | The app no longer keeps those transcripts | Five from the input history; the kickoff prompts in `docs/context/`; the decision and session logs in `docs/project-records/` |
-| No prompts from the Hype Drop build | It ran on a second PC | My decisions quoted in `other-games/hype-drop/docs/state.json` |
+| No real app captures of the Hype Drop sessions | They ran on my laptop | Its 55 prompts, exported from the laptop's transcripts, are rendered in `screenshots/prompts-laptop/`; my answers and the plan I rejected are in `other-games/hype-drop/docs/decisions/` |
 | The claude.ai chat that made VoxelWars' first build is not captured | Its share link needs a sign-in | My paste of that chat's own summary is prompt P002a; its 27 scripts were reviewed in `docs/agent-reports/v1/luau-reviewer.md` |
 | Gemini's output is not here | I used it outside these sessions | Prompt S118 says what I used it for |
 | Personas and user stories were not written during the build | The agent system did not ask for them | Written at submission from recorded decisions, and labelled so. Listed as a lesson in README section 5 |

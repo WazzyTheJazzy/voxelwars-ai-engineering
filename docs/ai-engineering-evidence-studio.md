@@ -18,8 +18,8 @@ How to read the citations (paths in this repository):
 | `CLAUDE.md`, `.claude/agents/` | Repository root |
 | "transcript scan 2026-12-06" | Counts of tool calls taken from the saved Claude Code session transcripts on that date |
 
-Two limits. The prompt log ends at S232 (2026-10-28) and has no prompts from the Hype Drop build
-sessions, which ran on a second PC. Reports were sampled, not all read.
+Two limits. The prompt log ends at S232 (2026-10-28). The Hype Drop build sessions ran on a second PC;
+their 55 prompts were added later as L001 to L055 (`context/prompt-log-laptop.md`) and are not analysed in this record. Reports were sampled, not all read.
 
 ---
 

@@ -39,7 +39,15 @@ play session completed. Reports are in [`agent-reports/`](agent-reports/).
 
 ## What is missing here
 
-My prompts for this game. The sessions ran on the second PC and its transcripts are not on this
-one. My decisions survive as quotes in [`docs/state.json`](docs/state.json) (`decisions`), and the
-nine design prompts are S155 to S166 in
+Real app-window captures of these sessions: they ran on my laptop and were not captured there.
+
+My prompts are here. The 53 I typed on the laptop for this game are L001 to L053 in
+[`../../screenshots/prompts-laptop/`](../../screenshots/prompts-laptop/) (text:
+[`../../docs/context/prompt-log-laptop.md`](../../docs/context/prompt-log-laptop.md)), exported from
+that PC's transcripts on 6 December. The nine design prompts typed on the main PC are S155 to S166 in
 [`../../screenshots/prompts-studio/`](../../screenshots/prompts-studio/).
+
+[`docs/decisions/`](docs/decisions/) holds the 11 questions Claude put to me with my answers, and two
+plans for the story mode. I rejected the first: "The story doesn't have any pressure or threat to make
+the player want to actual help the world. If the enemy is friendly that somewhat defeats the purpose."
+Claude rewrote it and I approved the second six minutes later.
