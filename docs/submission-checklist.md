@@ -41,10 +41,11 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
 | Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
 | Iterations: improving prompts | Met | `docs/prompt-engineering.md` section 2 |
+| Clear, purposeful prompts | Met | `docs/best-prompts.md` (twelve in full) |
 | Iterations: dealing with bugs, results | Met | `docs/testing.md` section 10; `docs/ai-engineering-evidence.md` sections 3 to 5 |
 | AI produced useful results | Met | README section 4, "What the AI did well" |
-| AI made mistakes, failed or misled | Met | README section 4 (17 cases); 37 in the two evidence records |
-| I questioned, corrected or rejected AI output | Met | README section 4 (18 prompts); 43 in the two evidence records; `screenshots/decisions/` |
+| AI made mistakes, failed or misled | Met | README section 4 (16 cases); 37 in the two evidence records |
+| I questioned, corrected or rejected AI output | Met | README section 4 (17 prompts); 43 in the two evidence records; `screenshots/decisions/` |
 
 ## 4. What must be submitted
 

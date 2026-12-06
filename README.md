@@ -19,6 +19,22 @@ failed in a way that changed how the next was built.
 
 ![Hub arrival](screenshots/app/hub-look-01-arrival.jpg)
 
+## Grade this in ten minutes
+
+One link per rubric line, each to the strongest single piece of evidence.
+
+| Rubric line | Open this | What you will see |
+|---|---|---|
+| **Prompt Quality** | [`docs/best-prompts.md`](docs/best-prompts.md) | My twelve best prompts in full, what each was doing, what came of it, and three that failed |
+| Prompt Quality, iteration | [`docs/prompt-engineering.md`](docs/prompt-engineering.md), section 2 | A prompt rewritten after a bad result, word for word, and how "continue" became a handoff brief |
+| **Engineering Rigor** | [`docs/testing.md`](docs/testing.md), sections 10 and 11 | Ten defects the tests caught, then where testing failed |
+| Engineering Rigor, security | [`docs/security.md`](docs/security.md), section 4 | What code review found in AI-written code, and what was done about each finding |
+| **AI Orchestration** | [Section 3](#3-ai-models-and-tools-used) below | Every model and tool, what it was for, what shipped, and the evidence for each claim |
+| AI Orchestration, in practice | [`screenshots/delegation/`](screenshots/delegation/) | The prompts the orchestrator wrote for its nine specialist agents |
+| **System Completeness** | [`docs/submission-checklist.md`](docs/submission-checklist.md) | Every assignment line, where it is met, and every gap stated plainly |
+| **Critical Reflection** | [Section 4](#4-ai-engineering-analysis) and [Section 5](#5-engineering-reflection) below | 16 AI failures, 17 times I overruled it, and what I would change |
+| The real thing | [`screenshots/app-window/`](screenshots/app-window/) and [`screenshots/app/`](screenshots/app/) | 589 captures of the actual Claude sessions; the game itself |
+
 ## Where to find each required item
 
 | Requirement | Where |
@@ -37,6 +53,7 @@ failed in a way that changed how the next was built.
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
 | Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
+| My best prompts, in full | [`docs/best-prompts.md`](docs/best-prompts.md) |
 | How prompts were improved; course practices | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) |
 | Test run output | [`docs/test-results/`](docs/test-results/): 967 checks, 0 failures, 2026-12-06 |
 | Application screenshots | [`screenshots/app/`](screenshots/app/); each other game has its own `screenshots/` |
@@ -65,6 +82,21 @@ a saved account that the player spends in a walk-in hub town.
 - A dressing room with 38 hand-modelled hats, capes and outfits, and Class Kits.
 - Phone support: touch controls, bridge assist, a phone layout held to a measured budget.
 - A store: five Gem products and three passes, nothing above about $5, one receipt handler.
+
+**Originality.** VoxelWars is in a crowded genre and I chose it knowing that. The architect agent's
+own originality check came back RISK against the largest Bed Wars game on Roblox, and the blueprint
+records that the risk "follows from Aiden's genre choice". What is taken from the block-game PvP
+genre is mechanics: grid building, beds, bridging, knockback, a hold-to-draw bow. What is mine is
+the answer to the empty-server problem (honest, server-owned bots that fill any seat and obey the
+same rules), the walk-in hub town and account layer, all code, all models, the names and the
+branding. From Release 3 the written rule is "no Minecraft name, logo, textures, mobs, sounds or
+music, and no borrowed upgrade names". Review found two borrowed names after that: one block was
+renamed, and one item name is still in a mode description and is listed as open. One
+early item is not clean: a starter skin and item look came from a reference pack; I was told the
+takedown risk and accepted it, and I would not make that choice again. The other games started
+from references too (my first Hold Fast prompt says "Sea of Thieves clone"), and each time the
+first thing the AI did was check what already existed: two Hype Drop pitches were dropped because
+they were already on Roblox.
 
 **Running it.** VoxelWars is a Roblox place, so it runs inside Roblox, not from a clone of this
 repository. The live build is v806. The experience is still set to private: Roblox restricts new
@@ -456,6 +488,7 @@ code or write 63,000 lines of tests.
 | [`docs/ai-engineering-evidence-studio.md`](docs/ai-engineering-evidence-studio.md) | The cited record for the other games and the studio's history |
 | [`other-games/README.md`](other-games/README.md) | The four other games and what each changed |
 | [`architecture.md`](architecture.md), [`security.md`](security.md) | Root pointers to the two documents above |
+| [`docs/best-prompts.md`](docs/best-prompts.md) | Twelve prompts quoted in full, with what each shows and what came of it |
 | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) | The five layers of a prompt, real before-and-after prompts, and a map of course practices to evidence |
 | [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md) | All 471 prompts as text |
 | [`docs/context/interaction-log.md`](docs/context/interaction-log.md) | Every prompt with the AI's closing reply |
