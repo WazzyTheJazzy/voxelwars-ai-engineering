@@ -13,7 +13,7 @@ failed in a way that changed how the next was built.
 | VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
 | The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public on Roblox), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
-| My prompts | 468, every one shown in [`screenshots/`](screenshots/) |
+| My prompts | 471, every one shown in [`screenshots/`](screenshots/) |
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
 | AI work records | About 1,850 agent reports and gate results across the four games |
 
@@ -33,7 +33,13 @@ failed in a way that changed how the next was built.
 | Security | [`docs/security.md`](docs/security.md) |
 | AI context files | [`CLAUDE.md`](CLAUDE.md), [`.claude/agents/`](.claude/agents/), [`docs/context/`](docs/context/) |
 | Prompt screenshots | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
+| Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
+| Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
+| Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
+| How prompts were improved; course practices | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) |
+| Test run output | [`docs/test-results/`](docs/test-results/): 967 checks, 0 failures, 2026-12-06 |
 | Application screenshots | [`screenshots/app/`](screenshots/app/); each other game has its own `screenshots/` |
+| Requirement-by-requirement checklist | [`docs/submission-checklist.md`](docs/submission-checklist.md) |
 | AI mistakes, corrections, rejections | Section 4 below. Cited records: [VoxelWars](docs/ai-engineering-evidence.md), [the other games](docs/ai-engineering-evidence-studio.md) |
 
 ---
@@ -339,7 +345,7 @@ I also chose save format v4 against the AI's recommendation of v3, and declined 
 
 **What worked**
 
-- **Standing context over long prompts.** Most of my 468 prompts are short. The context was in
+- **Standing context over long prompts.** Most of my 471 prompts are short. The context was in
   [`CLAUDE.md`](CLAUDE.md), ten agent files with exact report formats, a state file each session
   resumes from, and lesson files the AI kept between sessions.
 - **A handoff prompt written with the AI.** S096 (475 words) opens a new session with exact
@@ -448,7 +454,15 @@ code or write 63,000 lines of tests.
 | [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md) | The cited record for VoxelWars |
 | [`docs/ai-engineering-evidence-studio.md`](docs/ai-engineering-evidence-studio.md) | The cited record for the other games and the studio's history |
 | [`other-games/README.md`](other-games/README.md) | The four other games and what each changed |
-| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md) | All 468 prompts as text |
+| [`architecture.md`](architecture.md), [`security.md`](security.md) | Root pointers to the two documents above |
+| [`docs/prompt-engineering.md`](docs/prompt-engineering.md) | The five layers of a prompt, real before-and-after prompts, and a map of course practices to evidence |
+| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md) | All 471 prompts as text |
+| [`docs/context/interaction-log.md`](docs/context/interaction-log.md) | Every prompt with the AI's closing reply |
+| [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) | Nine sample prompts from the orchestrator to its subagents, a list of all 1,281, and a workflow script |
+| [`docs/planning/approved-plans/`](docs/planning/approved-plans/) | The 14 plans in full |
+| [`docs/test-results/`](docs/test-results/) | Output of the test suites, the static gate and the agent-file check |
+| [`docs/project-records/commit-log.txt`](docs/project-records/commit-log.txt) | The 1,179 commit subjects of the original repository |
+| [`docs/submission-checklist.md`](docs/submission-checklist.md) | Each assignment requirement, where it is met, and what could not be recovered |
 | [`docs/agent-reports/`](docs/agent-reports/) | VoxelWars: one report per agent call, plus gate results |
 | [`docs/project-records/`](docs/project-records/) | State file, bug list, studio decision log, session log, the plan for the agent system, research, policies |
 

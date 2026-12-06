@@ -1,0 +1,68 @@
+# node T-Interactive/pipeline/tests/gates.test.mjs
+# run 2026-12-06 in the studio repository at commit 1af14a82 (Node v22.16.0)
+
+bad/ fixture — must detect every known-broken shape
+  PASS  R2 inline purchase handler grants from client (BuyEgg)
+  PASS  R2 indirect purchase handler grants from client (ui_functions)
+  PASS  R3 client-named reward accepted (RewardAfterSpin)
+  PASS  R3 client-named amount accepted (Hatch)
+  PASS  R1 orphan server handler (SecretAdminGrant)
+  PASS  E1 purchases prompted with no ProcessReceipt
+  PASS  E2 permission flag defaults to false
+  PASS  E4 DataStore write without pcall
+  PASS  E5 no rate limiting anywhere
+
+good/ fixture — must be clean of blocking findings
+  PASS  no critical/high findings
+
+remote-audit — remotes named through a call, an alias or a constant
+  PASS  Net.Get("X") on both sides pairs (handlers 1, callers 1)
+  PASS  :WaitForChild("X", 5) server, :FindFirstChild("X", true) client pair
+  PASS  a helper of the same shape, aliased with a cast (Remotes.get("X") :: RemoteFunction) pairs
+  PASS  a file constant (Net.Get(SHOOT_REMOTE)) and a local alias (shootRemote:FireServer) pair
+  PASS  a forward-declared alias assigned in Init, used through a second alias, pairs (multi-line :Connect)
+  PASS  an alias set by an if-expression pairs
+  PASS  a parameter of the same name in an earlier function does not hide the module alias
+  PASS  a cast reference ((call :: RemoteFunction):InvokeServer) pairs
+  PASS  an index by a constant (Remotes[CRATE]) and by a string (Remotes["X"]) pair
+  PASS  old form: Remotes.X / remotes.X on both sides still pairs
+  PASS  old behaviour: an alias the gate cannot follow still pairs by its own name
+  PASS  NEGATIVE: ClassKit_Buy handled, no client caller (a commented call does not count) -> R1 high
+  PASS  NEGATIVE: the R1 points at the handler's own line
+  PASS  NEGATIVE: callers of other names (Shop_Purchased, an alias of Shop_Refund) do not satisfy Shop_Purchase -> R1 high
+  PASS  NEGATIVE: Instance.new("RemoteEvent") is not a remote named RemoteEvent (unresolved, not paired)
+  PASS  NEGATIVE: a run-time name (Net.Get(name)) on the client does not satisfy Index_Claim -> R1 high
+  PASS  NEGATIVE: a run-time name on the server is reported, below the blocking line (R1 medium)
+  PASS  NEGATIVE: R3 runs through Net.Get (a client-named reward with no validation)
+  PASS  NEGATIVE: R3 reads each handler's own function (Gift_Pay), never a later handler's for a named one (Profile_Ready)
+  PASS  control: a run-time-named harness listener is R1 medium without testRoots
+  PASS  testRoots: the same listener under ServerStorage/VoxelTest is skipped and counted
+  PASS  NEGATIVE: testRoots does not skip a run-time-named handler outside the root (R1 medium)
+  PASS  NEGATIVE: testRoots never skips a literal-named handler nobody fires (R1 high still blocks)
+  PASS  NEGATIVE: a folder that only starts with the root's name (VoxelTestEvil) is not inside it
+  PASS  NEGATIVE: empty, ".", "/" and non-string roots exempt nothing
+  PASS  a 40 000-character chain and unbalanced calls scan in under 2 s with no match
+
+schema-guard S3 — the migration check (baseline v1, schema now v2)
+  PASS  [1] = function inside MIGRATIONS -> no S3
+  PASS  [1] = upgradeOne (a named function) inside MIGRATIONS -> no S3
+  PASS  MIGRATIONS[1] = function assigned after the table -> no S3
+  PASS  migrations[1] = ... (case-insensitive, as before) -> no S3
+  PASS  { from = 1, run = f } -> no S3
+  PASS  local function migrate1 -> no S3
+  PASS  local function migrateV1 -> no S3
+  PASS  SLOTS[1] alone (the reviewer's repro) -> S3
+  PASS  list[1] = 5 (an index assignment, not an entry) -> S3
+  PASS  from = 10 for a v1 baseline -> S3
+  PASS  migrate10 for a v1 baseline -> S3
+  PASS  [2] = function (keyed by the new version) -> S3
+  PASS  -- [1] = function in a line comment -> S3
+  PASS  --[[ migrate1 ]] in a block comment -> S3
+  PASS  [1] = 5 inside another table (not MIGRATIONS) -> S3
+  PASS  control: the old regex took SLOTS[1], from = 10 and migrate10 as migrations (the bug)
+  PASS  control: hasMigrationFrom rejects the same three
+  PASS  control: with no baseline there is no S3 at all
+
+ALL GATE TESTS PASSED
+
+# exit code 0

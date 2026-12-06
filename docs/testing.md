@@ -29,15 +29,22 @@ section 3. Config: `project-records/foreman.json`, `selene.toml`, `stylua.toml`.
 
 The gates are tested themselves, in `tools/pipeline/tests/`:
 
-| File | Checks | Proves |
+| File | Checks passed | Proves |
 |---|---|---|
-| `gates.test.mjs` | 54 | Each gate fires on a bad fixture and is quiet on a good one |
-| `mirror.test.mjs` | 24 | The mirror writer refuses a truncated or altered page |
-| `schema-snapshot.test.mjs` | 65 | The save-format baseline |
-| `stage-diff.test.mjs` | 128 | The comparison of a staged version with the mirror |
-| `stage-guard.test.mjs` | 143 | The API key guard refuses every target not allowed |
+| `gates.test.mjs` | 54 of 54 | Each gate fires on a bad fixture and is quiet on a good one |
+| `mirror.test.mjs` | 24 of 24 | The mirror writer refuses a truncated or altered page |
+| `schema-snapshot.test.mjs` | 158 of 158 | The save-format baseline |
+| `stage-diff.test.mjs` | 312 of 312 | The comparison of a staged version with the mirror |
+| `stage-guard.test.mjs` | 419 of 419 | The API key guard refuses every target not allowed |
 
-(Counts are `check(` calls in the source. Run them with `node tools/pipeline/tests/<file>`.)
+**Run on 2026-12-06: 967 checks, 0 failures.** The full output of each run is in
+[`test-results/`](test-results/), with the VoxelWars static gate (`mirror-gate-voxelwars.txt`:
+166 scripts, 0 findings) and the agent-file check (10 of 10 pass).
+
+These runs were made in the studio repository, because three of the five files expect its folder
+layout. From a clone of this repository, `gates.test.mjs` and `stage-guard.test.mjs` run as they
+are (`node tools/pipeline/tests/gates.test.mjs`) and both pass; the other three stop on a missing
+path, not on a failed check.
 
 ## 2. Code review
 

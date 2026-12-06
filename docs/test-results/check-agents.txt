@@ -1,0 +1,18 @@
+# node T-Interactive/tools/check-agents.mjs (studio repository, commit 1af14a82)
+PASS  .claude\agents\computer-player.md (355 lines)
+PASS  .claude\agents\experience-designer.md (283 lines)
+PASS  .claude\agents\luau-notes.md (650 lines)
+PASS  .claude\agents\luau-reviewer.md (401 lines)
+        warning  401 lines (aim under 400)
+PASS  .claude\agents\luau-scripter.md (347 lines)
+PASS  .claude\agents\roblox-architect.md (404 lines)
+        warning  404 lines (aim under 400)
+PASS  .claude\agents\roblox-playtester.md (399 lines)
+PASS  .claude\agents\roblox-publisher.md (448 lines)
+        warning  448 lines (aim under 400)
+PASS  .claude\agents\ui-designer.md (398 lines)
+PASS  .claude\agents\world-builder.md (416 lines)
+        warning  416 lines (aim under 400)
+
+ALL 10 AGENT FILES PASS
+# exit code 0

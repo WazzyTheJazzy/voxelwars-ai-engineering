@@ -1,0 +1,16 @@
+# node T-Interactive/pipeline/foreman.mjs mirror-gate T-Interactive/games/voxelwars (studio repository, commit 1af14a82, 2026-12-06)
+========================================================================
+FOREMAN GATE REPORT
+========================================================================
+  remote-audit     0 finding(s)   {"handlers":29,"callers":57,"purchaseRegions":0,"unresolvedHandlers":1,"unresolvedCallers":1,"namedHandlerFns":14,"testRootSkipped":1}
+  exploit-lint     0 finding(s)   {"files":166}
+  content-lint     0 finding(s)   {"files":166}
+  schema-guard     0 finding(s)   {"version":4,"hash":"b9bec3aff5c16421","previous":{"version":4,"hash":"b9bec3aff5c16421","at":"2026-11-22T16:36:51.244Z","stageVersion":746,"stagedCommit":"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55","commit":"891d9341249ca63c3abbc00e4a9db397571f5e5f","schemaFile":"src-mirror/ServerScriptService/Server/Services/StatsService.luau"}}
+  selene           0 finding(s)   {"exit":0,"findings":0}
+  stylua           0 finding(s)   {"exit":0,"dirty":0}
+
+  totals: clean
+  blocking (critical/high): 0
+
+MIRROR GATE PASSED — 166 mirrored script(s), place "VoxelWars" mirrored 2026-12-01T07:58:55.099Z.
+# exit code 0

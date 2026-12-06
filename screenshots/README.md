@@ -1,10 +1,10 @@
 # Screenshots
 
-Two sets of prompt pages: `prompts/` for VoxelWars and `prompts-studio/` for the games before it. 468 prompts in all.
+Two sets of prompt pages: `prompts/` for VoxelWars and `prompts-studio/` for the games before it. 471 prompts in all.
 
 ## prompts/
 
-All 236 prompts I typed to Claude Code for VoxelWars, in order, numbered P001 to P236, on 25 pages.
+All 239 prompts I typed to Claude Code for VoxelWars, in order: P001 to P236 on 25 pages, and three more (P002a, P010a, P037a) on an addendum page. Those three were sent with image attachments and were missed by the first extraction.
 
 **What these images are.** They are rendered from the saved Claude Code session transcripts (the
 `.jsonl` files the app keeps), word for word, on 2026-12-06. They are not captures of the app
@@ -52,7 +52,7 @@ S232 on 28 pages. Each is tagged with its game. Rendered the same way as the Vox
 the saved session transcripts; the text is in
 [`../docs/context/prompt-log-studio.md`](../docs/context/prompt-log-studio.md).
 
-Not here: prompts from before 22 September (the transcripts no longer exist) and from the Hype Drop
+Not here: prompts from before 22 September. Their transcripts no longer exist; the app's input history keeps five from the night of 21 September, the first being "Read T-Interactive/docs/prompts/phase1-kickoff.md and execute it." and the last "Studio is open now, run the smoke cycle" (both files are in `docs/context/`). Also not here: prompts from the Hype Drop
 build sessions, which ran on a second PC.
 
 | Page | Dates | Prompts | Notable |
@@ -97,17 +97,120 @@ Each game under [`../other-games/`](../other-games/) has its own `screenshots/` 
 | `other-games/hype-drop/screenshots/` | `gameplay/`, `meshy-concepts/` (AI concept sheets for stage gear, the DJ and the crowd), `meshy-images/`, `boards/` |
 | `other-games/hooked-after-dark/screenshots/` | Icon, thumbnails and asset renders |
 
-## planning/
+## interactions/
 
-Planning prompts are in the pages above (P058, P095, P220, P226). This folder holds the pictures
-that plans were approved from.
+54 exchanges: one of my prompts with the reply Claude closed the turn with, and how much work came
+between them (tool calls, subagents launched). These are the prompts that carried direction. Every
+exchange, 473 in all, is in [`../docs/context/interaction-log.md`](../docs/context/interaction-log.md)
+as text. Replies longer than 5,200 characters are cut and say so.
+
+| Exchange | Date | Game | Work between prompt and reply |
+|---|---|---|---|
+| [P001](interactions/exchange-P001_2026-10-28.png) | 2026-10-28 | VoxelWars | 6 tool calls |
+| [P005](interactions/exchange-P005_2026-10-28.png) | 2026-10-28 | VoxelWars | 2 tool calls, 1 subagents |
+| [P012](interactions/exchange-P012_2026-10-29.png) | 2026-10-29 | VoxelWars | 16 tool calls |
+| [P023](interactions/exchange-P023_2026-10-29.png) | 2026-10-29 | VoxelWars | 13 tool calls, 1 subagents |
+| [P027](interactions/exchange-P027_2026-10-30.png) | 2026-10-30 | VoxelWars | 10 tool calls, 1 subagents |
+| [P034](interactions/exchange-P034_2026-11-02.png) | 2026-11-02 | VoxelWars | 172 tool calls, 13 subagents |
+| [P036](interactions/exchange-P036_2026-11-03.png) | 2026-11-03 | VoxelWars | 208 tool calls, 6 subagents |
+| [P039](interactions/exchange-P039_2026-11-04.png) | 2026-11-04 | VoxelWars | 79 tool calls |
+| [P041](interactions/exchange-P041_2026-11-04.png) | 2026-11-04 | VoxelWars | 34 tool calls |
+| [P044](interactions/exchange-P044_2026-11-04.png) | 2026-11-04 | VoxelWars | 84 tool calls |
+| [P051](interactions/exchange-P051_2026-11-05.png) | 2026-11-05 | VoxelWars | 10 tool calls |
+| [P058](interactions/exchange-P058_2026-11-06.png) | 2026-11-06 | VoxelWars | 160 tool calls, 6 subagents |
+| [P061](interactions/exchange-P061_2026-11-07.png) | 2026-11-07 | VoxelWars | 91 tool calls, 4 subagents |
+| [P067](interactions/exchange-P067_2026-11-07.png) | 2026-11-07 | VoxelWars | 68 tool calls, 1 subagents |
+| [P071](interactions/exchange-P071_2026-11-09.png) | 2026-11-09 | VoxelWars | 35 tool calls, 6 subagents |
+| [P089](interactions/exchange-P089_2026-11-10.png) | 2026-11-10 | VoxelWars | 3 tool calls |
+| [P095](interactions/exchange-P095_2026-11-10.png) | 2026-11-10 | VoxelWars | 28 tool calls, 4 subagents |
+| [P097](interactions/exchange-P097_2026-11-10.png) | 2026-11-10 | VoxelWars | 136 tool calls |
+| [P102](interactions/exchange-P102_2026-11-11.png) | 2026-11-11 | VoxelWars | 14 tool calls |
+| [P163](interactions/exchange-P163_2026-11-14.png) | 2026-11-14 | VoxelWars | 65 tool calls, 2 subagents |
+| [P167](interactions/exchange-P167_2026-11-15.png) | 2026-11-15 | VoxelWars | 33 tool calls, 4 subagents |
+| [P210](interactions/exchange-P210_2026-11-22.png) | 2026-11-22 | VoxelWars | 26 tool calls |
+| [P216](interactions/exchange-P216_2026-11-22.png) | 2026-11-22 | VoxelWars | 47 tool calls, 5 subagents |
+| [P220](interactions/exchange-P220_2026-11-23.png) | 2026-11-23 | VoxelWars | 240 tool calls, 10 subagents |
+| [P225](interactions/exchange-P225_2026-11-24.png) | 2026-11-24 | VoxelWars | 21 tool calls, 1 subagents |
+| [P226](interactions/exchange-P226_2026-11-24.png) | 2026-11-24 | VoxelWars | 22 tool calls, 3 subagents |
+| [S004](interactions/exchange-S004_2026-09-23.png) | 2026-09-23 | Hold Fast | 5 tool calls |
+| [S005](interactions/exchange-S005_2026-09-23.png) | 2026-09-23 | Hold Fast | 21 tool calls |
+| [S008](interactions/exchange-S008_2026-09-24.png) | 2026-09-24 | Hold Fast | 59 tool calls |
+| [S019](interactions/exchange-S019_2026-09-25.png) | 2026-09-25 | Hold Fast | 1 tool calls |
+| [S029](interactions/exchange-S029_2026-09-26.png) | 2026-09-26 | Hold Fast | 20 tool calls, 1 subagents |
+| [S031](interactions/exchange-S031_2026-09-26.png) | 2026-09-26 | Hold Fast | 12 tool calls |
+| [S032](interactions/exchange-S032_2026-09-26.png) | 2026-09-26 | Hold Fast | 1 tool calls |
+| [S049](interactions/exchange-S049_2026-09-28.png) | 2026-09-28 | Hold Fast | 9 tool calls |
+| [S084](interactions/exchange-S084_2026-10-09.png) | 2026-10-09 | Hold Fast | 0 tool calls |
+| [S088](interactions/exchange-S088_2026-10-11.png) | 2026-10-11 | Heavyweight Harvest | 80 tool calls, 5 subagents |
+| [S095](interactions/exchange-S095_2026-10-11.png) | 2026-10-11 | Heavyweight Harvest | 23 tool calls |
+| [S096](interactions/exchange-S096_2026-10-11.png) | 2026-10-11 | Heavyweight Harvest | 1080 tool calls, 33 subagents |
+| [S100](interactions/exchange-S100_2026-10-13.png) | 2026-10-13 | Heavyweight Harvest | 876 tool calls, 22 subagents |
+| [S101](interactions/exchange-S101_2026-10-15.png) | 2026-10-15 | Heavyweight Harvest | 82 tool calls, 2 subagents |
+| [S107](interactions/exchange-S107_2026-10-15.png) | 2026-10-15 | Studio HQ | 21 tool calls |
+| [S108](interactions/exchange-S108_2026-10-15.png) | 2026-10-15 | Studio HQ | 6 tool calls |
+| [S118](interactions/exchange-S118_2026-10-17.png) | 2026-10-17 | Heavyweight Harvest | 490 tool calls, 8 subagents |
+| [S136](interactions/exchange-S136_2026-10-18.png) | 2026-10-18 | Heavyweight Harvest | 9 tool calls, 1 subagents |
+| [S145](interactions/exchange-S145_2026-10-20.png) | 2026-10-20 | Heavyweight Harvest | 27 tool calls, 2 subagents |
+| [S153](interactions/exchange-S153_2026-10-21.png) | 2026-10-21 | Heavyweight Harvest | 24 tool calls |
+| [S159](interactions/exchange-S159_2026-10-21.png) | 2026-10-21 | Hype Drop | 8 tool calls |
+| [S166](interactions/exchange-S166_2026-10-21.png) | 2026-10-21 | Hype Drop | 11 tool calls, 1 subagents |
+| [S173](interactions/exchange-S173_2026-10-22.png) | 2026-10-22 | Heavyweight Harvest | 9 tool calls, 4 subagents |
+| [S208](interactions/exchange-S208_2026-10-24.png) | 2026-10-24 | Heavyweight Harvest | 19 tool calls, 3 subagents |
+| [S219](interactions/exchange-S219_2026-10-26.png) | 2026-10-26 | Heavyweight Harvest | 18 tool calls |
+| [S222](interactions/exchange-S222_2026-10-26.png) | 2026-10-26 | Studio research | 18 tool calls |
+| [S223](interactions/exchange-S223_2026-10-26.png) | 2026-10-26 | Studio research | 2 tool calls |
+| [S228](interactions/exchange-S228_2026-10-26.png) | 2026-10-26 | Heavyweight Harvest | 12 tool calls |
+
+## decisions/
+
+78 sets of questions Claude put to me with options and a recommendation, and what I chose, D001 to
+D078 on 17 pages. This is where much of my direction went: I often overruled the
+recommended option. These answers are not in the prompt pages, because they were clicked or typed
+into a question card, not sent as a chat message.
+
+## planning/
 
 | Files | What |
 |---|---|
+| [`plan-01_2026-09-25_hold-fast-top-30-voxel-assets-to-add.png`](planning/plan-01_2026-09-25_hold-fast-top-30-voxel-assets-to-add.png) | Hold Fast: top 30 voxel assets to add |
+| [`plan-02_2026-09-28_plan-expand-hold-fast-s-content-roadmap.png`](planning/plan-02_2026-09-28_plan-expand-hold-fast-s-content-roadmap.png) | Plan: expand Hold Fast's content roadmap |
+| [`plan-03_2026-10-06_cycle-16-plan-hold-fast-m5b2-party-routing-dark-on-live-serv.png`](planning/plan-03_2026-10-06_cycle-16-plan-hold-fast-m5b2-party-routing-dark-on-live-serv.png) | Cycle 16 plan: Hold Fast M5b2 Party routing (dark on live servers) |
+| [`plan-04_2026-10-11_one-shot-game-giant-pumpkin-build-it-and-make-it-public-in-o.png`](planning/plan-04_2026-10-11_one-shot-game-giant-pumpkin-build-it-and-make-it-public-in-o.png) | One-shot game "Giant Pumpkin": build it and make it Public in one session |
+| [`plan-05_2026-10-29_voxelwars-hub-meta-systems-assets-and-ui.png`](planning/plan-05_2026-10-29_voxelwars-hub-meta-systems-assets-and-ui.png) | VoxelWars hub, meta systems, assets and UI (revision 2 of 2 I was shown) |
+| [`plan-06_2026-11-03_voxelwars-cartoon-ui-and-reward-moments.png`](planning/plan-06_2026-11-03_voxelwars-cartoon-ui-and-reward-moments.png) | VoxelWars: cartoon UI and reward moments (revision 2 of 2 I was shown) |
+| [`plan-07_2026-11-04_voxelwars-play-fixes-training-arena-and-the-quality-round.png`](planning/plan-07_2026-11-04_voxelwars-play-fixes-training-arena-and-the-quality-round.png) | VoxelWars: play fixes, Training arena, and the quality round |
+| [`plan-08_2026-11-05_voxelwars-slice-5-the-autumn-dusk-hub-up-to-the-look-check-g.png`](planning/plan-08_2026-11-05_voxelwars-slice-5-the-autumn-dusk-hub-up-to-the-look-check-g.png) | VoxelWars Slice 5: the autumn dusk hub, up to the look check (Gate B) (revision 2 of 2 I was shown) |
+| [`plan-09_2026-11-06_voxelwars-hub-v3-a-town-twice-as-wide-with-walk-in-buildings.png`](planning/plan-09_2026-11-06_voxelwars-hub-v3-a-town-twice-as-wide-with-walk-in-buildings.png) | VoxelWars hub v3: a town twice as wide, with walk-in buildings |
+| [`plan-10_2026-11-07_voxelwars-slices-6-and-7-together-match-maps-blender-class-g.png`](planning/plan-10_2026-11-07_voxelwars-slices-6-and-7-together-match-maps-blender-class-g.png) | VoxelWars: Slices 6 and 7 together (match maps + Blender class gear), as ultracode workflows (revision 4 of 4 I was shown) |
+| [`plan-11_2026-11-09_voxelwars-bots-fix-blender-items-and-cosmetics-16-monetizati.png`](planning/plan-11_2026-11-09_voxelwars-bots-fix-blender-items-and-cosmetics-16-monetizati.png) | VoxelWars: bots fix, Blender items and cosmetics, 16+ monetization |
+| [`plan-12_2026-11-10_voxelwars-touch-combat-bed-wars-bridging-crouch-fix-dressing.png`](planning/plan-12_2026-11-10_voxelwars-touch-combat-bed-wars-bridging-crouch-fix-dressing.png) | VoxelWars: touch combat, Bed Wars bridging, crouch fix, dressing room and the full cosmetics revamp (revision 3 of 3 I was shown) |
+| [`plan-13_2026-11-23_voxelwars-release-3-block-game-physics-and-what-makes-each-m.png`](planning/plan-13_2026-11-23_voxelwars-release-3-block-game-physics-and-what-makes-each-m.png) | VoxelWars Release 3: block-game physics, and what makes each mode fun (revision 6 of 6 I was shown) |
+| [`plan-14_2026-11-24_voxelwars-release-4-50-player-servers-no-one-left-waiting-ma.png`](planning/plan-14_2026-11-24_voxelwars-release-4-50-player-servers-no-one-left-waiting-ma.png) | VoxelWars Release 4: 50-player servers, no one left waiting, maps fitted to the new movement (revision 3 of 3 I was shown) |
 | `HubIsland.png`, `ClassesHall.png`, `ShopStall.png`, `CrateStage.png`, `Leaderboard.png`, `AutumnCorner.png`, `Textured_*.png` | Renders from the first hub direction board, made before anything was built |
 | `arena-look-*.png` | The look approved for each arena's decor |
 
-The written plans are in [`../docs/planning/`](../docs/planning/).
+Each plan was written by Claude in plan mode from my request and approved by me before any build.
+The images show the first 9,000 characters; the full text is in
+[`../docs/planning/approved-plans/`](../docs/planning/approved-plans/). Planning prompts of mine
+are P058, P095, P220, P226 and S088, S096, S145.
+
+## delegation/
+
+Nine prompts written by the orchestrator (Claude) for its subagents, one per agent role. I did not
+write these; they show what my short prompts were expanded into. The list of all 1,281 is in
+[`../docs/context/delegation-prompts/all-delegations.md`](../docs/context/delegation-prompts/all-delegations.md).
+
+| Agent | Date | Task | Characters |
+|---|---|---|---|
+| [roblox-architect](delegation/delegation_roblox-architect_2026-11-12.png) | 2026-11-12 | K2 amendment: unlock text and walkthrough | 5285 |
+| [luau-scripter](delegation/delegation_luau-scripter_2026-11-16.png) | 2026-11-16 | Slice 11 step 3 prep | 5343 |
+| [luau-reviewer](delegation/delegation_luau-reviewer_2026-11-15.png) | 2026-11-15 | Review FEEL fix round 2 | 4906 |
+| [world-builder](delegation/delegation_world-builder_2026-11-03.png) | 2026-11-03 | Build the vault room | 3211 |
+| [ui-designer](delegation/delegation_ui-designer_2026-11-12.png) | 2026-11-12 | Judge class card start-item tiles | 3259 |
+| [experience-designer](delegation/delegation_experience-designer_2026-11-15.png) | 2026-11-15 | Slice 11 step 1 freeze | 3573 |
+| [roblox-playtester](delegation/delegation_roblox-playtester_2026-11-16.png) | 2026-11-16 | FEEL final regressions | 3924 |
+| [computer-player](delegation/delegation_computer-player_2026-11-21.png) | 2026-11-21 | Release 2 walkthrough and C125 | 3436 |
+| [roblox-publisher](delegation/delegation_roblox-publisher_2026-10-10.png) | 2026-10-10 | Stage cycle 19 (expect Path B block) | 3528 |
 
 ## development/
 

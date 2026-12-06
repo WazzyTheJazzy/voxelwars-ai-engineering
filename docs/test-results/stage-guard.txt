@@ -1,0 +1,504 @@
+# node T-Interactive/pipeline/tests/stage-guard.test.mjs
+# run 2026-12-06 in the studio repository at commit 1af14a82 (Node v22.16.0)
+
+stage targets
+  PASS  exactly the two granted universe -> place pairs; Hold Fast's is a build place
+  PASS  STAGE_TARGETS and its entries are frozen
+  PASS  purposes are publish and luau, frozen
+  PASS  refusal exit code is 5
+  PASS  refusal marker is FOREMAN STAGE GUARD:
+
+bad universe refused offline — fetch never called
+  PASS  universe 123 refused without a lookup
+  PASS  universe "123" refused without a lookup
+  PASS  universe 94771939 refused without a lookup
+  PASS  universe 0 refused without a lookup
+  PASS  universe -94771938 refused without a lookup
+  PASS  universe 1.5 refused without a lookup
+  PASS  universe "94771938x" refused without a lookup
+  PASS  universe " 94771938" refused without a lookup
+  PASS  universe " " refused without a lookup
+  PASS  universe "" refused without a lookup
+  PASS  universe null refused without a lookup
+  PASS  universe undefined refused without a lookup
+  PASS  universe NaN refused without a lookup
+  PASS  universe "1e8" refused without a lookup
+  PASS  universe 1152921504606847000 refused without a lookup
+  PASS  universe [94771938] refused without a lookup
+  PASS  universe "94771938/../1" refused without a lookup
+  PASS  non-target message says why
+  PASS  malformed universe message says why
+
+bad place refused offline — fetch never called
+  PASS  place 210134423 refused without a lookup
+  PASS  place "210134423" refused without a lookup
+  PASS  place 111785691949117 refused without a lookup
+  PASS  place "0210134422" refused without a lookup
+  PASS  place " 210134422" refused without a lookup
+  PASS  place "210134422 " refused without a lookup
+  PASS  place 1.5 refused without a lookup
+  PASS  place 0 refused without a lookup
+  PASS  place -210134422 refused without a lookup
+  PASS  place null refused without a lookup
+  PASS  place undefined refused without a lookup
+  PASS  place NaN refused without a lookup
+  PASS  place "2.1e8" refused without a lookup
+  PASS  place [210134422] refused without a lookup
+  PASS  place { toString() -> "210134422" } refused without a lookup
+  PASS  place "210134422/../../../999/places/888" refused without a lookup
+  PASS  place "210134422%2f..%2f999" refused without a lookup
+  PASS  place "210134422/" refused without a lookup
+  PASS  (a) traversal placeId refused with zero fetch
+  PASS  (b) mismatched pair 94771938/111785691949117 (publish) refused with zero fetch
+  PASS  (b) mismatched pair 94771938/111785691949117 (luau) refused with zero fetch
+  PASS  (b) mismatched pair 10767863521/210134422 (publish) refused with zero fetch
+  PASS  (b) mismatched pair 10767863521/210134422 (luau) refused with zero fetch
+  PASS  (b) mismatched pair "94771938"/"111785691949117" (publish) refused with zero fetch
+  PASS  (b) mismatched pair "94771938"/"111785691949117" (luau) refused with zero fetch
+
+build place: never a publish target, still a Luau target
+  PASS  Hold Fast pair, purpose publish -> refused offline (universe)
+  PASS  Hold Fast pair, purpose publish, string ids -> refused offline (universe)
+  PASS  Hold Fast pair, no purpose given (defaults to publish) -> refused offline (universe)
+  PASS  assertStagePair defaults to publish and refuses the build place
+  PASS  assertStagePair allows Luau on the build place, canonical Numbers
+  PASS  assertStagePair allows publish on the test experience
+  PASS  unknown purpose "Publish" throws before any lookup
+  PASS  unknown purpose "write" throws before any lookup
+  PASS  unknown purpose "" throws before any lookup
+  PASS  unknown purpose null throws before any lookup
+  PASS  unknown purpose 1 throws before any lookup
+
+(7) a rejected value leads with its type unless it is a string or a number
+  PASS  array universe: "refusing: universe array [94771938] is not a valid universe id"
+  PASS  array place: "refusing: place array [210134422] is not the stage place of universe 94771938"
+  PASS  object place with a toString(): "refusing: place object {} is not the stage place of universe 94771938"
+  PASS  object universe: "refusing: universe object {\"id\":94771938} is not a valid universe id"
+  PASS  long object, cut at 48 characters: "universe object {\"a\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx... is not a valid universe id"
+  PASS  cyclic object: "universe object (unserializable) is not a valid universe id"
+  PASS  bigint: "universe bigint 94771938 is not a valid universe id"
+  PASS  boolean: "universe boolean true is not a valid universe id"
+  PASS  function: "universe function is not a valid universe id"
+  PASS  string stays quoted: "universe \"94771938x\" is not a valid universe id"
+  PASS  number stays bare: "universe 1.5 is not a valid universe id"
+  PASS  array purpose: "unknown purpose array [\"publish\"]"
+
+Private stage pair passes, canonical Numbers come back
+  PASS  94771938/210134422 publish, Private -> passes
+  PASS  94771938 one lookup to develop.roblox.com multiget
+  PASS  94771938 lookup carries no key or credentials, follows no redirect
+  PASS  94771938/210134422 luau, Private -> passes
+  PASS  94771938 one lookup to develop.roblox.com multiget
+  PASS  94771938 lookup carries no key or credentials, follows no redirect
+  PASS  "10767863521"/"111785691949117" luau, Private -> passes
+  PASS  "10767863521" one lookup to develop.roblox.com multiget
+  PASS  "10767863521" lookup carries no key or credentials, follows no redirect
+  PASS  10767863521/111785691949117 luau, Private -> passes
+  PASS  10767863521 one lookup to develop.roblox.com multiget
+  PASS  10767863521 lookup carries no key or credentials, follows no redirect
+
+anything else fails closed
+  PASS  Public -> refused (live_publish)
+  PASS  Friends -> refused (live_publish)
+  PASS  privacyType missing -> refused (transient)
+  PASS  privacyType not a plain word -> refused (transient)
+  PASS  privacyType unrecognised -> refused (transient)
+  PASS  HTTP 500 -> refused (transient)
+  PASS  HTTP 401 -> refused (transient)
+  PASS  network error -> refused (transient)
+  PASS  mismatched id -> refused (transient)
+  PASS  id as string mismatch -> refused (transient)
+  PASS  bad JSON -> refused (transient)
+  PASS  empty data -> refused (transient)
+  PASS  no data field -> refused (transient)
+  PASS  null body -> refused (transient)
+  PASS  response without text() -> refused (transient)
+  PASS  test experience turned Public -> refused
+  PASS  no fetch implementation -> refused
+
+opencloud.mjs — (e) ids must be plain digits, URLs must stay under the API prefix
+  PASS  publishPlace universeId: 15 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  publishPlace placeId: 15 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  createLuauTask universeId: 15 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  createLuauTask placeId: 15 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  createLuauTask placeVersion: 13 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  runLuau placeId: 15 non-digit values refused before any request (StageGuardError, kind request, exit 5)
+  PASS  an id refusal never shows the rejected value (the key passed as universeId)
+  PASS  logs path with .. refused before any request (StageGuardError, kind request, exit 5)
+  PASS  logs path with %2e%2e refused before any request (StageGuardError, kind request, exit 5)
+  PASS  logs path with a backslash refused before any request (StageGuardError, kind request, exit 5)
+  PASS  logs path outside the Luau API refused before any request (StageGuardError, kind request, exit 5)
+  PASS  logs path without a place refused before any request (StageGuardError, kind request, exit 5)
+  PASS  poll path with .. refused before any request (StageGuardError, kind request, exit 5)
+
+opencloud.mjs — request() choke point: only a stage pair, never a publish to a build place
+  PASS  publishPlace to 123/1 -> StageGuardError (kind universe, exit 5) before any request
+  PASS  publishPlace to 123456/654321 (the review's mutation target) -> StageGuardError (kind universe, exit 5) before any request
+  PASS  publishPlace to a mismatched pair -> StageGuardError (kind universe, exit 5) before any request
+  PASS  publishPlace to the build place -> StageGuardError (kind universe, exit 5) before any request
+  PASS  publishPlace as Saved to the build place -> StageGuardError (kind universe, exit 5) before any request
+  PASS  createLuauTask on 123/1 -> StageGuardError (kind universe, exit 5) before any request
+  PASS  createLuauTask on a mismatched pair -> StageGuardError (kind universe, exit 5) before any request
+  PASS  runLuau on 123456/654321 -> StageGuardError (kind universe, exit 5) before any request
+  PASS  pollLuauTask on a task.path for another pair -> StageGuardError (kind universe, exit 5) before any request
+  PASS  fetchLuauLogs on a task.path for another pair -> StageGuardError (kind universe, exit 5) before any request
+  PASS  pollLuauTask on another pair, not a task endpoint either (the pair is named first) -> StageGuardError (kind universe, exit 5) before any request
+  PASS  choke-point refusal is exit 5, kind universe, and says where it was caught
+  PASS  runLuau: a create response redirecting the poll to another pair is refused; only the create request went out
+  PASS  control: publishPlace on the test experience builds the documented URL, no redirects
+  PASS  control: createLuauTask on the Hold Fast pair (Luau on a build place) builds the documented URL
+  PASS  control: runLuau on the Hold Fast pair creates, then reads logs from the same pair
+
+opencloud.mjs — (5) request() takes only the endpoints Foreman uses, and only their methods
+  PASS  allowed: POST /cloud/v2/universes/U/places/P/luau-execution-session-tasks
+  PASS  allowed: GET /cloud/v2/universes/U/places/P/luau-execution-session-tasks
+  PASS  allowed: POST /cloud/v2/universes/10767863521/places/111785691949117/versions/7/luau-execution-session-tasks
+  PASS  allowed: GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1
+  PASS  allowed: GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1/logs
+  PASS  allowed: GET /cloud/v2/universes/10767863521/places/111785691949117/versions/7/luau-execution-sessions/s-1_a/tasks/t.2/logs
+  PASS  allowed: POST /universes/v1/94771938/places/210134422/versions?versionType=Published
+  PASS  allowed: POST /universes/v1/94771938/places/210134422/versions?versionType=Saved
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1 -> method POST is not allowed on a Luau execution task endpoint (allowed: GET)
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1/logs -> method POST is not allowed
+  PASS  refused (request, exit 5): PATCH /cloud/v2/universes/U/places/P/luau-execution-session-tasks -> method PATCH is not allowed
+  PASS  refused (request, exit 5): DELETE /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1 -> method DELETE is not allowed
+  PASS  refused (request, exit 5): get /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1 -> method (invalid) is not allowed
+  PASS  refused (request, exit 5): GET /universes/v1/94771938/places/210134422/versions?versionType=Published -> method GET is not allowed on the place-version publish endpoint (allowed: POST)
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-session-tasks/t1 -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1 -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1/logs/x -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions//tasks/t1 -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): PATCH /cloud/v2/universes/U/places/P/user-restrictions/1 -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/versions/7 -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/versions/x/luau-execution-session-tasks -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1?view=FULL -> the URL is not a Luau execution task endpoint
+  PASS  refused (request, exit 5): POST /universes/v1/94771938/places/210134422/versions -> the URL is not the place-version publish endpoint
+  PASS  refused (request, exit 5): POST /universes/v1/94771938/places/210134422/versions?versionType=Published&x=1 -> the URL is not the place-version publish endpoint
+  PASS  refused (request, exit 5): POST /universes/v1/94771938/places/210134422/versions/3?versionType=Published -> the URL is not the place-version publish endpoint
+  PASS  refused (request, exit 5): POST /universes/v1/94771938/places/210134422?versionType=Published -> the URL is not the place-version publish endpoint
+  PASS  refused (request, exit 5): POST /universes/v1/94771938/places/210134422/luau-execution-session-tasks -> the URL is not the place-version publish endpoint
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s%31/tasks/t1 -> percent-encoding
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s1/tasks/t1%2Flogs -> percent-encoding
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/s 1/tasks/t1 -> percent-encoding
+  PASS  refused (request, exit 5): GET /cloud/v2/universes/U/places/P/luau-execution-sessions/sé1/tasks/t1 -> percent-encoding
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/./luau-execution-session-tasks -> not in canonical form
+  PASS  refused (request, exit 5): POST https://user@apis.roblox.com/cloud/v2/universes/U/places/P/luau-execution-session-tasks -> not in canonical form
+  PASS  refused (request, exit 5): POST :443/cloud/v2/universes/U/places/P/luau-execution-session-tasks -> not in canonical form
+  PASS  refused (request, exit 5): POST https://APIS.roblox.com/cloud/v2/universes/U/places/P/luau-execution-session-tasks -> not in canonical form
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/luau-execution-session-tasks#x -> not in canonical form
+  PASS  refused (request, exit 5): POST http://apis.roblox.com/cloud/v2/universes/U/places/P/luau-execution-session-tasks -> is not under https://apis.roblox.com/cloud/v2/universes/
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/luau-execution-session-tasks -> is not under https://apis.roblox.com/universes/v1/
+  PASS  refused (request, exit 5): POST not a url -> the URL does not parse
+  PASS  refused (request, exit 5): POST /cloud/v2/universes/U/places/P/luau-execution-session-tasks -> no expected API prefix
+  PASS  pollLuauTask on a task.path of the pair that is not a task -> StageGuardError (kind request, exit 5) before any request
+  PASS  pollLuauTask on a task.path with a query -> StageGuardError (kind request, exit 5) before any request
+  PASS  pollLuauTask on a task.path with percent-encoding -> StageGuardError (kind request, exit 5) before any request
+  PASS  fetchLuauLogs on a task.path under another API of the pair -> StageGuardError (kind request, exit 5) before any request
+  PASS  fetchLuauLogs on a task.path that is the create endpoint -> StageGuardError (kind request, exit 5) before any request
+  PASS  control: a task path and its logs (with and without a version) are read with GET
+
+opencloud.mjs — (3) runLuau rethrows a refusal from the logs read instead of skipping it
+  PASS  create answers COMPLETE with a task path on another pair -> StageGuardError (kind universe, exit 5); only the create request went out
+  PASS  create answers COMPLETE with a task path on the same pair, not a task endpoint -> StageGuardError (kind request, exit 5); only the create request went out
+  PASS  control: a logs read that fails with HTTP 500 stays best-effort (results kept, logs empty)
+
+opencloud.mjs — (1) loadKey refuses a key with whitespace or control characters, value never shown
+  PASS  key file with an inner CRLF: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner CRLF: refused with the fixed message, neither half shown
+  PASS  key file with an inner LF: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner LF: refused with the fixed message, neither half shown
+  PASS  key file with an inner CR: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner CR: refused with the fixed message, neither half shown
+  PASS  key file with an inner space: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner space: refused with the fixed message, neither half shown
+  PASS  key file with an inner tab: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner tab: refused with the fixed message, neither half shown
+  PASS  key file with an inner NUL: refused with the fixed message, neither half shown
+  PASS  key file with an inner DEL: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with an inner DEL: refused with the fixed message, neither half shown
+  PASS  key file with a non-ASCII letter: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with a non-ASCII letter: refused with the fixed message, neither half shown
+  PASS  key file with a zero-width space: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with a zero-width space: refused with the fixed message, neither half shown
+  PASS  key file with a no-break space: refused with the fixed message, neither half shown
+  PASS  ROBLOX_OPENCLOUD_KEY with a no-break space: refused with the fixed message, neither half shown
+  PASS  control: a key file with a BOM and a trailing CRLF loads, trimmed
+  PASS  control: ROBLOX_OPENCLOUD_KEY with outer whitespace loads, trimmed
+  PASS  ROBLOX_OPENCLOUD_KEY holding only whitespace is refused, not skipped for the file
+  PASS  redactKeys replaces every key loadKey returned, and nothing else
+
+opencloud.mjs — (1) request() redacts the key from every error it rethrows
+  PASS  a fetch error quoting the key (as the platform's header error does) comes back redacted, cause included, no cause object
+  PASS  an Open Cloud error body echoing the key is redacted in .body and .message
+  PASS  a key straddling the 2000-character body cut is redacted before the cut
+  PASS  a body read error quoting the key is redacted
+
+opencloud.mjs — (8) request() redacts every answer as it is read, 2xx included
+  PASS  a 200 publish answer echoing the key (in a value, an object key, nested) comes back redacted, the rest intact
+  PASS  runLuau: a 200 poll state, task error, output.results and logs echoing the key all come back redacted
+  PASS  a 200 answer with a key that needs escaping, JSON-escaped: decoded and redacted
+  PASS  a 401 body with that key, JSON-escaped: redacted in .body and .message
+  PASS  a 200 answer with a key that needs escaping, with \/ escapes: decoded and redacted
+  PASS  a 401 body with that key, with \/ escapes: redacted in .body and .message
+  PASS  a 200 answer with a key that needs escaping, \uXXXX-escaped: decoded and redacted
+  PASS  a 401 body with that key, \uXXXX-escaped: redacted in .body and .message
+  PASS  a 200 answer that is not JSON comes back as redacted text
+  PASS  a "__proto__" key in an answer stays a plain own property (no prototype change)
+  PASS  control: an empty 200 answer is null
+  PASS  control: an answer without the key comes back unchanged
+  PASS  a key "<A>\r\n<B>" handed straight to the client is refused before fetch, value not shown
+  PASS  a key "<A> <B>" handed straight to the client is refused before fetch, value not shown
+  PASS  a key "" handed straight to the client is refused before fetch, value not shown
+  PASS  a key undefined handed straight to the client is refused before fetch, value not shown
+  PASS  a key 42 handed straight to the client is refused before fetch, value not shown
+  INFO  why: this Node's own header error quotes the rejected value
+
+(6) rojo, selene and stylua run without the key's environment variables
+  PASS  rojoBuild, runSelene, runStyluaCheck and runStyluaFormat each spawn once with an explicit env
+  PASS    execFileSync build: no ROBLOX_OPENCLOUD_KEY / ROBLOX_OPENCLOUD_KEY_FILE
+  PASS    spawnSync --display-style quiet --no-summary src: no ROBLOX_OPENCLOUD_KEY / ROBLOX_OPENCLOUD_KEY_FILE
+  PASS    spawnSync --check src: no ROBLOX_OPENCLOUD_KEY / ROBLOX_OPENCLOUD_KEY_FILE
+  PASS    spawnSync src: no ROBLOX_OPENCLOUD_KEY / ROBLOX_OPENCLOUD_KEY_FILE
+  PASS    the rest of the environment is kept (PATH)
+  PASS  childEnv drops the key variables in any letter case and keeps the rest
+  PASS  the key variables are exactly ROBLOX_OPENCLOUD_KEY and ROBLOX_OPENCLOUD_KEY_FILE, frozen
+
+foreman.mjs source — (d) every Open Cloud call uses guard-returned ids
+  PASS  foreman.mjs passes the source audit
+  PASS  probe --fingerprint has exactly one Open Cloud call site, OC.runLuau(stage.key, stage.universeId, stage.placeId, fingerprintChunk, ...), after its own loadStageKey
+  PASS  audit catches mutant: stage publishes raw game.json ids
+  PASS  audit catches mutant: probe runs on the raw --place flag
+  PASS  audit catches mutant: a second OC.loadKey
+  PASS  audit catches mutant: an alias for OC
+  PASS  audit catches mutant: stage re-runs the guard before the build, not after
+  PASS  audit catches mutant: ship publishes with ids from the first guard only
+  PASS  audit catches mutant: mixed universe/place sources
+  PASS  audit catches mutant: a mutated guard result
+  PASS  audit catches mutant: the review's demo: ship guards the staging pair and publishes config.live via .then()
+  PASS  audit catches mutant: stage's re-check asks with purpose luau
+  PASS  audit catches mutant: ship loads the live key with purpose luau
+  PASS  audit catches mutant: ship's re-check drops its purpose
+  PASS  audit catches mutant: a second import of opencloud.mjs
+  PASS  audit catches mutant: a dynamic import of opencloud.mjs
+  PASS  audit catches mutant: probe --fingerprint runs on the raw --place flag
+  PASS  audit catches mutant: probe --fingerprint mixes universe/place sources
+  PASS  audit catches mutant: probe --fingerprint takes its key from a guard binding that loads none
+  PASS  audit catches mutant: probe --fingerprint gets a second, unguarded call site
+
+foreman.mjs source — (2) the key never goes to an output call or a template literal
+  PASS  foreman.mjs passes the key-output audit
+  PASS  key-output audit catches mutant: console.log of stage.key
+  PASS  key-output audit catches mutant: console.error of stage?.key
+  PASS  key-output audit catches mutant: the key in the probing template literal
+  PASS  key-output audit catches mutant: a template literal outside any console call
+  PASS  key-output audit catches mutant: process.stderr.write of the key
+  PASS  key-output audit catches mutant: the key written into a release record
+  PASS  key-output audit catches mutant: the key written to a file
+  PASS  key-output audit catches mutant: the whole key holder printed
+  PASS  key-output audit catches mutant: the key holder stringified
+  PASS  key-output audit catches mutant: the key holder spread
+  PASS  key-output audit catches mutant: the key holder indexed
+  PASS  key-output audit catches mutant: an alias of the key
+  PASS  key-output audit catches mutant: a destructured loadStageKey result
+  PASS  key-output audit catches mutant: an un-awaited loadStageKey
+  PASS  key-output audit catches mutant: the key written into the fingerprint file
+  PASS  key-output audit catches mutant: the key in the fingerprint summary
+  PASS  key-output audit catches mutant: the key holder printed by probe --fingerprint
+  PASS  control: `.key` in a string, a comment, a string inside a template and a regex is not flagged
+
+foreman CLI — probe, offline, no key available
+  PASS  probe --universe 123 --place 1 exits 5 with the guard marker
+  PASS    no lookup, no Open Cloud call
+  PASS  probe on a mismatched pair exits 5 before any request
+  PASS  probe with a traversal --place exits 5 before any request
+  PASS  probe on a stage pair, lookup unreachable -> exits 5 (transient)
+  PASS    guard ran before loadKey (no key-file error)
+  PASS    only the public lookup was attempted
+  PASS  probe on a stage pair that turned Public -> exits 5 (live_publish)
+  PASS    only the public lookup was attempted
+
+foreman CLI — (1)(2) probe: a key with whitespace is refused, and no key text ever reaches the output
+  PASS  probe, key file with an inner CRLF -> exits non-zero at loadKey, no Open Cloud request, no key text
+  PASS  probe, ROBLOX_OPENCLOUD_KEY with an inner CRLF -> exits non-zero at loadKey, no Open Cloud request, no key text
+  PASS  probe, ROBLOX_OPENCLOUD_KEY with an inner LF -> exits non-zero at loadKey, no Open Cloud request, no key text
+  PASS  probe, ROBLOX_OPENCLOUD_KEY with an inner space -> exits non-zero at loadKey, no Open Cloud request, no key text
+  PASS  probe, ROBLOX_OPENCLOUD_KEY with an inner tab -> exits non-zero at loadKey, no Open Cloud request, no key text
+  PASS  control: probe with a clean ROBLOX_OPENCLOUD_KEY (trailing CRLF) completes; create and logs both keyed, on the pair
+  PASS  probe, the fake Open Cloud quotes the key back (throw) -> exits 1, printed as [key redacted]
+  PASS  probe, the fake Open Cloud quotes the key back (body) -> exits 1, printed as [key redacted]
+
+foreman CLI — (3) a create answer COMPLETE with a task path elsewhere stops the run at the logs read
+  PASS  probe, create answers COMPLETE with a task path on another pair -> exits 5, one Open Cloud request (the create)
+  PASS  probe, create answers COMPLETE with a task path on the same pair, not a task endpoint -> exits 5, one Open Cloud request (the create)
+
+foreman CLI — (8) probe: a 200 answer that echoes the key reaches the output only as [key redacted]
+  PASS  probe (key file), poll state and task.error echo the key in a 200 -> PROBE FAILED (exit 3), both printed as [key redacted]
+  PASS  probe (key file), output.results echo the key in a 200 -> PROBE OK, payload printed as [key redacted]
+  PASS  probe (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped), poll state and task.error echo the key in a 200 -> PROBE FAILED (exit 3), both printed as [key redacted]
+  PASS  probe (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped), output.results echo the key in a 200 -> PROBE OK, payload printed as [key redacted]
+  PASS  probe (ROBLOX_OPENCLOUD_KEY with / " \, \/-escaped), poll state and task.error echo the key in a 200 -> PROBE FAILED (exit 3), both printed as [key redacted]
+  PASS  probe (ROBLOX_OPENCLOUD_KEY with / " \, \/-escaped), output.results echo the key in a 200 -> PROBE OK, payload printed as [key redacted]
+  PASS  probe, create answers a task path holding the key -> path arrives redacted, the logs read is refused (exit 5), one request
+
+foreman CLI — probe --fingerprint and --version (fake Open Cloud)
+  PASS  probe --fingerprint on universe 123 exits 5 before any request or key read; no output file
+  PASS  probe --fingerprint on a mismatched pair exits 5 before any request or key read; no output file
+  PASS  probe --fingerprint on a traversal --place exits 5 before any request or key read; no output file
+  PASS  probe --fingerprint on the Hold Fast pair, lookup unreachable -> exits 5 (transient); only the lookup, no key read, no file
+  PASS  probe --fingerprint on the Hold Fast pair turned Public -> exits 5 (live_publish); no key read, no Open Cloud request, no file
+  PASS  probe --fingerprint --version 39 on the Hold Fast pair: guard (luau), one key read, the repo's fingerprint.luau sent unchanged
+  PASS    --version 39 reaches the create and the logs read as /versions/39/, both keyed, only that pair, no publish
+  PASS    writes the returned JSON (parsed, pretty) plus probe's record (open-cloud, the guarded pair, version 39) to the output file, creating its folder
+  PASS    prints the one-line summary
+  PASS  probe --fingerprint without --version: the create URL names no version, and the record says version null (unpinned)
+  PASS  plain probe --version 7: PROBE OK, the create URL is /versions/7/, and it sends PROBE (not the fingerprint)
+
+  the loaded place must be the one asked for: the guarded pair and, with --version, that version
+  PASS  probe --fingerprint, --version 38, the chunk reports version 39 (the flag ignored: the newest loaded) -> exit 3, no output file
+  PASS  probe --fingerprint, --version 39, the chunk reports version "39" (a string is not the version) -> exit 3, no output file
+  PASS  probe --fingerprint, another place of the same universe -> exit 3, no output file
+  PASS  probe --fingerprint, another universe -> exit 3, no output file
+  PASS  probe --fingerprint, no placeId or gameId (a session that did not say) -> exit 3, no output file
+  PASS  plain probe, --version 7, the session loaded version 8 -> exit 3, no PROBE OK
+  PASS  plain probe, another place -> exit 3, no PROBE OK
+  PASS  plain probe, another universe -> exit 3, no PROBE OK
+  PASS  control: plain probe without --version accepts whatever version is newest (99), the pair still checked
+
+  probe --fingerprint: the chunk's JSON echoing the key reaches neither the output nor the file
+  PASS  probe --fingerprint (key file, raw): exit 0; file and summary hold [key redacted], never the key in any form
+  PASS  probe --fingerprint (key file, \uXXXX-escaped inside the chunk's JSON): exit 0; file and summary hold [key redacted], never the key in any form
+  PASS  probe --fingerprint (ROBLOX_OPENCLOUD_KEY with / " \, JSON-escaped inside the chunk's JSON): exit 0; file and summary hold [key redacted], never the key in any form
+  PASS  probe --fingerprint (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped inside the chunk's JSON): exit 0; file and summary hold [key redacted], never the key in any form
+  PASS  control: a scratch copy without the post-decode redaction writes the \u-escaped key into the file (so the layer is needed)
+
+  probe --fingerprint: a failed task or a result that is not a fingerprint string writes nothing
+  PASS  probe --fingerprint, the task ends FAILED (echoing the key) -> PROBE FAILED (exit 3), no output file
+  PASS  probe --fingerprint, the result is an object, not a JSON string -> PROBE FAILED (exit 3), no output file
+  PASS  probe --fingerprint, the result is a string that is not JSON -> PROBE FAILED (exit 3), no output file
+  PASS  probe --fingerprint, the result has no scripts array -> PROBE FAILED (exit 3), no output file
+
+  --version and --fingerprint are checked before the guard: a bad value costs no lookup and no key read
+  PASS  plain probe: 15 bad --version values exit 1 with no request, no key read, no file
+  PASS  fingerprint probe: 15 bad --version values exit 1 with no request, no key read, no file
+  PASS  probe --fingerprint with no path -> exit 1 (usage), no request, no key read
+  PASS  probe --fingerprint aimed at the key file itself -> exit 1, no request, key file untouched
+
+  probe --fingerprint: no output that aliases the key, an input or Foreman's own files (checked before the guard)
+  PASS  probe --fingerprint at a hard link to the key file, named x.json -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .json key file reached through a junction -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a hard link to a .json key file -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the key file through a junction to its folder -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .luau path -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the scratch copy's luau/FINGERPRINT.LUAU -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at a .json file inside the scratch copy's .secrets -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the scratch copy's lib/engine-defaults.json -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at a hard link to the scratch copy's default key (no --key given) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the scratch copy's committed mirror manifest -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at a hard link to the ROBLOX_OPENCLOUD_KEY_FILE key (.json), another --key given -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the ROBLOX_OPENCLOUD_KEY_FILE key (.json) through a junction, another --key given -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a hard link to the scratch copy's default key, another --key given -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a stream on the scratch copy's .secrets folder (.secrets:x.json) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a stream on a hard link to the key file (x.json:y.json) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a stream named as a folder (sub:str/x.json), refused before the key read -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a file under a dangling junction into the scratch .secrets -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a hard link to the scratch copy's lib/engine-defaults.json (not an input) -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at the key file upper-cased (win32) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .json key file upper-cased (win32) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the scratch copy's .secrets through a \\?\C:\ device path (win32) -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .json file in the scratch .secrets as \\localhost\C$\U... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .json file in the scratch .secrets as \\127.0.0.1\C$\U... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a .json file in the scratch .secrets as \\?\UNC\localhos... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the scratch copy's lib/engine-defaults.json as \\localhost\C$ -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at the scratch copy's committed mirror manifest as \\127.0.0.1\C$ -> exit 1, no request, no key read, the key and the target byte-identical
+  PASS  probe --fingerprint at a .json key file as \\?\UNC\localhost\C$ -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the local .json key file, --key given as \\localhost\C$\U... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the local .json key file, --key given as \\127.0.0.1\C$\U... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at the local .json key file, --key given as \\?\UNC\localhos... -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a symlink to the key file -> exit 1, no request, no key read, the key byte-identical
+  PASS  probe --fingerprint at a dangling symlink into the scratch .secrets -> exit 1, no request, no key read, the key byte-identical
+  PASS    the scratch copy's .secrets holds only its key (nothing planted)
+
+  probe --fingerprint: a failed run leaves no older file behind
+  PASS  a good --version 39 run, then --version 40 answered with version 39 -> PROBE FAILED (exit 3) and the v39 file is gone
+  PASS    an older file, then a run the guard refuses (Public) -> exit 5 and the older file is gone
+
+  probe: unknown, repeated and stray flags are refused before the guard
+  PASS  probe, a misspelled --verison 38 (would run unpinned) -> exit 1 (usage), no request, no key read
+  PASS  probe, stage-diff's --studio -> exit 1 (usage), no request, no key read
+  PASS  probe, --version given twice -> exit 1 (usage), no request, no key read
+  PASS  probe, a stray argument -> exit 1 (usage), no request, no key read
+
+  mutation controls (scratch copies): each guard removed lets its case through
+  PASS  control: without probe's assertOutputPath call, --fingerprint <junction to .secrets>/openapi-key destroys the (dummy) default key
+  PASS  control: without the rmSync, the v39 file survives a failed --version 40 run (so the removal is load-bearing)
+  PASS  control: without the dangling-link rule, --fingerprint <dangling junction into .secrets>/x.json passes the output guard: the key is read and Open Cloud called
+  PASS  control: without ROBLOX_OPENCLOUD_KEY_FILE in probe's inputs, a junction alias of that (.json) key file is replaced
+  PASS  control: without the local-drive rule, --fingerprint <\\localhost\C$ alias in .secrets> plants a file in .secrets
+  PASS  control: with sameFile comparing the device too, --key <\\localhost\C$ alias of k.json> --fingerprint <k.json> destroys the (dummy) key
+
+foreman CLI — (c) stage, verify and ship from a temporary game folder
+  PASS  stage with staging universe 123 exits 5, no request, no key, no build
+  PASS  verify with staging universe 123 exits 5, no request, no key, no build
+  PASS  stage with staging traversal placeId exits 5, no request, no key, no build
+  PASS  verify with staging traversal placeId exits 5, no request, no key, no build
+  PASS  stage with staging mismatched pair exits 5, no request, no key, no build
+  PASS  verify with staging mismatched pair exits 5, no request, no key, no build
+  PASS  stage on a Private stage pair passes the guard, then stops at the missing key (before any build or upload)
+
+  (1)(2) stage and verify: a key with a line break is refused before any Open Cloud request or build
+  PASS  stage, key file with an inner CRLF -> exits non-zero at loadKey; no Open Cloud request, no build, no key text
+  PASS  stage, ROBLOX_OPENCLOUD_KEY with an inner CRLF -> exits non-zero at loadKey; no Open Cloud request, no build, no key text
+  PASS  verify, key file with an inner CRLF -> exits non-zero at loadKey; no Open Cloud request, no build, no key text
+  PASS  verify, ROBLOX_OPENCLOUD_KEY with an inner CRLF -> exits non-zero at loadKey; no Open Cloud request, no build, no key text
+  PASS  (6) control: stage with ROBLOX_OPENCLOUD_KEY publishes once, keyed; the rojo child saw neither key variable
+  PASS  stage, the fake Open Cloud echoes the key in a 403 body -> exits 1, printed as [key redacted]
+  PASS  verify, the fake Open Cloud quotes the key in a transport error -> exits 1, printed as [key redacted]
+
+  (8) stage, verify and ship: 200 answers that echo the key reach neither the output nor releases/
+  PASS  verify (key file), poll state, task.error and logs echo the key in 200s -> VERIFY FAILED (exit 3); printed and recorded as [key redacted]
+  PASS  verify (key file), output.results echo the key in a 200 -> VERIFY PASSED; printed and recorded as [key redacted]
+  PASS  stage (key file), the 200 publish answer echoes the key -> staged; printed and recorded as [key redacted]
+  PASS  verify (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped), poll state, task.error and logs echo the key in 200s -> VERIFY FAILED (exit 3); printed and recorded as [key redacted]
+  PASS  verify (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped), output.results echo the key in a 200 -> VERIFY PASSED; printed and recorded as [key redacted]
+  PASS  stage (ROBLOX_OPENCLOUD_KEY with / " \, \uXXXX-escaped), the 200 publish answer echoes the key -> staged; printed and recorded as [key redacted]
+  PASS  verify (ROBLOX_OPENCLOUD_KEY with / " \, \/-escaped), poll state, task.error and logs echo the key in 200s -> VERIFY FAILED (exit 3); printed and recorded as [key redacted]
+  PASS  verify (ROBLOX_OPENCLOUD_KEY with / " \, \/-escaped), output.results echo the key in a 200 -> VERIFY PASSED; printed and recorded as [key redacted]
+  PASS  stage (ROBLOX_OPENCLOUD_KEY with / " \, \/-escaped), the 200 publish answer echoes the key -> staged; printed and recorded as [key redacted]
+  PASS  ship, every Open Cloud answer echoes the key in a 200 -> published; no key in the output, any releases/ file name or content
+
+  build place: stage and ship refuse it, probe and verify may run Luau there
+  PASS  stage on the Hold Fast pair exits 5 (build place), no request, no key read, no build
+  PASS  ship with staging on the Hold Fast pair exits 5 (build place), no request, no key read, no build
+  PASS  verify on the Hold Fast pair passes the guard (purpose luau) and runs only Luau on that pair
+  PASS  probe on the Hold Fast pair passes the guard (purpose luau) and completes against that pair only
+
+  stage re-runs the guard after the build
+  PASS  stage, lookups Private then Public -> exits 5 (live_publish) after the build, zero publish requests
+  PASS  control: stage on the Private test experience publishes once, to that pair, with the key
+
+  ship: config.live must pass the guard too (staging = test experience, --force, fake rojo)
+  PASS  ship, config.live 123/1 -> exits 5 (not a stage target); only the staging publish went out, no live build, no third key read
+  PASS  ship, config.live a mismatched pair -> exits 5; only the staging publish went out
+  PASS  ship, config.live the Hold Fast pair -> exits 5 (build place) before its lookup or key read; nothing sent to that pair
+  PASS  ship, config.live Private at the first guard, Public at the re-check -> exits 5 (live_publish) after the live build, no live publish
+  PASS  control: ship with config.live the Private test experience publishes twice, both to that pair
+
+  the review's mutation, run for real on a scratch copy of the pipeline
+  PASS    the mutation applies to the scratch copy
+  PASS  mutated ship, config.live 123456/654321 -> exits 5 at the Open Cloud client check; only the staging publish went out
+  PASS  mutated ship, config.live the Hold Fast pair -> exits 5 at the Open Cloud client check; only the staging publish went out
+
+  (1) the top-level error print redacts a key the run loaded (scratch copy of the pipeline)
+  PASS    the mutation applies to the scratch copy
+  PASS  mutated probe throws an error quoting the loaded key -> exits 1, printed as [key redacted]
+
+opencloud.mjs — a key pasted where a key-file path belongs is refused and never echoed
+  PASS  --key / keyFile holding a key: refused, message names the source, value not shown
+  PASS  ROBLOX_OPENCLOUD_KEY_FILE holding a key: refused, message names the source, value not shown
+  PASS  no dummy key text in the stdout/stderr of any of the 165 foreman runs above
+
+ALL STAGE GUARD TESTS PASSED
+
+# exit code 0

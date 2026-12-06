@@ -1,0 +1,186 @@
+# node T-Interactive/pipeline/tests/schema-snapshot.test.mjs
+# run 2026-12-06 in the studio repository at commit 1af14a82 (Node v22.16.0)
+
+foreman.mjs is importable (FOREMAN_NO_MAIN=1 and not the main module: no command runs)
+  PASS  schemaSnapshot is exported and importing foreman.mjs ran no command
+  PASS  the snapshot path is the one schema-guard reads
+  PASS  an importing wrapper without FOREMAN_NO_MAIN still dispatches (usage, exit 1: never a silent exit 0)
+  PASS    control: with FOREMAN_NO_MAIN=1 the same import runs nothing (exit 0, no output)
+
+the write (control for every refusal below: this exact setup succeeds)
+  PASS  a clean, committed, gate-passing mirror is WRITTEN
+  PASS  the success line names version, hash, stage version, HEAD and the staged commit
+  PASS  the file holds exactly { version, hash, at, stageVersion, stagedCommit, commit, schemaFile }
+  PASS  the hash is schema-guard's (sha256 of the file text, 16 hex)
+  PASS  schema-guard reads the written file back as its previous baseline, with no finding
+  PASS  git status covers the mirror and the schema file, untracked and ignored included, in the mirror folder
+  PASS  no baseline yet: git status is not asked about it
+  PASS  git ls-files -v looks for assume-unchanged / skip-worktree over the mirror and schema file
+  PASS  git ls-files proves the schema file is tracked; rev-parse HEAD names the commit
+  PASS  the staged commit is resolved as a commit, checked as an ancestor of HEAD, and its schema blob compared with HEAD's
+  PASS  a numeric stage version works the same
+  PASS  an upper-case staged hash is accepted and asked lower-case
+  PASS  HEAD itself may be the staged commit
+
+the idempotent case
+  PASS  same version and hash -> UNCHANGED, exit ok, no write, bytes identical
+  PASS  the UNCHANGED line names the recorded stage version and commit
+
+the production writer (no injected write): the file schema-guard reads is really on disk
+  PASS  WRITTEN by writeSnapshotFile: the exact fields are on disk
+  PASS  releases/ holds only .schema-snapshot.json (the temp file was renamed away)
+  PASS  and schema-guard bites on that file (S2)
+  PASS  a failed rename throws and leaves no .tmp behind for `git add -A`
+  PASS  the writer throws -> REFUSED (could not write), not a crash -> REFUSED, nothing written
+
+refusals (each changes one thing from the control)
+  PASS  --stage-version missing -> REFUSED, nothing written
+  PASS  --stage-version empty -> REFUSED, nothing written
+  PASS  --stage-version valueless flag (true) -> REFUSED, nothing written
+  PASS  --stage-version 0 -> REFUSED, nothing written
+  PASS  --stage-version -1 -> REFUSED, nothing written
+  PASS  --stage-version 1.5 -> REFUSED, nothing written
+  PASS  --stage-version abc -> REFUSED, nothing written
+  PASS  --stage-version leading zero -> REFUSED, nothing written
+  PASS  --stage-version unsafe integer -> REFUSED, nothing written
+  PASS  --stage-version number 0 -> REFUSED, nothing written
+  PASS  --stage-version number 1.5 -> REFUSED, nothing written
+  PASS  --stage-version 105 with spaces -> REFUSED, nothing written
+  PASS  --staged-commit missing -> REFUSED, nothing written
+  PASS  --staged-commit empty -> REFUSED, nothing written
+  PASS  --staged-commit valueless flag (true) -> REFUSED, nothing written
+  PASS  --staged-commit HEAD (a name, not a hash) -> REFUSED, nothing written
+  PASS  --staged-commit master -> REFUSED, nothing written
+  PASS  --staged-commit 6 hex digits -> REFUSED, nothing written
+  PASS  --staged-commit non-hex -> REFUSED, nothing written
+  PASS  --staged-commit 65 hex digits -> REFUSED, nothing written
+  PASS  --staged-commit with a suffix -> REFUSED, nothing written
+  PASS  dataSchemaFile unset -> REFUSED, nothing written
+  PASS  dataSchemaFile empty -> REFUSED, nothing written
+  PASS  dataSchemaFile names a missing file -> REFUSED, nothing written
+  PASS  dataSchemaFile names a folder -> REFUSED, nothing written
+  PASS  no foreman.json -> REFUSED, nothing written
+  PASS  foreman.json is not JSON -> REFUSED, nothing written
+  PASS  the mirror folder is absent -> REFUSED, nothing written
+  PASS  the mirror has no .mirror-manifest.json -> REFUSED, nothing written
+  PASS  the manifest is not JSON -> REFUSED, nothing written
+  PASS  the mirror is incomplete (complete false) -> REFUSED, nothing written
+  PASS  the manifest does not say complete -> REFUSED, nothing written
+  PASS  uncommitted change to the schema file -> REFUSED, nothing written
+  PASS  an untracked file in the mirror -> REFUSED, nothing written
+  PASS  an ignored file in the mirror (the gates would read it) -> REFUSED, nothing written
+  PASS  git status fails (not a work tree) -> REFUSED, nothing written
+  PASS  git cannot start -> REFUSED, nothing written
+  PASS  an assume-unchanged entry (lower-case tag) -> REFUSED, nothing written
+  PASS  a skip-worktree entry (S) -> REFUSED, nothing written
+  PASS  git ls-files -v fails -> REFUSED, nothing written
+  PASS  the schema file is not tracked -> REFUSED, nothing written
+  PASS  HEAD does not resolve -> REFUSED, nothing written
+  PASS  HEAD is not a hash -> REFUSED, nothing written
+  PASS  the staged commit does not resolve -> REFUSED, nothing written
+  PASS  the staged commit is not an ancestor of HEAD -> REFUSED, nothing written
+  PASS  merge-base fails -> REFUSED, nothing written
+  PASS  the staged commit has no schema file -> REFUSED, nothing written
+  PASS  HEAD's schema blob is not the staged one (the drift: M4 shape committed after staging) -> REFUSED, nothing written
+  PASS  HEAD has no schema file -> REFUSED, nothing written
+  PASS  git show HEAD:<schema> fails -> REFUSED, nothing written
+  PASS  the schema file on disk is not HEAD's blob (assume-unchanged or a filter slipped bytes in) -> REFUSED, nothing written
+  PASS  a blocking gate finding (R1 orphan handler) -> REFUSED, nothing written
+  PASS  no SCHEMA_VERSION (S1, blocking) -> REFUSED, nothing written
+  PASS  S1 with blockOn [] (schema-guard findings refuse whatever blockOn says) -> REFUSED, nothing written
+  PASS  S3 with blockOn [] (still refused) -> REFUSED, nothing written
+  PASS  an existing snapshot that is not JSON (the gates cannot run) -> REFUSED, nothing written
+  PASS  an existing snapshot with a string version -> REFUSED, nothing written
+  PASS  an existing snapshot holding the literal null (never read as 'no baseline') -> REFUSED, nothing written
+  PASS  an existing snapshot holding an array -> REFUSED, nothing written
+  PASS  an existing baseline that is untracked -> REFUSED, nothing written
+  PASS  an existing baseline with an uncommitted hand edit -> REFUSED, nothing written
+  PASS  an existing baseline marked assume-unchanged -> REFUSED, nothing written
+  PASS  SCHEMA_VERSION lower than the recorded baseline -> REFUSED, nothing written
+  PASS    control: schema-guard itself has no finding for the rollback (the command's check is the only guard)
+  PASS  releases/ is a link or junction -> REFUSED, nothing written in the folder it points to
+  PASS  the baseline file is a symbolic link -> REFUSED, nothing written
+  PASS  same version, different hash (S2 from the gate) -> REFUSED, nothing written
+  PASS  same version, different hash, even when the gates report nothing (the command's own S2 check) -> REFUSED, nothing written
+  PASS  schema-guard missing from the gate results -> REFUSED, nothing written
+  PASS  no Luau files -> REFUSED, nothing written
+  PASS  the gates throw -> REFUSED, nothing written
+  PASS  schema-guard yields no usable hash -> REFUSED, nothing written
+
+the command's own checks, reached with gates that tolerate the input
+  PASS  a non-JSON snapshot is never overwritten, even if the gates let it through -> REFUSED, nothing written
+  PASS  an existing snapshot whose hash is not a string -> REFUSED, nothing written
+  PASS  schema-guard returns no version -> REFUSED, nothing written
+  PASS  schema-guard returns a negative version -> REFUSED, nothing written
+
+the default folder is gamemaster/ (read-only: refused at git before the gates and the writer)
+  PASS  no dir -> the git calls run in gamemaster/
+
+integration: after a snapshot, schema-guard enforces S2 / S3
+  PASS  v1 baseline written
+  PASS  1. schema text changed, SCHEMA_VERSION still 1 -> S2 (critical)
+  PASS     and schema-snapshot refuses to paper over it -> REFUSED, nothing written
+  PASS     control: the same text with no recorded snapshot -> no S2
+  PASS  2. SCHEMA_VERSION 1 -> 2 with no migration -> S3 (critical)
+  PASS     and schema-snapshot refuses -> REFUSED, nothing written
+  PASS     control: the same text with no recorded snapshot -> no S3
+  PASS     control: a migration keyed [2] (not the old version) -> still S3
+  PASS     control: SLOTS[1] is not a migration -> still S3 (and schema-snapshot refuses)
+  PASS  3. SCHEMA_VERSION 1 -> 2 with a [1] migration -> no S2, no S3
+  PASS     the v1 baseline was never touched by the refusals
+  PASS     schema-snapshot writes the v2 baseline (a higher version passes once S3 has)
+  PASS     the file now records v2
+  PASS     and is UNCHANGED on a re-run
+  PASS     the new baseline bites: another change at v2 -> S2
+
+mutation controls: remove guard lines from a scratch copy, the matching case stops refusing
+  PASS  without the --stage-version check the case is no longer refused (the real file refuses it)
+  PASS  without the --staged-commit format check the case is no longer refused (the real file refuses it)
+  PASS  without the incomplete-mirror check the case is no longer refused (the real file refuses it)
+  PASS  without the link/junction and resolves-outside checks together the case is no longer refused (the real file refuses it)
+  PASS  without the uncommitted-changes check the case is no longer refused (the real file refuses it)
+  PASS  without the uncommitted-baseline check the case is no longer refused (the real file refuses it)
+  PASS  without the assume-unchanged / skip-worktree check the case is no longer refused (the real file refuses it)
+  PASS  without the tracked-by-git check the case is no longer refused (the real file refuses it)
+  PASS  without the ancestor check the case is no longer refused (the real file refuses it)
+  PASS  without the staged-schema-blob check the case is no longer refused (the real file refuses it)
+  PASS  without the committed-blob hash check the case is no longer refused (the real file refuses it)
+  PASS  without the blocking-finding check the case is no longer refused (the real file refuses it)
+  PASS  without the schema-guard-findings check (blockOn []) the case is no longer refused (the real file refuses it)
+  PASS  without the malformed-baseline check (literal null) the case is no longer refused (the real file refuses it)
+  PASS  without the non-JSON and malformed-baseline checks together (gates tolerant) the case is no longer refused (the real file refuses it)
+  PASS  without the command's own S2 check the case is no longer refused (the real file refuses it)
+  PASS  without the version-went-down check the case is no longer refused (the real file refuses it)
+
+CLI
+  PASS  the usage text lists schema-snapshot
+  PASS  no --stage-version -> exit 2, REFUSED, nothing written
+  PASS  no --staged-commit -> exit 2, REFUSED, nothing written
+  PASS  --stage-version 0 -> exit 2, REFUSED
+  PASS  an unknown flag (--force) -> exit 1 usage, nothing written
+  PASS  a valid mirror outside any git commit -> exit 2, REFUSED on git, nothing written (the real git is asked)
+  PASS  mirror-gate passes the same mirror and never writes the snapshot
+  PASS  after a snapshot, mirror-gate FAILS a same-version shape change with S2 (exit 2)
+  PASS  mirror-gate left the recorded baseline byte-identical
+
+real git in a throwaway repository (runGit, the real writer and the CLI success path)
+  PASS  a throwaway repository with the mirror committed
+  PASS  commit A exists
+  PASS  real git: an uncommitted schema edit -> exit 2, uncommitted changes, nothing written
+  PASS  real git: an untracked file in the mirror -> exit 2, nothing written
+  PASS  real git: an ignored file the gates would read -> exit 2, nothing written
+  PASS  real git: --assume-unchanged on the schema file, then an edit (git status sees nothing) -> exit 2, nothing written
+  PASS  real git: --skip-worktree on the schema file, then an edit (git status sees nothing) -> exit 2, nothing written
+  PASS  real git: a staged hash that names no commit -> exit 2
+  PASS  real git: a commit that is not an ancestor of HEAD -> exit 2
+  PASS  real git: HEAD's schema is not the staged one (drift after staging) -> exit 2, nothing written
+  PASS  real git: a clean commit whose schema is the staged one -> exit 0 and the success line naming HEAD and the staged commit (GIT_DIR elsewhere ignored)
+  PASS  real git: the file records HEAD, the staged commit, stage 105 and the schema file
+  PASS  real git: releases/ holds only the baseline
+  PASS  real git: a re-run before the baseline is committed -> exit 2, commit or restore it first
+  PASS  real git: a re-run once committed -> exit 0 UNCHANGED
+  PASS  real git: a hand edit to the committed baseline -> exit 2, commit or restore it first
+
+ALL SCHEMA SNAPSHOT TESTS PASSED
+
+# exit code 0

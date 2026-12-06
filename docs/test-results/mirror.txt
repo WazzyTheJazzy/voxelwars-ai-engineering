@@ -1,0 +1,44 @@
+# node T-Interactive/pipeline/tests/mirror.test.mjs
+# run 2026-12-06 in the studio repository at commit 1af14a82 (Node v22.16.0)
+
+djb2 twin
+  PASS  djb2('') = 5381
+  PASS  djb2 is 32-bit
+
+path mapping
+  PASS  fixture has the four scripts
+  PASS  Script -> .server.luau under its service path
+  PASS  LocalScript -> .client.luau
+  PASS  ModuleScript -> .luau
+  PASS  Script with RunContext=Client -> .client.luau
+  PASS  a script with script children becomes init.<suffix>
+  PASS  illegal file-name characters are sanitized
+
+write + gate on a clean mirror
+  PASS  clean mirror written completely
+  PASS  manifest file exists
+  PASS  init.client.luau written for the CounterGui LocalScript
+  PASS  mirror-gate passes the clean mirror (exit 0)
+  PASS  mirror-gate wrote reports/last-gate.json
+
+truncation detection
+  PASS  a truncated Source is refused by hash
+  PASS  the truncated script counts as missing
+  PASS  writeMirror refuses an incomplete set without --allow-partial
+
+incomplete mirror is refused by the gate
+  PASS  partial write records complete=false
+  PASS  mirror-gate refuses an incomplete mirror (exit 2)
+  PASS  --allow-partial lets it run
+
+prune safety
+  PASS  prune removes the script that left Studio
+  PASS  prune never touches a file the tool did not write
+  PASS  prune drops the emptied directory
+
+gate blocks a bad mirror
+  PASS  mirror-gate blocks an orphan server handler (exit 2)
+
+ALL MIRROR TESTS PASSED
+
+# exit code 0

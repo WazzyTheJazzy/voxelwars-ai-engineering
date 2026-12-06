@@ -1,0 +1,342 @@
+# node T-Interactive/pipeline/tests/stage-diff.test.mjs
+# run 2026-12-06 in the studio repository at commit 1af14a82 (Node v22.16.0)
+
+engine defaults: the committed allowlist (lib/engine-defaults.json)
+  PASS  VERDICT_EXIT is IDENTICAL 0, DIFFERENT 2, UNREADABLE 3, ENGINE_CHANGED 4, frozen
+  PASS  EXPECTED_META is placeId, gameId, placeVersion, name
+  PASS  ENGINE_DEFAULTS, its layouts, rows and every row are frozen
+  PASS  the data names its seven source fingerprints (v13 test experience; v38, v39, v105r, v132, v196r and v210 Hold Fast) with their dates
+  PASS  targets: Hold Fast's pair expects the StarterPlayer layout (v38, v39, v132, v196r, v210), the test experience's StarterPlayerScripts (v13), frozen
+  PASS  every target is a STAGE_TARGETS pair, and every STAGE_TARGETS pair has a target
+  PASS  isStagePair: the two granted pairs yes; a swapped, partial, string or unknown pair no
+  PASS  rows: 45 StarterPlayerScripts (PlayerModule + 43 descendants + PlayerScriptsLoader), 59 StarterPlayer (47 modules + 4 Scripts, plus the v132 copies of 2 modules and 1 Script and the v210 copies of 4 modules and 1 Script), 2 common
+  PASS  the v132 and v210 engine updates: exactly VRBaseCamera, VRCamera, ControlModule, its AvatarAbilitiesInterface and InputSlots, and InputSetup hold more than one known copy; 3 rows seen in v105r and v132, 5 in v196r and v210
+  PASS  the StarterPlayerScripts + common rows are exactly the v13 spec (47 paths and classes)
+  PASS  the StarterPlayer + common rows are exactly the v39 spec (53 paths and classes)
+  PASS  the v13 and v39 fixtures take real bytes/hash from rows seen in that fingerprint
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 10333B/4066865727, runContext Server, enabled true, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.PlayerScriptsLoader (Script) 121B/2638914396, runContext Client, enabled true, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityClient (Script) 36B/2029284391, runContext Client, enabled false, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityServer (Script) 36B/2029284391, runContext Server, enabled false, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 10333B/4066865727, runContext Server, enabled true, seen in v38
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 10705B/3307361537, runContext Server, enabled true, seen in v132
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 10705B/3307361537, runContext Server, enabled true, seen in v105r
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule (ModuleScript) 36825B/2226546380, runContext null, enabled null, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule (ModuleScript) 36823B/3913864670, runContext null, enabled null, seen in v132
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface (ModuleScript) 14266B/524066625, runContext null, enabled null, seen in v39
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface (ModuleScript) 14528B/1822730359, runContext null, enabled null, seen in v132
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 11005B/2286131603, runContext Server, enabled true, seen in v210
+  PASS  pinned: StarterPlayer.PlayerModule.InputSetup (Script) 11005B/2286131603, runContext Server, enabled true, seen in v196r
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule (ModuleScript) 37318B/1183109238, runContext null, enabled null, seen in v210
+  PASS  pinned: StarterPlayer.PlayerModule.ControlModule.InputSlots (ModuleScript) 9480B/3882425598, runContext null, enabled null, seen in v210
+  PASS  pinned: StarterPlayer.PlayerModule.CameraModule.VRBaseCamera (ModuleScript) 11898B/3311833194, runContext null, enabled null, seen in v210
+  PASS  pinned: StarterPlayer.PlayerModule.CameraModule.VRCamera (ModuleScript) 17792B/2886379114, runContext null, enabled null, seen in v210
+  PASS  pinned: StarterPlayer.StarterPlayerScripts.RbxCharacterSounds (LocalScript) 13029B/3741230837, runContext Legacy, enabled true, seen in v13
+  PASS  pinned: StarterPlayer.StarterPlayerScripts.RbxCharacterSounds (LocalScript) 13029B/3741230837, runContext Legacy, enabled true, seen in v38
+  PASS  pinned: StarterPlayer.StarterPlayerScripts.RbxCharacterSounds (LocalScript) 13029B/3741230837, runContext Legacy, enabled true, seen in v39
+  PASS  pinned: StarterPlayer.StarterPlayerScripts.PlayerScriptsLoader (LocalScript) 193B/3891283922, runContext null, enabled null, seen in v13
+  PASS  v38 held all 53 StarterPlayer + common rows exactly; the 45 classic rows were not seen there
+  PASS  runContext/enabled: pinned on exactly the seven Script/LocalScript rows (the five v38 recorded, the v132 InputSetup and the v210 InputSetup), on no ModuleScript, not on the v13 classic PlayerScriptsLoader
+  PASS  every layout root is under StarterPlayer: no Chat, no ServerScriptService, nothing else
+  PASS  not an engine default: a sibling whose name starts like PlayerModule
+  PASS  not an engine default: a LocalScript planted inside PlayerModule
+  PASS  not an engine default: a CommonUtils module in the v13 layout (a Folder there)
+  PASS  not an engine default: a module under PlayerScriptsLoader
+  PASS  not an engine default: a second module under RbxCharacterSounds (only AtomicBinding)
+  PASS  not an engine default: PlayerModule in StarterCharacterScripts
+  PASS  not an engine default: another Script in the v39 tree
+  PASS  not an engine default: a new module in the v39 tree
+  PASS  not an engine default: a sibling whose name starts like the v39 PlayerModule
+  PASS  not an engine default: a server Script
+  PASS  not an engine default: an agent helper
+  PASS  not an engine default: legacy chat: Chat.ChatServiceRunner
+  PASS  not an engine default: legacy chat: its ChatService
+  PASS  not an engine default: legacy chat: Chat.ChatScript
+  PASS  not an engine default: legacy chat: ChatMain
+  PASS  not an engine default: legacy chat: Chat.BubbleChat
+  PASS  not an engine default: legacy chat: a ChatModules module
+  PASS  not an engine default: legacy chat: a ClientChatModules module
+  PASS  not an engine default: legacy chat: ServerScriptService.ChatServiceRunner
+  PASS  not an engine default: legacy chat: its Speaker
+  PASS  engineDefaultsFrom refuses another format
+  PASS  engineDefaultsFrom refuses no common layout
+  PASS  engineDefaultsFrom refuses a row outside its layout's roots
+  PASS  engineDefaultsFrom refuses a row of an unknown layout
+  PASS  engineDefaultsFrom refuses a row with another class for a known path
+  PASS  engineDefaultsFrom refuses a repeated copy
+  PASS  engineDefaultsFrom refuses a row without a hash
+  PASS  engineDefaultsFrom refuses a row seen in an unnamed fingerprint
+  PASS  engineDefaultsFrom refuses a class that is not a script class
+  PASS  engineDefaultsFrom refuses a root inside another layout
+  PASS  engineDefaultsFrom refuses runContext/enabled on a ModuleScript row
+  PASS  engineDefaultsFrom refuses a Script row pinning only runContext
+  PASS  engineDefaultsFrom refuses a runContext that is not an enum item name
+  PASS  engineDefaultsFrom refuses an enabled that is not a boolean
+  PASS  engineDefaultsFrom refuses no targets
+  PASS  engineDefaultsFrom refuses a target that is not <universe>/<place>
+  PASS  engineDefaultsFrom refuses a target naming the common layout
+  PASS  engineDefaultsFrom refuses a target naming no layout
+  PASS  engineDefaultsFrom refuses a target seen in an unnamed fingerprint
+  PASS  control: a second known copy of a path (an engine update) is one more row, and both copies are known
+
+engine layout: flags decide, else the roots present
+  PASS  ENGINE_FLAGS are the three settings fingerprint.luau reads
+  PASS  layoutFromFlags({"playerScriptsUseInputActionSystem":"Enabled"}) -> StarterPlayer
+  PASS  layoutFromFlags({"playerScriptsUseInputActionSystem":true}) -> StarterPlayer
+  PASS  layoutFromFlags({"authorityMode":"Server"}) -> StarterPlayer
+  PASS  layoutFromFlags({"playerScriptsUseInputActionSystem":"Disabled"}) -> StarterPlayerScripts
+  PASS  layoutFromFlags({"playerScriptsUseInputActionSystem":"Disabled","authorityMode":"Server"}) -> StarterPlayer
+  PASS  layoutFromFlags({"createDefaultPlayerModule":false,"playerScriptsUseInputActionSystem":"Enabled"}) -> none
+  PASS  layoutFromFlags({"playerScriptsUseInputActionSystem":"Default"}) -> null
+  PASS  layoutFromFlags({"unreadable":["authorityMode"]}) -> null
+  PASS  layoutFromFlags(null) -> null
+  PASS  layoutFromFlags(undefined) -> null
+  PASS  every layout the flags can name is a layout of the data (or none)
+  PASS  inferred: only the v39 roots present, flags unreadable -> StarterPlayer, source inferred, flags null
+  PASS  inferred: both layouts present -> ambiguous
+  PASS  flags decide even with both present -> StarterPlayer, source flags
+  PASS  no engine roots present -> none
+
+scripts: the mirror against the cloud
+  PASS  the same scripts (plus the engine's 53 v39 defaults) -> IDENTICAL (exit 0), all four matched
+  PASS  the test experience plus its 47 v13 engine defaults -> UNREADABLE (exit 3): the classic PlayerScriptsLoader's runContext/enabled are not pinned yet
+  PASS    control: with that row pinned (Legacy/true) -> IDENTICAL: raw counts (51 vs 4) never compare
+  PASS    grouped by root: PlayerModule 44, PlayerScriptsLoader 1, RbxCharacterSounds 2
+  PASS    each engine default is listed with its bytes, hash, layout and group
+  PASS    and with it pinned, the loader disabled in the cloud -> ENGINE_CHANGED (enabled engine true, cloud false)
+  PASS  the v39 layout (StarterPlayer.PlayerModule, 4 Scripts) -> IDENTICAL, 53 engine defaults in two groups
+  PASS  the ServerAuthorityServer stub replaced by 4 KB of anything -> ENGINE_CHANGED (exit 4), never IDENTICAL; the known copy is named
+  PASS  InputSetup (a Script) modified -> ENGINE_CHANGED (exit 4), never IDENTICAL; the known copy is named
+  PASS  RbxCharacterSounds (a LocalScript) modified -> ENGINE_CHANGED (exit 4), never IDENTICAL; the known copy is named
+  PASS  ControlModule (required on every client) modified -> ENGINE_CHANGED (exit 4), never IDENTICAL; the known copy is named
+  PASS  an engine module whose Source the cloud cannot read -> ENGINE_CHANGED (exit 4), never IDENTICAL; the known copy is named
+  PASS  ServerAuthorityServer enabled (the engine ships it disabled), same Source -> ENGINE_CHANGED (exit 4), the attribute named
+  PASS  ServerAuthorityClient enabled, same Source -> ENGINE_CHANGED (exit 4), the attribute named
+  PASS  RbxCharacterSounds disabled, same Source -> ENGINE_CHANGED (exit 4), the attribute named
+  PASS  InputSetup moved from RunContext Server to Client, same Source -> ENGINE_CHANGED (exit 4), the attribute named
+  PASS  the StarterPlayer PlayerScriptsLoader moved to RunContext Legacy, same Source -> ENGINE_CHANGED (exit 4), the attribute named
+  PASS  an engine Script whose runContext/enabled the cloud did not record -> UNREADABLE (exit 3), never an engine default
+  PASS    a disabled twin of InputSetup beside the real one: the real one is the engine default, the twin UNEXPECTED
+  PASS  a Script named 'PlayerModule.InputSetup' under StarterPlayer beside the real one (dotted lookalike) -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  the same lookalike carrying InputSetup's exact Source -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  a second RbxCharacterSounds -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  a new module anywhere in the v39 tree -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  one more Script in the v39 tree -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  a server Script at ServerScriptService.ChatServiceRunner -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  a Script at Chat.ChatServiceRunner -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  a server Script nobody mirrored -> DIFFERENT (exit 2), one UNEXPECTED
+  PASS  InputSetup as a LocalScript (the engine's is a Script) -> DIFFERENT, UNEXPECTED
+  PASS  legacy chat scripts present -> DIFFERENT, all four UNEXPECTED (a free-form text channel is never silent)
+  PASS  a StarterPlayerScripts PlayerModule + PlayerScriptsLoader fork on a v39-layout place, flags unreadable -> ambiguous, DIFFERENT, both trees UNEXPECTED
+  PASS    the same with the flags recording the input-action layout -> the fork's 45 UNEXPECTED, the engine's 53 allowed
+  PASS    even with the engine's own v13 Source in the second layout -> ambiguous, DIFFERENT
+  PASS  the v13 layout present but the flags name the input-action layout -> DIFFERENT, its 45 UNEXPECTED, RbxCharacterSounds allowed
+  PASS  CreateDefaultPlayerModule false recorded -> no player-module layout: the 51 UNEXPECTED
+  PASS  RolloutState Default decides nothing -> inferred, IDENTICAL
+
+engine layout: the one engine-defaults.json `targets` records for the stage pair
+  PASS  Hold Fast holding the classic StarterPlayerScripts tree instead of its StarterPlayer one -> ENGINE_CHANGED (exit 4), not IDENTICAL
+  PASS    reported as an ENGINE LAYOUT line
+  PASS    with the committed data (loader not pinned) -> still ENGINE_CHANGED (it wins over UNREADABLE)
+  PASS  Hold Fast with no engine default at all (layout none) -> ENGINE_CHANGED
+  PASS  the test experience holding the StarterPlayer layout (it expects StarterPlayerScripts, v13) -> ENGINE_CHANGED
+  PASS  a stage pair engine-defaults.json has no target for -> ENGINE_CHANGED (no expected layout recorded)
+
+provenance: only a probe --fingerprint --version <n> file of a stage pair at <n>
+  PASS  control: probe's record, version 39, the Hold Fast pair -> no provenance problem
+  PASS  a Studio fingerprint passed as the cloud one (no probe record, same meta, same scripts) -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a probe record that is not open-cloud -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  an unpinned probe (the newest version, maybe a save) -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a file probed at version 38, compared as 39 -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  --version 99 against a v39 file -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  meta.placeVersion 12 under a v39 probe record -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a meta pair that is not a stage target -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a probe record naming another pair than the meta -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a swapped pair (test universe, Hold Fast place) -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  a --studio file that carries a probe record (a cloud fingerprint) -> DIFFERENT (exit 2), a PROVENANCE finding
+  PASS  the same Studio fingerprint as --fingerprint and --studio -> DIFFERENT (PROVENANCE)
+  PASS  stageDiff without a version throws (the CLI requires --version)
+  PASS  stageDiff refuses a version that is not a positive integer (0, -1, 1.5, "39", null)
+  PASS  a hash mismatch -> DIFFERENT, CHANGED with both signatures
+  PASS  the same hash with another byte count -> DIFFERENT (CHANGED)
+  PASS  a mirrored Script disabled after the mirror (same bytes and hash) -> DIFFERENT, CHANGED enabled
+  PASS  a mirrored LocalScript disabled after the mirror (same bytes and hash) -> DIFFERENT, CHANGED enabled
+  PASS  a mirrored Script moved to RunContext Server (same bytes and hash) -> DIFFERENT, CHANGED runContext
+  PASS  a mirrored LocalScript moved to RunContext Client (same bytes and hash) -> DIFFERENT, CHANGED runContext
+  PASS  a Script mirrored disabled and enabled in the cloud -> DIFFERENT (CHANGED enabled false -> true)
+  PASS  runContext/enabled not recorded in the cloud (a fingerprint from before them) -> UNREADABLE, one per Script/LocalScript
+  PASS    and with nothing recorded in the manifest either -> UNREADABLE (side mirror), never IDENTICAL
+  PASS  Main's enabled null in the manifest, Main disabled in the cloud -> UNREADABLE (side mirror, enabled), never IDENTICAL
+  PASS    reported as `UNREADABLE  ServerScriptService.Main (Script): enabled not recorded in the mirror`
+  PASS    a manifest with no runContext/enabled at all, every game Script flipped to Client/disabled in the cloud -> UNREADABLE x3, never IDENTICAL
+  PASS    control: ModuleScripts never carry them, so Balance still matches
+  PASS  a mirrored script missing from the cloud -> DIFFERENT, MISSING
+  PASS  a cloud place holding only engine defaults -> DIFFERENT, all four MISSING
+  PASS  a class mismatch -> DIFFERENT, CLASS with both classes
+  PASS  a mirrored script whose Source the cloud cannot read -> UNREADABLE (exit 3)
+  PASS  unreadable AND missing -> DIFFERENT wins over UNREADABLE
+  PASS  an engine copy changed AND a mirrored Source unreadable -> ENGINE_CHANGED wins over UNREADABLE
+  PASS    an engine copy changed AND an UNEXPECTED script -> DIFFERENT wins over ENGINE_CHANGED
+  PASS  a script Studio could not read (manifest `unreadable`) -> UNREADABLE, side mirror
+  PASS    and absent from the cloud -> DIFFERENT (MISSING)
+  PASS  world.agentHelpers true in the cloud -> DIFFERENT
+  PASS  an AgentHelpers script in the cloud -> DIFFERENT, UNEXPECTED and agentHelpers
+  PASS  two cloud scripts at one mirrored path (duplicate sibling names): one matched, the other UNEXPECTED
+  PASS    whichever comes first: the matching one is taken for the mirror
+  PASS    a disabled twin with the same Source first: the clean one is matched, the twin UNEXPECTED
+  PASS  compareScripts output is sorted and independent of order
+
+--studio: the Studio scripts against the mirror (no allowlist), then every other field
+  PASS  the same scripts and fields -> IDENTICAL; meta.placeVersion 5 -> 39 is an expected difference, not a finding; the cloud's probe record is not a field
+  PASS    the Studio-editor tags were ignored and are listed
+  PASS  isEditorTag: the four editor forms yes, game tags no
+  PASS  --studio, a script added in Studio after the mirror -> DIFFERENT, a STUDIO line
+  PASS  --studio, an engine-default path in Studio (Edit holds none; nothing is allowed there) -> DIFFERENT, a STUDIO line
+  PASS  --studio, AgentHelpers still in Studio -> DIFFERENT, a STUDIO line
+  PASS  --studio, a script edited in Studio after the mirror -> DIFFERENT, a STUDIO line
+  PASS  --studio, a script disabled in Studio after the mirror -> DIFFERENT, a STUDIO line
+  PASS  --studio, a script deleted in Studio after the mirror -> DIFFERENT, a STUDIO line
+  PASS  --studio, a script's class changed in Studio -> DIFFERENT, a STUDIO line
+  PASS  --studio, a Studio fingerprint from before runContext/enabled -> UNREADABLE (studio side)
+  PASS  compareFields: all four meta fields differ -> expected only, no difference
+  PASS  Luau's JSONEncode: an empty table written as [] equals {} (zones, tags)
+  PASS  editor tags only on the cloud side are ignored too
+  PASS  engineFlags: a flag only one side could read is not a difference
+  PASS  engineFlags: a flag both sides read and disagree on -> DIFFERENT, FIELD engineFlags.authorityMode
+  PASS  the workspace part count differs -> DIFFERENT, FIELD world.workspaceParts
+  PASS  a zone's part count differs -> DIFFERENT, FIELD world.zones.Shore
+  PASS  the spawn list differs -> DIFFERENT, FIELD world.spawns
+  PASS  the sloop part count differs -> DIFFERENT, FIELD world.sloopParts
+  PASS  a game tag's count differs -> DIFFERENT, FIELD tags.Buoy
+  PASS  a game tag gone differs -> DIFFERENT, FIELD tags.Berth
+  PASS  the helm seat differs -> DIFFERENT, FIELD helmSeat
+  PASS  a helm seat property differs -> DIFFERENT, FIELD helmSeat.canCollide
+  PASS  a collision rule differs -> DIFFERENT, FIELD collision.charactersShips
+  PASS  the remotes differs -> DIFFERENT, FIELD remotes
+  PASS  a UI position differs -> DIFFERENT, FIELD ui.returnButtonPosition
+  PASS  the lighting differs -> DIFFERENT, FIELD lighting.atmosphereDensity
+  PASS  the voxel kit flag differs -> DIFFERENT, FIELD world.voxelKit
+  PASS  a field the Studio run lacks differs -> DIFFERENT, FIELD extraField
+  PASS  a meta field that is not expected to differ differs -> DIFFERENT, FIELD meta.scriptScope
+  PASS  without --studio no field and no Studio script is compared (IDENTICAL), and the report says so
+  PASS  compareFields leaves the scripts to compareScripts (no scripts.* field)
+
+inputs
+  PASS  a fingerprint parses as an object, as the double-encoded string execute_luau returns, and with a BOM
+  PASS  an empty scripts table (JSONEncode writes [] for it) parses
+  PASS  parseFingerprint refuses not JSON, never quoting the text
+  PASS  parseFingerprint refuses a JSON string that is not JSON inside, never quoting the text
+  PASS  parseFingerprint refuses an array, never quoting the text
+  PASS  parseFingerprint refuses no meta, never quoting the text
+  PASS  parseFingerprint refuses no scripts, never quoting the text
+  PASS  parseFingerprint refuses a readable script without a hash, never quoting the text
+  PASS  parseFingerprint refuses a script without sourceReadable, never quoting the text
+  PASS  parseFingerprint refuses a runContext that is not a string, never quoting the text
+  PASS  parseFingerprint refuses an enabled that is not a boolean, never quoting the text
+  PASS  parseFingerprint refuses engineFlags that are not an object, never quoting the text
+  PASS  stageDiff refuses an incomplete mirror
+  PASS  stageDiff refuses another format
+  PASS  stageDiff refuses no files
+  PASS  stageDiff refuses an empty mirror
+  PASS  stageDiff refuses an entry without a hash
+  PASS  stageDiff refuses an entry whose enabled is not a boolean
+
+summary lines
+  PASS  IDENTICAL: one summary line (the probed version and pair), the layout and its expectation, then the engine defaults it allowed
+  PASS  DIFFERENT: one line per finding (MISSING, CHANGED, UNEXPECTED, ENGINE CHANGED, STUDIO, FIELD) and the expected meta
+  PASS  ENGINE CHANGED on attributes: `enabled engine false, cloud true`
+  PASS  PROVENANCE: the summary names the problem count and --version, one line per problem
+
+foreman stage-diff (CLI): no network, no key, exit 0/2/3/4, a JSON report
+  PASS  IDENTICAL -> exit 0; the report lands beside the fingerprint as <name>.stage-diff.json and records --version
+  PASS  DIFFERENT -> exit 2; --out honoured (folder created); the missing script is named
+  PASS  UNREADABLE -> exit 3
+  PASS  ENGINE_CHANGED -> exit 4, the changed engine copy and its known Source named
+  PASS  --studio, same scripts and fields -> exit 0, both compared
+  PASS  --studio, the cloud world is empty -> exit 2, FIELD world.workspaceParts
+  PASS  --studio, a script edited in Studio after the mirror -> exit 2, STUDIO CHANGED
+  PASS  a Studio fingerprint (meta = the stage pair at v38) passed as --fingerprint -> exit 2, PROVENANCE, never IDENTICAL
+  PASS    the same file as --fingerprint and --studio -> exit 2
+  PASS  --version 99 against a v39 probe file -> exit 2, PROVENANCE (probed at 39, meta 39)
+  PASS  an unpinned probe file -> exit 2, PROVENANCE
+  PASS  no --manifest -> the gamemaster/src-mirror manifest (50 scripts) is used
+
+  flags: --version required, unknown / repeated / valueless flags and stray arguments refused
+  PASS  no --fingerprint -> exit 1, FOREMAN ERROR, no report
+  PASS  --fingerprint without a path -> exit 1, FOREMAN ERROR, no report
+  PASS  no --version -> exit 1, FOREMAN ERROR, no report
+  PASS  --version 0 -> exit 1, FOREMAN ERROR, no report
+  PASS  --version with no value -> exit 1, FOREMAN ERROR, no report
+  PASS  --version "" -> exit 1, FOREMAN ERROR, no report
+  PASS  a misspelled --studo (would skip the Studio comparison) -> exit 1, FOREMAN ERROR, no report
+  PASS  a misspelled --verison -> exit 1, FOREMAN ERROR, no report
+  PASS  probe's --universe -> exit 1, FOREMAN ERROR, no report
+  PASS  --version given twice -> exit 1, FOREMAN ERROR, no report
+  PASS  a stray argument -> exit 1, FOREMAN ERROR, no report
+  PASS  --studio with no value -> exit 1, FOREMAN ERROR, no report
+  PASS  --out with no value -> exit 1, FOREMAN ERROR, no report
+  PASS  a fingerprint file that does not exist -> exit 1, FOREMAN ERROR, no report
+  PASS  a fingerprint that is not JSON -> exit 1, FOREMAN ERROR, no report
+  PASS  an incomplete mirror manifest -> exit 1, FOREMAN ERROR, no report
+  PASS  a manifest that is not JSON -> exit 1, FOREMAN ERROR, no report
+  PASS  --out naming the fingerprint itself -> exit 1, FOREMAN ERROR, no report
+  PASS  an unknown flag that does not look like a flag name is refused without echoing it
+  PASS  the fingerprint --out refused to overwrite is intact
+
+  --out and the inputs: no alias of an input or the key, nothing in .secrets or pipeline, .json only, no link
+  PASS  --out a hard link to the --manifest file -> exit 1, no report, the target byte-identical
+  PASS  --out the --fingerprint reached through a junction -> exit 1, no report, the target byte-identical
+  PASS  --out a .luau path -> exit 1, no report, the target byte-identical
+  PASS  --out the manifest with a trailing dot (Windows drops it) -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch key file itself -> exit 1, no report, the target byte-identical
+  PASS  --out a .json file inside the scratch .secrets -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch .secrets reached through a junction -> exit 1, no report, the target byte-identical
+  PASS  --out a hard link to the scratch key named .json -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch copy's lib/engine-defaults.json -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch copy's committed mirror manifest (another --manifest given) -> exit 1, no report, the target byte-identical
+  PASS  --out a stream on the scratch .secrets folder (.secrets:x.json) -> exit 1, no report, the target byte-identical
+  PASS  --out a stream on a hard link to the scratch key (key-hardlink.json:x.json) -> exit 1, no report, the target byte-identical
+  PASS  --out a stream named as a folder (sub:str/r.json) -> exit 1, no report, the target byte-identical
+  PASS  --out a file under a dangling junction into the scratch .secrets -> exit 1, no report, the target byte-identical
+  PASS  --out a hard link to the scratch copy's lib/engine-defaults.json (not an input) -> exit 1, no report, the target byte-identical
+  PASS  --out the --fingerprint path upper-cased (win32) -> exit 1, no report, the target byte-identical
+  PASS  --out the --manifest path upper-cased (win32) -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch .secrets through a \\?\C:\ device path (win32) -> exit 1, no report, the target byte-identical
+  PASS  --out a .json file in the scratch .secrets as \\localhost\C$\U... -> exit 1, no report, the target byte-identical
+  PASS  --out a .json file in the scratch .secrets as \\127.0.0.1\C$\U... -> exit 1, no report, the target byte-identical
+  PASS  --out a .json file in the scratch .secrets as \\?\UNC\localhos... -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch copy's lib/engine-defaults.json as \\localhost\C$ -> exit 1, no report, the target byte-identical
+  PASS  --out the scratch copy's committed mirror manifest as \\127.0.0.1\C$ -> exit 1, no report, the target byte-identical
+  PASS  --out the --manifest file as \\?\UNC\localhost\C$ -> exit 1, no report, the target byte-identical
+  PASS  --out a hard link to the scratch key as \\localhost\C$ -> exit 1, no report, the target byte-identical
+  PASS  --out a dangling symlink into the scratch .secrets -> exit 1, no report, the target byte-identical
+  PASS  --out a symlink to the --manifest file -> exit 1, no report, the target byte-identical
+  PASS    the scratch key and .secrets are untouched (only openapi-key and fp.json)
+  PASS  input --fingerprint inside the scratch .secrets -> exit 1 before any read (no KEY_READ), no report
+  PASS  input --manifest = the scratch key file -> exit 1 before any read (no KEY_READ), no report
+  PASS  input --studio = a hard link to the scratch key -> exit 1 before any read (no KEY_READ), no report
+  PASS  input --fingerprint = the scratch key reached through a junction -> exit 1 before any read (no KEY_READ), no report
+  PASS  --out = the --studio file -> exit 1, must not overwrite one of its inputs, the --studio bytes intact
+  PASS  --out = the ROBLOX_OPENCLOUD_KEY_FILE key (.json) through a junction -> exit 1, must not overwrite one of its inputs, the key intact
+  PASS  input --manifest = the ROBLOX_OPENCLOUD_KEY_FILE key -> exit 1 before any read (no KEY_READ), no report
+  PASS  input --manifest as \\localhost\C$, --out the local --manifest -> exit 1 before any read (no KEY_READ), no report, the file intact
+  PASS  input --fingerprint in the scratch .secrets as \\127.0.0.1\C$ -> exit 1 before any read (no KEY_READ), no report, the file intact
+  PASS  input --studio = a hard link to the scratch key as \\?\UNC\localhost\C$ -> exit 1 before any read (no KEY_READ), no report, the file intact
+  PASS  input --manifest = the scratch key's hard link as \\localhost\C$ -> exit 1 before any read (no KEY_READ), no report, the file intact
+
+  mutation controls: each guard removed on a scratch copy lets its case through
+  PASS  control: without the stage-diff assertOutputPath call, the hard-linked --manifest is overwritten
+  PASS  control: without the .json rule, report.luau is written
+  PASS  control: without the .secrets rule, a report lands in .secrets
+  PASS  control: without the pipeline rule, lib/engine-defaults.json is overwritten
+  PASS  control: without the sameFile rule, an upper-cased alias of --fingerprint is overwritten
+  PASS  control: without the link rule, the write follows a symlink and overwrites its target
+  PASS  control: without the alternate-data-stream rule, a report lands as a stream on the .secrets folder
+  PASS  control: without the hard-link rule, a hard link to lib/engine-defaults.json overwrites it
+  PASS  control: without the output local-drive rule, a \\localhost\C$ alias plants a report in .secrets
+  PASS  control: without the input local-drive rule, --fingerprint <\\localhost\C$ alias of a file in .secrets> is read and compared
+  PASS  control: without the input rule, --manifest = the key file is read (KEY_READ)
+
+ALL STAGE DIFF TESTS PASSED
+
+# exit code 0

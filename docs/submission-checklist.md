@@ -1,0 +1,86 @@
+# Submission checklist
+
+Each line of the assignment, where it is met in this repository, and what is missing. Checked
+2026-12-06. "Gap" rows are stated plainly so nothing has to be discovered by the grader.
+
+## 1. Project requirements
+
+| Requirement | Status | Where |
+|---|---|---|
+| A complete, functional application (web, mobile or desktop) | Met | VoxelWars, a Roblox game that runs on PC and phone. Live as version 806. `src/`, `screenshots/app/` |
+| More than one AI model and tool | Met | Five Claude models in ten roles; Meshy; Nano Banana 2; Blender; a local music model; Gemini; five tool bridges. README section 3 |
+| Knowing which tool to use when, and coordinating them | Met | README section 3, "How they were coordinated" and "Why each tool where it is" |
+| Prompt, context, spec and loop engineering; model selection | Met | `docs/prompt-engineering.md` section 3 |
+
+## 2. The six SDLC areas
+
+| Area | Item | Status | Where |
+|---|---|---|---|
+| Planning | Purpose and scope | Met | `docs/project-plan.md` sections 1, 2 |
+| | Constraints and assumptions | Met | sections 3, 4 |
+| | A full software plan | Met | `docs/project-plan.md`; 14 approved plans in `docs/planning/approved-plans/` |
+| Requirements | Functional and non-functional | Met | `docs/requirements.md` sections 1, 2 |
+| | User personas | Met, written at submission | section 3. See "Gaps" |
+| | User stories | Met, written at submission | section 4 |
+| Design | System design | Met | `docs/architecture.md`; nine blueprints in `docs/architecture/` |
+| | UI and UX plan | Met | `docs/architecture.md` section 9; boards in `screenshots/planning/`; `studio-build/ui/CONTRACT-*.md` |
+| | Design decisions explained | Met | `docs/architecture.md` sections 9, 10 |
+| Implementation | AI used to generate, improve, refine | Met | `src/`; 1,281 delegations; `docs/agent-reports/` |
+| | Evolution through iterations | Met | README section 2 (two tables); `docs/project-records/commit-log.txt`; `other-games/` |
+| Testing | A testing strategy | Met | `docs/testing.md` (nine layers) |
+| | Manual and automated tests | Met | 146 in-game checks in `src/ServerStorage/VoxelTest/`; `tools/pipeline/tests/`; play reports |
+| | Verified behaviour | Met | `docs/test-results/` (967 checks pass); gate clean on 166 scripts; published-version proof |
+| Documentation | Clear, organised documentation | Met | `README.md`, `docs/` |
+
+## 3. Evidence of the AI workflow
+
+| Requirement | Status | Where |
+|---|---|---|
+| Screenshots of all prompts | Met as renders | `screenshots/prompts/` (239), `screenshots/prompts-studio/` (232). See "Gaps" |
+| Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
+| Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
+| Iterations: improving prompts | Met | `docs/prompt-engineering.md` section 2 |
+| Iterations: dealing with bugs, results | Met | `docs/testing.md` section 10; `docs/ai-engineering-evidence.md` sections 3 to 5 |
+| AI produced useful results | Met | README section 4, "What the AI did well" |
+| AI made mistakes, failed or misled | Met | README section 4 (17 cases); 37 in the two evidence records |
+| I questioned, corrected or rejected AI output | Met | README section 4 (18 prompts); 43 in the two evidence records; `screenshots/decisions/` |
+
+## 4. What must be submitted
+
+| Requirement | Status | Where |
+|---|---|---|
+| Public GitHub repository | **Open** | The repository exists locally. Making it public is my last step |
+| All source code | Met | `src/`, `studio-build/`, `tools/`, `other-games/*/src/` |
+| All required assets | Partly. See "Gaps" | Scripts and build chunks are here; binary art is not |
+| A `/screenshots` folder | Met | `screenshots/`, with an index in `screenshots/README.md` |
+| Screenshots of the completed application | Met | `screenshots/app/` (90) |
+| Intermediate development steps | Met | `screenshots/development/`, `screenshots/planning/` |
+| Organised and named | Met | Numbered, dated, indexed |
+| README: project overview | Met | Section 1 |
+| README: architecture summary | Met | Section 2 |
+| README: AI models and tools | Met | Section 3 |
+| README: AI engineering analysis | Met | Section 4 |
+| README: engineering reflection | Met | Section 5 |
+| README: supporting documentation | Met | Section 6 |
+| `architecture.md` | Met | `architecture.md` (pointer) and `docs/architecture.md` |
+| `security.md` | Met | `security.md` (pointer) and `docs/security.md` |
+| `CLAUDE.md` or equivalent | Met | `CLAUDE.md`, `.claude/agents/` |
+| Other context files | Met | `docs/context/`, `docs/planning/`, `other-games/*/docs/prompts/` |
+
+## 5. Gaps, stated plainly
+
+| Gap | Why | What stands in for it |
+|---|---|---|
+| Prompt images are renders of the transcripts, not captures of the app window | The work ran for ten weeks and was not screenshotted as it happened | Every prompt, word for word and timestamped, from the app's own saved transcripts. Each page says how it was made |
+| No prompts before 22 September 2026 | The app no longer keeps those transcripts | Five from the input history; the kickoff prompts in `docs/context/`; the decision and session logs in `docs/project-records/` |
+| No prompts from the Hype Drop build | It ran on a second PC | My decisions quoted in `other-games/hype-drop/docs/state.json` |
+| The claude.ai chat that made VoxelWars' first build is not captured | Its share link needs a sign-in | My paste of that chat's own summary is prompt P002a; its 27 scripts were reviewed in `docs/agent-reports/v1/luau-reviewer.md` |
+| Gemini's output is not here | I used it outside these sessions | Prompt S118 says what I used it for |
+| Personas and user stories were not written during the build | The agent system did not ask for them | Written at submission from recorded decisions, and labelled so. Listed as a lesson in README section 5 |
+| Requirements, plan, security and testing documents cover VoxelWars only | VoxelWars is the application submitted | Each other game has a README and its own blueprint, bug list and reports |
+| The game cannot be played by the grader | It is private on Roblox until I open it; Roblox limits new games to 16+ | Screenshots of the real build. Heavyweight Harvest is public |
+| Binary art (models, textures, sounds) is not in the repository | Size, and some sound and icon assets are Roblox library items that are not mine to redistribute | The scripts that generate the models; the asset id lists; renders in the screenshot folders |
+| A clone cannot rebuild the game by itself | The source of truth is a Roblox place; scripts are mirrored from it | `src/` holds every script; `studio-build/` holds the chunks that rebuild GUI and world |
+| Three of five tool test files do not run from a clone | They expect the original repository's folder layout | Their output from the original repository is in `docs/test-results/` |
+| Two real players have never fought each other; no live server has run 60 players | It needs people I did not have | Stated in `docs/testing.md` section 11 and `docs/security.md` section 5 |
+| Git history is short | This is an extract; the original holds third-party kit source and must stay private | `docs/project-records/commit-log.txt`: 1,179 commit subjects with dates |

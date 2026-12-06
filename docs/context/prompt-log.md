@@ -943,3 +943,53 @@ Not now
 ### P236 — 2026-12-01 15:50 UTC — session 4ea8ef1c
 
 Covered it
+
+
+## Addendum: three prompts sent with image attachments
+
+These were missed by the first extraction because their transcript lines hold the attached images. Each is numbered after the prompt it follows.
+
+### P002a — 2026-10-28 19:25 UTC — session 5533faa8 — 14 images attached
+
+@"C:\Users\aiden\Downloads\voxelwars-src.zip"
+
+<pasted_content id="5e67">
+The new VoxelWars build is installed in your open Studio place and playtested. It’s a Hypixel-style network: one lobby with a PLAY menu that queues you into any of six games, each running in its own arena so several matches can go at once.
+What I checked in a solo Studio playtest, with no script errors:
+
+* Bed Wars: generators pay out, the shop sells items, placed wool comes out in your team colour, and map blocks can’t be broken. You respawn after 5 seconds while your bed stands.
+* Sky Wars: the glass cages drop after 5 seconds.
+* Duels: spawns you with the iron sword kit.
+* TNT Run: the floor falls away under you.
+* Spleef: the shovel breaks snow instantly.
+* Murder Mystery: assigns roles and gives out the bow.
+* End of a match: sends you back to the lobby and removes the arena.
+
+Two-player fights, Sky Wars chest loot and Murder Mystery gold pickups only make sense with more than one player, so I haven’t tested those yet.
+Controls:
+
+* Number keys or the mouse wheel pick a hotbar slot.
+* Left-click attacks a player, and holding it breaks a block.
+* Right-click places a block (hold it to bridge) or eats food.
+* E opens the shop.
+* Q closes the shop or menu.
+
+Before you share it:
+
+* Solo testing is on. In Studio, every game starts with just you. Live servers use each game’s real minimum, set by `AllowSoloInStudio` in `Shared.Config`.
+* Your old Bed Wars version is still there. It’s in `ServerStorage.Archive_BedWarsV1`, switched off, if you want to compare or bring anything back.
+* Saving needs API access. Wins and kills only save once you turn on Studio API access in Game Settings.
+* The changes aren’t saved yet. Save or publish the place yourself to keep them.
+
+To add another game, drop a module into `Server/Modes` and add its name to `MODE_ORDER` in `Main`. The top of `MatchService` lists what a mode can define.
+A good next step is a 2-player local test (Test tab → Clients and Servers) to try PvP, kill credit and the win conditions.
+The zip is a backup copy of all the scripts now in the place.
+</pasted_content id="5e67">
+
+### P010a — 2026-10-29 14:32 UTC — session 5533faa8 — 14 images attached
+
+Now that we have the base idea on the ground. We need assets and ui to match the attached screenshot. We need to plan out the hub area with shops, upgrades, and figure out if it's better to have the minigames as their own experience and have a portal attached or to just build it all in one.
+
+### P037a — 2026-11-04 01:20 UTC — session a062a4e4 — 20 images attached
+
+Let me be able to test everything in the training grounds. Right now it just lets me auto. Sword swing should just be one swing attack. Animations should work with jumping, crouching, sprinting, keeper looks good. Although the animation will sometimes spin his arm and hammer around. This is relatively small stuff. I included screenshots of other roblox games that share a similar genre and compared maps and ui. These games both share 100+ ccu and the quality is noticeably better than compared to ours. To me the assets look more fleshed out. High quality animations within the ui and character movement. Environments contain high quality audio and visuals.
