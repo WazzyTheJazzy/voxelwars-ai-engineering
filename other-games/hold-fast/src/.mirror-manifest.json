@@ -1,0 +1,468 @@
+{
+  "format": "t-interactive-mirror/1",
+  "at": "2026-10-09T16:44:30.304Z",
+  "place": {
+    "placeVersion": 214,
+    "placeId": 111785691949117,
+    "name": "HOLD FAST",
+    "gameId": 10767863521
+  },
+  "complete": true,
+  "count": 50,
+  "total": 50,
+  "missing": [],
+  "unreadable": [],
+  "problems": [],
+  "files": {
+    "ReplicatedStorage/Shared/CannonMath.luau": {
+      "path": "ReplicatedStorage.Shared.CannonMath",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 101,
+      "bytes": 3575,
+      "hash": 3783585277
+    },
+    "ReplicatedStorage/Shared/Config/Balance.luau": {
+      "path": "ReplicatedStorage.Shared.Config.Balance",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 781,
+      "bytes": 40276,
+      "hash": 2205423296
+    },
+    "ReplicatedStorage/Shared/Config/Content.luau": {
+      "path": "ReplicatedStorage.Shared.Config.Content",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 845,
+      "bytes": 30168,
+      "hash": 2377610445
+    },
+    "ReplicatedStorage/Shared/DayMath.luau": {
+      "path": "ReplicatedStorage.Shared.DayMath",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 16,
+      "bytes": 495,
+      "hash": 3223637575
+    },
+    "ReplicatedStorage/Shared/GuideRules.luau": {
+      "path": "ReplicatedStorage.Shared.GuideRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 955,
+      "bytes": 35283,
+      "hash": 1191955197
+    },
+    "ReplicatedStorage/Shared/GuideTrailRules.luau": {
+      "path": "ReplicatedStorage.Shared.GuideTrailRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 959,
+      "bytes": 33422,
+      "hash": 590110417
+    },
+    "ReplicatedStorage/Shared/ShipMath.luau": {
+      "path": "ReplicatedStorage.Shared.ShipMath",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 51,
+      "bytes": 2032,
+      "hash": 1792200756
+    },
+    "ReplicatedStorage/Shared/VoxelParts.luau": {
+      "path": "ReplicatedStorage.Shared.VoxelParts",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 80,
+      "bytes": 2509,
+      "hash": 3777051255
+    },
+    "ServerScriptService/Main.server.luau": {
+      "path": "ServerScriptService.Main",
+      "className": "Script",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 699,
+      "bytes": 31093,
+      "hash": 243990093
+    },
+    "ServerScriptService/Services/AiShipService.luau": {
+      "path": "ServerScriptService.Services.AiShipService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 674,
+      "bytes": 24556,
+      "hash": 1795792483
+    },
+    "ServerScriptService/Services/BankService.luau": {
+      "path": "ServerScriptService.Services.BankService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 838,
+      "bytes": 31121,
+      "hash": 3249524947
+    },
+    "ServerScriptService/Services/BoardingService.luau": {
+      "path": "ServerScriptService.Services.BoardingService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 780,
+      "bytes": 29126,
+      "hash": 1861589310
+    },
+    "ServerScriptService/Services/CannonService.luau": {
+      "path": "ServerScriptService.Services.CannonService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 444,
+      "bytes": 15134,
+      "hash": 3571183714
+    },
+    "ServerScriptService/Services/CargoService.luau": {
+      "path": "ServerScriptService.Services.CargoService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1812,
+      "bytes": 65169,
+      "hash": 65321479
+    },
+    "ServerScriptService/Services/ChartService.luau": {
+      "path": "ServerScriptService.Services.ChartService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 576,
+      "bytes": 21120,
+      "hash": 3927564640
+    },
+    "ServerScriptService/Services/CourseService.luau": {
+      "path": "ServerScriptService.Services.CourseService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 377,
+      "bytes": 14233,
+      "hash": 2960137505
+    },
+    "ServerScriptService/Services/CrewRules.luau": {
+      "path": "ServerScriptService.Services.CrewRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 117,
+      "bytes": 4367,
+      "hash": 1460124725
+    },
+    "ServerScriptService/Services/CrewService.luau": {
+      "path": "ServerScriptService.Services.CrewService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 759,
+      "bytes": 26754,
+      "hash": 1516477804
+    },
+    "ServerScriptService/Services/FriendsPort.luau": {
+      "path": "ServerScriptService.Services.FriendsPort",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 278,
+      "bytes": 9266,
+      "hash": 3976461167
+    },
+    "ServerScriptService/Services/HarborRegistry.luau": {
+      "path": "ServerScriptService.Services.HarborRegistry",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 942,
+      "bytes": 29161,
+      "hash": 273744735
+    },
+    "ServerScriptService/Services/HelmService.luau": {
+      "path": "ServerScriptService.Services.HelmService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 479,
+      "bytes": 16879,
+      "hash": 2580850090
+    },
+    "ServerScriptService/Services/HullService.luau": {
+      "path": "ServerScriptService.Services.HullService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 780,
+      "bytes": 26342,
+      "hash": 1422212125
+    },
+    "ServerScriptService/Services/LoadoutService.luau": {
+      "path": "ServerScriptService.Services.LoadoutService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 243,
+      "bytes": 8699,
+      "hash": 1600612905
+    },
+    "ServerScriptService/Services/MatchmakingRules.luau": {
+      "path": "ServerScriptService.Services.MatchmakingRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 289,
+      "bytes": 11169,
+      "hash": 1415009649
+    },
+    "ServerScriptService/Services/MatchmakingService.luau": {
+      "path": "ServerScriptService.Services.MatchmakingService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1772,
+      "bytes": 61126,
+      "hash": 363626663
+    },
+    "ServerScriptService/Services/PlayerData.luau": {
+      "path": "ServerScriptService.Services.PlayerData",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1753,
+      "bytes": 57582,
+      "hash": 119306000
+    },
+    "ServerScriptService/Services/PlayerSchema.luau": {
+      "path": "ServerScriptService.Services.PlayerSchema",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 108,
+      "bytes": 2245,
+      "hash": 389928830
+    },
+    "ServerScriptService/Services/ProjectileService.luau": {
+      "path": "ServerScriptService.Services.ProjectileService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 211,
+      "bytes": 6602,
+      "hash": 1927583660
+    },
+    "ServerScriptService/Services/RateLimiter.luau": {
+      "path": "ServerScriptService.Services.RateLimiter",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 38,
+      "bytes": 1124,
+      "hash": 2139290368
+    },
+    "ServerScriptService/Services/SeatStation.luau": {
+      "path": "ServerScriptService.Services.SeatStation",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 392,
+      "bytes": 13271,
+      "hash": 3705070094
+    },
+    "ServerScriptService/Services/ShipController.luau": {
+      "path": "ServerScriptService.Services.ShipController",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 460,
+      "bytes": 15930,
+      "hash": 147181862
+    },
+    "ServerScriptService/Services/ShipRegistry.luau": {
+      "path": "ServerScriptService.Services.ShipRegistry",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 926,
+      "bytes": 32465,
+      "hash": 2254176095
+    },
+    "ServerScriptService/Services/ShipwrightService.luau": {
+      "path": "ServerScriptService.Services.ShipwrightService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 343,
+      "bytes": 11635,
+      "hash": 56915856
+    },
+    "ServerScriptService/Services/StealRules.luau": {
+      "path": "ServerScriptService.Services.StealRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 285,
+      "bytes": 9645,
+      "hash": 4268831888
+    },
+    "ServerScriptService/Services/StealService.luau": {
+      "path": "ServerScriptService.Services.StealService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1506,
+      "bytes": 57612,
+      "hash": 1959818926
+    },
+    "ServerScriptService/Services/TeleportPort.luau": {
+      "path": "ServerScriptService.Services.TeleportPort",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 233,
+      "bytes": 7339,
+      "hash": 975906405
+    },
+    "ServerScriptService/Services/TreasureSpawner.luau": {
+      "path": "ServerScriptService.Services.TreasureSpawner",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 166,
+      "bytes": 5168,
+      "hash": 2952812724
+    },
+    "ServerScriptService/Services/TutorialService.luau": {
+      "path": "ServerScriptService.Services.TutorialService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 441,
+      "bytes": 15663,
+      "hash": 1756705624
+    },
+    "StarterGui/CrewGui/CrewController.client.luau": {
+      "path": "StarterGui.CrewGui.CrewController",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 747,
+      "bytes": 25283,
+      "hash": 1358134308
+    },
+    "StarterGui/CrewGui/UIAnimations.client.luau": {
+      "path": "StarterGui.CrewGui.UIAnimations",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 114,
+      "bytes": 4293,
+      "hash": 2081239898
+    },
+    "StarterGui/ShipHud/GuideTrail.luau": {
+      "path": "StarterGui.ShipHud.GuideTrail",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1671,
+      "bytes": 56860,
+      "hash": 2405616272
+    },
+    "StarterGui/ShipHud/GuideView.luau": {
+      "path": "StarterGui.ShipHud.GuideView",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1944,
+      "bytes": 65488,
+      "hash": 1545637056
+    },
+    "StarterGui/ShipHud/HudController.client.luau": {
+      "path": "StarterGui.ShipHud.HudController",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 2133,
+      "bytes": 77446,
+      "hash": 816602781
+    },
+    "StarterGui/ShipHud/UIAnimations.client.luau": {
+      "path": "StarterGui.ShipHud.UIAnimations",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 63,
+      "bytes": 2336,
+      "hash": 3772548571
+    },
+    "StarterGui/ShipwrightGui/ShipwrightController.client.luau": {
+      "path": "StarterGui.ShipwrightGui.ShipwrightController",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 932,
+      "bytes": 33542,
+      "hash": 79085097
+    },
+    "StarterGui/ShipwrightGui/UIAnimations.client.luau": {
+      "path": "StarterGui.ShipwrightGui.UIAnimations",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 108,
+      "bytes": 4176,
+      "hash": 3216293450
+    },
+    "StarterPlayer/StarterPlayerScripts/ChartController.client.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.ChartController",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 91,
+      "bytes": 3786,
+      "hash": 1627192467
+    },
+    "StarterPlayer/StarterPlayerScripts/DeckFollow.client.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.DeckFollow",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 300,
+      "bytes": 12389,
+      "hash": 379552847
+    },
+    "StarterPlayer/StarterPlayerScripts/ShipVisuals.client.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.ShipVisuals",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 634,
+      "bytes": 23862,
+      "hash": 2734292569
+    },
+    "StarterPlayer/StarterPlayerScripts/StealView.client.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.StealView",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 361,
+      "bytes": 12485,
+      "hash": 700835823
+    }
+  }
+}

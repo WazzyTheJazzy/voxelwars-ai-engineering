@@ -1,0 +1,626 @@
+[
+ {
+  "name": "Rod_Twig",
+  "category": "rod",
+  "tris": 12060,
+  "size": [
+   0.42,
+   0.56,
+   7.06
+  ],
+  "notes": "Tip toward front (-Z), handle/reel at +Z end.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rod_Oak",
+  "category": "rod",
+  "tris": 17372,
+  "size": [
+   0.49,
+   0.66,
+   7.02
+  ],
+  "notes": "Tip toward front (-Z), handle/reel at +Z end.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rod_Fiberglass",
+  "category": "rod",
+  "tris": 16876,
+  "size": [
+   0.47,
+   0.68,
+   7.02
+  ],
+  "notes": "Tip toward front (-Z), handle/reel at +Z end.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rod_Carbon",
+  "category": "rod",
+  "tris": 16558,
+  "size": [
+   0.5,
+   0.71,
+   7.02
+  ],
+  "notes": "Tip toward front (-Z), handle/reel at +Z end.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rod_Lantern",
+  "category": "rod",
+  "tris": 17026,
+  "size": [
+   0.49,
+   0.78,
+   7.02
+  ],
+  "notes": "Tip toward front (-Z). Lantern glass is glow_yellow (make Neon / add PointLight near tip).",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rod_Abyss",
+  "category": "rod",
+  "tris": 17184,
+  "size": [
+   0.51,
+   0.88,
+   7.54
+  ],
+  "notes": "Tip toward front (-Z). Reel eye + tip orb are glow_cyan.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Lurker_Head",
+  "category": "monster",
+  "tris": 17861,
+  "size": [
+   26,
+   22,
+   28.0
+  ],
+  "notes": "Eye sockets are empty. Place one Lurker_Eye at each eyeOffsets entry (Roblox studs, relative to the head origin = bbox center, head unrotated; left eye first). Eyes face front (-Z) like the head. Mouth is open (lower jaw dropped). Small glow_cyan cheek spots can be Neon too.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "eyeOffsets": [
+   [
+    -6.28,
+    4.04,
+    -10.53
+   ],
+   [
+    6.28,
+    4.04,
+    -10.53
+   ]
+  ]
+ },
+ {
+  "name": "Lurker_Eye",
+  "category": "monster",
+  "tris": 14800,
+  "size": [
+   6.04,
+   6.04,
+   3.16
+  ],
+  "notes": "Pupil slit faces front (-Z). Origin = bbox center.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Dock_Deck",
+  "category": "dock",
+  "tris": 4224,
+  "size": [
+   10,
+   1.01,
+   10
+  ],
+  "notes": "Tiles seamlessly on a 10x10 grid (planks run along X, half-gaps at the Z edges). Top surface at +0.5.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Dock_Post",
+  "category": "dock",
+  "tris": 6824,
+  "size": [
+   1.44,
+   20.02,
+   1.44
+  ],
+  "notes": "Origin center. Rope wrap near the top.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Dock_Railing",
+  "category": "dock",
+  "tris": 7936,
+  "size": [
+   10,
+   3.0,
+   0.6
+  ],
+  "notes": "Segment spans X; posts at both ends (shared when tiled 10 apart).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Stall_Market",
+  "category": "building",
+  "tris": 16270,
+  "size": [
+   14.1,
+   11.0,
+   10.17
+  ],
+  "notes": "Blank cream sign board on top of the awning. signPanel = center of its flat front face (Roblox studs from the origin, face points -Z) and its width x height.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    4.25,
+    -1.75
+   ],
+   "size": [
+    8.0,
+    1.9
+   ]
+  }
+ },
+ {
+  "name": "Stall_RodShop",
+  "category": "building",
+  "tris": 14202,
+  "size": [
+   14.1,
+   11.0,
+   9.69
+  ],
+  "notes": "Blank cream sign board on top of the awning. signPanel = center of its flat front face (Roblox studs from the origin, face points -Z) and its width x height.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    4.25,
+    -1.99
+   ],
+   "size": [
+    8.0,
+    1.9
+   ]
+  }
+ },
+ {
+  "name": "Beacon",
+  "category": "prop",
+  "tris": 8984,
+  "size": [
+   3.14,
+   6.95,
+   3.0
+  ],
+  "notes": "Origin center. Fire bowl open at the top; add flame at the top center.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Leaderboard_Board",
+  "category": "prop",
+  "tris": 8194,
+  "size": [
+   12.1,
+   14,
+   1.1
+  ],
+  "notes": "Flat cream text panel on the front (-Z). signPanel = center of the panel face in Roblox studs from the origin + width x height. The bbox front face is ~0.05 studs in front of the panel, so a SurfaceGui on Face=Front also works.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    -0.7,
+    -0.45
+   ],
+   "size": [
+    9.6,
+    7.6
+   ]
+  }
+ },
+ {
+  "name": "Aquarium_Pedestal",
+  "category": "aquarium",
+  "tris": 8652,
+  "size": [
+   6,
+   3.06,
+   6.02
+  ],
+  "notes": "Round base/column with a rounded-square 5.2 top (so the 5x5 tank corners do not overhang). Top surface at +1.5 from origin; Aquarium_Glass sits on it.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Aquarium_Glass",
+  "category": "aquarium",
+  "tris": 3880,
+  "size": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "notes": "Open top. Glass panes = ice color, rim/base = brass.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "CollectPad",
+  "category": "aquarium",
+  "tris": 8292,
+  "size": [
+   8,
+   1.0,
+   8
+  ],
+  "notes": "Coin symbol + center disc are glow_yellow / gold.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Plot_Floor",
+  "category": "aquarium",
+  "tris": 8846,
+  "size": [
+   40.3,
+   1.03,
+   30.3
+  ],
+  "notes": "Plank surface at +0.49 from origin (brass corner caps overhang 0.15, bbox 40.3 x 30.3).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Tree_Pine",
+  "category": "nature",
+  "tris": 2168,
+  "size": [
+   7.71,
+   22.16,
+   7.83
+  ],
+  "notes": "Origin = bbox center (base is at -11).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Tree_Round",
+  "category": "nature",
+  "tris": 2508,
+  "size": [
+   12.24,
+   17.67,
+   11.89
+  ],
+  "notes": "Origin = bbox center (base is at -9).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Bush",
+  "category": "nature",
+  "tris": 2942,
+  "size": [
+   6.07,
+   3.64,
+   5.94
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rock_A",
+  "category": "nature",
+  "tris": 2400,
+  "size": [
+   6.65,
+   3.43,
+   5.4
+  ],
+  "notes": "Spec says 3-10 studs.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rock_B",
+  "category": "nature",
+  "tris": 2800,
+  "size": [
+   9.14,
+   4.61,
+   6.64
+  ],
+  "notes": "Spec says 3-10 studs.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Rock_C",
+  "category": "nature",
+  "tris": 1800,
+  "size": [
+   3.36,
+   2.92,
+   2.92
+  ],
+  "notes": "Spec says 3-10 studs.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Reeds",
+  "category": "nature",
+  "tris": 624,
+  "size": [
+   3.67,
+   5.76,
+   3.36
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Cattails",
+  "category": "nature",
+  "tris": 1692,
+  "size": [
+   2.89,
+   5.65,
+   2.91
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "LilyPad",
+  "category": "pond",
+  "tris": 680,
+  "size": [
+   3.95,
+   0.21,
+   3.98
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "LilyFlower",
+  "category": "pond",
+  "tris": 2856,
+  "size": [
+   1.52,
+   1.19,
+   1.52
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Log",
+  "category": "pond",
+  "tris": 2312,
+  "size": [
+   10.14,
+   2.22,
+   2
+  ],
+  "notes": "Long axis = X.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Buoy",
+  "category": "pond",
+  "tris": 4492,
+  "size": [
+   2.64,
+   5.0,
+   2.64
+  ],
+  "notes": "Flat white sign plate for the zone name faces front (-Z): face center (0, 0.8, -0.29) from origin, 2.2 x 0.95 studs (dark red border). Top lamp is glow_yellow.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Boat",
+  "category": "prop",
+  "tris": 5514,
+  "size": [
+   5.82,
+   2.85,
+   13.83
+  ],
+  "notes": "Bow toward front (-Z).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Lantern",
+  "category": "prop",
+  "tris": 4340,
+  "size": [
+   0.96,
+   1.99,
+   0.95
+  ],
+  "notes": "Hanging ring at top. Glass core is glow_yellow; add the light at the center.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Bobber",
+  "category": "prop",
+  "tris": 5324,
+  "size": [
+   0.73,
+   1.25,
+   0.73
+  ],
+  "notes": "Antenna up.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Crate",
+  "category": "prop",
+  "tris": 5888,
+  "size": [
+   3.0,
+   3.18,
+   3.02
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ },
+ {
+  "name": "Barrel",
+  "category": "prop",
+  "tris": 8924,
+  "size": [
+   2.6,
+   3.57,
+   2.6
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true
+ }
+]

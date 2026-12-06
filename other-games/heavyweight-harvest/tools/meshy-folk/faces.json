@@ -1,0 +1,22 @@
+{
+ "Hattie": {"A": ["hhhhhh", "hsssss", "sWssWs", "sEssEs", "PMssMP", "ssMMss"],
+            "B": ["hhhhhhhh", "hhhsssss", "hsssssss", "sWEssWEs", "sEEssEEs", "PPssssPP", "sMssssMs", "ssMMMMss"]},
+ "Pip": {"A": ["hhhhhh", "hhsshh", "sWssWs", "sEssEs", "FMWWMF", "ssMMss"],
+         "B": ["hhhhhhhh", "hhsshhsh", "hsssssss", "sWEssWEs", "sEEssEEs", "FsFssFsF", "ssMWWMss", "sssMMsss"]},
+ "Theo": {"A": ["hhhhhh", "hhhhsh", "GWGGWG", "GEGGEG", "PMWWMP", "ssMMss"],
+          "B": ["hhhhhhhh", "hhhhhssh", "hsssssss", "GWEGGWEG", "GEEGGEEG", "PssssssP", "sMWWWWMs", "ssMMMMss"]},
+ "Fern": {"A": ["hhhhhh", "hhhhhh", "hWssWh", "hEssEh", "hPssPh", "hsMMsh"],
+          "B": ["hhhhhhhh", "hhhhhhhh", "hssssssh", "hWEssWEh", "hEEssEEh", "hPPssPPh", "hssMMssh", "hssssssh"]},
+ "Mabel": {"A": ["hhhhhh", "hsssss", "GWGGWG", "GEGGEG", "PMssMP", "ssMMss"],
+           "B": ["hhhhhhhh", "hhssssss", "hsssssss", "GWEGGWEG", "GEEGGEEG", "PPssssPP", "sMssssMs", "ssMMMMss"]},
+ "Bert": {"A": ["hhhhhh", "hsssss", "ssssss", "sEssEs", "PhhhhP", "ssssss"],
+          "B": ["hhhhhhhh", "hsssssss", "hsssssss", "ssssssss", "sEEssEEs", "PhhhhhhP", "shhsshhs", "ssssssss"]},
+ "Rosie": {"A": ["hhhhhh", "hsssss", "sWssWs", "sEssEs", "PMssMP", "ssMMss"],
+           "B": ["hhhhhhhh", "hsssssss", "hsssssss", "sWEssWEs", "sEEssEEs", "PPssssPP", "sMssssMs", "ssMMMMss"]},
+ "Board": {"A": ["ssssss", "ssssss", "sWssWs", "sEssEs", "hhMMhh", "hhhhhh"],
+           "B": ["ssssssss", "ssssssss", "ssssssss", "sWEssWEs", "sEEssEEs", "hssssssh", "hhMssMhh", "hhhMMhhh"]},
+ "Parent": {"A": ["hhhhhh", "hhsssh", "hWssWh", "hEssEh", "hPssPh", "hsMMsh"],
+            "B": ["hhhhhhhh", "hhhsssss", "hsssssss", "hWEssWEh", "hEEssEEh", "hPssssPh", "hMssssMh", "hsMMMMsh"]},
+ "Child": {"A": ["hhhhhh", "hhhhhh", "sWssWs", "sEssEs", "PMWWMP", "ssMMss"],
+           "B": ["hhhhhhhh", "hhhhhhhh", "hsssssss", "sWEssWEs", "sEEssEEs", "PPssssPP", "ssMWWMss", "sssMMsss"]}
+}

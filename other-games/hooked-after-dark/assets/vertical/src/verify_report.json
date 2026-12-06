@@ -1,0 +1,38 @@
+{
+ "DropRing": {
+  "deckTopY": 1.0,
+  "deckTopSamples": 360,
+  "deckTopShare": 0.897,
+  "holeInnerRadius_vertices": 34.046,
+  "holeInnerRadius_edges": 34.0,
+  "anythingAtCentre": null,
+  "bboxMinY": -4.96,
+  "bboxMaxY": 4.96,
+  "bboxCentre": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "railingGapWidthStuds_at_r45": 10.23,
+  "railingGapCentreDeg_glTF": 90.0,
+  "railingGapNote": "glTF angle 90 deg = +Z in glTF = Blender -Y = Roblox -Z after the pack yaw"
+ },
+ "Cliff_Ledge": {
+  "ledgeTopY": 2.5,
+  "ledgeTopShare": 1.0,
+  "maxTopSurfaceY": 2.5,
+  "poolFloorY": 1.5,
+  "poolOpening": [
+   8.0,
+   5.99
+  ],
+  "bboxMinY": -4.906,
+  "bboxMaxY": 4.906,
+  "bboxCentre": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "backFaceZ_glTF": -7.0
+ }
+}

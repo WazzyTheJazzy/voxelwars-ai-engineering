@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-22T14:18:45.260Z",
+  "mirror": {
+    "at": "2026-09-22T14:18:44.991Z",
+    "place": {
+      "placeVersion": 2,
+      "placeId": 93192502175966,
+      "name": "Untitled Experience",
+      "gameId": 10767598592
+    },
+    "count": 6,
+    "total": 6,
+    "complete": true
+  },
+  "files": 6,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

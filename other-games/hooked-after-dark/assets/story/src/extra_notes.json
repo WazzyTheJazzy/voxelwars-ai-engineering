@@ -1,0 +1,8 @@
+{
+ "Brainrot_Meteor": {
+  "notes": "Fissures + crystals are painted bright and saturated (rainbow): make the crystal tips / crack glow with a PointLight or a Neon overlay part; the texture alone stays readable in the dark."
+ },
+ "Lake_Sign": {
+  "notes": "Front (-Z after the pack yaw) carries a flat, blank, light cream panel for the SurfaceGui text; its measured size/centre/face plane are in textPanel."
+ }
+}

@@ -1,0 +1,16 @@
+=== ENGINE DEFAULTS: the v132 Roblox PlayerModule update (cycle 11 step 8) ===
+Why: the stage-diff of HOLD FAST v132 (Version History: Published) gave ENGINE_CHANGED (exit 4). All 36 mirrored game scripts matched and agentHelpers was false, but 3 Roblox engine scripts in the StarterPlayer layout differed from T-Interactive/pipeline/lib/engine-defaults.json:
+- StarterPlayer.PlayerModule.ControlModule (ModuleScript): 36823 B / djb2 3913864670 (known 36825 / 2226546380, v38, v39)
+- StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface (ModuleScript): 14528 / 1822730359 (known 14266 / 524066625)
+- StarterPlayer.PlayerModule.InputSetup (Script, Server, enabled): 10705 / 3307361537 (known 10333 / 4066865727)
+
+Evidence (workflow wf_5c620d93-71c; three independent reads):
+1. Re-probe of the published, immutable v105 today (v105r-fingerprint.json, probe.at 2026-09-29T00:23:33Z): the same three paths hold exactly the new v132 copies (bytes, djb2, Server/enabled on InputSetup). The cycle-10 probe of that same v105 (cycle-010/stage-fingerprint.json, probe.at 2026-09-28T14:14:05Z) held the old v38/v39 copies. The other 82 scripts and the whole world block are identical between the two probes, and all 53 engine scripts are identical between v105r and v132. So Roblox's server inserts these copies when a place loads, and an engine update between the two probes changed them. Not an edit: nobody can edit v105, and HOLD FAST's Edit datamodel holds no PlayerModule.
+2. The test experience (94771938/210134422, version 13, classic StarterPlayerScripts layout): its ControlModule and AvatarAbilitiesInterface are different modules and equal their v13 rows; it has no InputSetup. It neither supports nor contradicts the change.
+3. Local Studio 0.740.19 in a local Play session inserts the OLD v38/v39 copies of all three (its engine lags the server's). This explains why Studio play-tests cannot show the new copies; it does not contradict (1).
+
+Change (reviewed):
+- engine-defaults.json: sources v105r and v132 (naming the evidence and the filed fingerprints); three new one-line rows at the existing paths, layout StarterPlayer, with the v132 bytes/djb2 (InputSetup runContext Server, enabled true), seen ["v105r", "v132"]; "v132" added to the Hold Fast target's seen. No existing row, layout or target changed.
+- tests/stage-diff.test.mjs: the pinned source list, target seen, row counts and summary strings updated; a new check pins exactly these three second copies; the control check made relative; rowsOf deduplicated for the path/class spec comparisons.
+Results: stage-diff.test.mjs ALL PASSED; gates, mirror, stage-guard and schema-snapshot tests all pass. `foreman.mjs stage-diff --fingerprint gamemaster/reports/cycle-011/v132-fingerprint.json --version 132 --studio gamemaster/reports/cycle-011/studio-fingerprint.json` → STAGE DIFF IDENTICAL, exit 0 (36 matched; 53 engine defaults, 0 engine changed, 0 unexpected; studio scripts 36 matched; fields 0 differences; agentHelpers false).
+Reviews: evidence reviewer APPROVE; correctness reviewer REJECT only because the test suite failed before the test update (now fixed); a final adversarial re-review of the combined change follows (engine-defaults-v132-review.md).

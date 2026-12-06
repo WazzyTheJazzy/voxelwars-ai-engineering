@@ -1,0 +1,825 @@
+{
+ "assets": [
+  {
+   "name": "Fish_BubblegumGuppino",
+   "group": "fish",
+   "tris": 15463,
+   "blender_dims": [
+    1.523,
+    4.0,
+    1.668
+   ]
+  },
+  {
+   "name": "Fish_BurgerfinBassolini",
+   "group": "fish",
+   "tris": 16045,
+   "blender_dims": [
+    2.644,
+    4.0,
+    3.239
+   ]
+  },
+  {
+   "name": "Fish_CappuccinoCatfisho",
+   "group": "fish",
+   "tris": 16100,
+   "blender_dims": [
+    3.38,
+    4.0,
+    3.211
+   ]
+  },
+  {
+   "name": "Fish_CroissantoCarpo",
+   "group": "fish",
+   "tris": 17376,
+   "blender_dims": [
+    1.591,
+    4.0,
+    2.056
+   ]
+  },
+  {
+   "name": "Fish_DiscoballAngleroni",
+   "group": "fish",
+   "tris": 17772,
+   "blender_dims": [
+    2.245,
+    4.0,
+    2.375
+   ]
+  },
+  {
+   "name": "Fish_DonuttoDorado",
+   "group": "fish",
+   "tris": 16269,
+   "blender_dims": [
+    1.268,
+    4.0,
+    3.368
+   ]
+  },
+  {
+   "name": "Fish_FridgeonFlounderini",
+   "group": "fish",
+   "tris": 16398,
+   "blender_dims": [
+    1.559,
+    4.0,
+    2.759
+   ]
+  },
+  {
+   "name": "Fish_LurkerinoLarvissimo",
+   "group": "fish",
+   "tris": 15996,
+   "blender_dims": [
+    2.96,
+    4.0,
+    2.56
+   ]
+  },
+  {
+   "name": "Fish_PescatriceSuprema",
+   "group": "fish",
+   "tris": 16103,
+   "blender_dims": [
+    2.06,
+    4.0,
+    2.43
+   ]
+  },
+  {
+   "name": "Fish_PicklePerchio",
+   "group": "fish",
+   "tris": 16847,
+   "blender_dims": [
+    1.68,
+    4.0,
+    1.91
+   ]
+  },
+  {
+   "name": "Fish_PizzarelliPikeroni",
+   "group": "fish",
+   "tris": 17778,
+   "blender_dims": [
+    2.455,
+    4.0,
+    1.772
+   ]
+  },
+  {
+   "name": "Fish_RockettoSwordfino",
+   "group": "fish",
+   "tris": 16908,
+   "blender_dims": [
+    1.495,
+    4.0,
+    1.448
+   ]
+  },
+  {
+   "name": "Fish_SneakerinoSalmone",
+   "group": "fish",
+   "tris": 15478,
+   "blender_dims": [
+    1.85,
+    4.0,
+    2.895
+   ]
+  },
+  {
+   "name": "Fish_SockeyeSockaroni",
+   "group": "fish",
+   "tris": 16302,
+   "blender_dims": [
+    1.236,
+    4.0,
+    1.566
+   ]
+  },
+  {
+   "name": "Fish_ToastiniTroutini",
+   "group": "fish",
+   "tris": 16241,
+   "blender_dims": [
+    1.091,
+    4.0,
+    2.954
+   ]
+  },
+  {
+   "name": "Fish_TostapaneTunarino",
+   "group": "fish",
+   "tris": 16688,
+   "blender_dims": [
+    2.766,
+    4.0,
+    3.303
+   ]
+  },
+  {
+   "name": "Fish_TrumpettoSharkatino",
+   "group": "fish",
+   "tris": 16717,
+   "blender_dims": [
+    2.048,
+    4.0,
+    2.011
+   ]
+  },
+  {
+   "name": "Aquarium_Glass",
+   "group": "world",
+   "tris": 3880,
+   "blender_dims": [
+    5.0,
+    5.0,
+    5.0
+   ]
+  },
+  {
+   "name": "Aquarium_Pedestal",
+   "group": "world",
+   "tris": 8652,
+   "blender_dims": [
+    6.0,
+    6.024,
+    3.06
+   ]
+  },
+  {
+   "name": "Barrel",
+   "group": "world",
+   "tris": 8924,
+   "blender_dims": [
+    2.599,
+    2.599,
+    3.57
+   ]
+  },
+  {
+   "name": "Beacon",
+   "group": "world",
+   "tris": 8984,
+   "blender_dims": [
+    3.14,
+    3.0,
+    6.95
+   ]
+  },
+  {
+   "name": "Boat",
+   "group": "world",
+   "tris": 5514,
+   "blender_dims": [
+    5.82,
+    13.83,
+    2.85
+   ]
+  },
+  {
+   "name": "Bobber",
+   "group": "world",
+   "tris": 5324,
+   "blender_dims": [
+    0.73,
+    0.73,
+    1.25
+   ]
+  },
+  {
+   "name": "Buoy",
+   "group": "world",
+   "tris": 4492,
+   "blender_dims": [
+    2.64,
+    2.64,
+    5.0
+   ]
+  },
+  {
+   "name": "Bush",
+   "group": "world",
+   "tris": 2942,
+   "blender_dims": [
+    6.07,
+    5.94,
+    3.64
+   ]
+  },
+  {
+   "name": "Cattails",
+   "group": "world",
+   "tris": 1692,
+   "blender_dims": [
+    2.89,
+    2.91,
+    5.65
+   ]
+  },
+  {
+   "name": "CollectPad",
+   "group": "world",
+   "tris": 8292,
+   "blender_dims": [
+    8.0,
+    8.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Crate",
+   "group": "world",
+   "tris": 5888,
+   "blender_dims": [
+    3.0,
+    3.02,
+    3.183
+   ]
+  },
+  {
+   "name": "Dock_Deck",
+   "group": "world",
+   "tris": 4224,
+   "blender_dims": [
+    10.0,
+    10.0,
+    1.01
+   ]
+  },
+  {
+   "name": "Dock_Post",
+   "group": "world",
+   "tris": 6824,
+   "blender_dims": [
+    1.439,
+    1.44,
+    20.02
+   ]
+  },
+  {
+   "name": "Dock_Railing",
+   "group": "world",
+   "tris": 7936,
+   "blender_dims": [
+    10.0,
+    0.6,
+    3.0
+   ]
+  },
+  {
+   "name": "Lantern",
+   "group": "world",
+   "tris": 4340,
+   "blender_dims": [
+    0.96,
+    0.955,
+    1.994
+   ]
+  },
+  {
+   "name": "Leaderboard_Board",
+   "group": "world",
+   "tris": 8194,
+   "blender_dims": [
+    12.1,
+    1.1,
+    14.0
+   ]
+  },
+  {
+   "name": "LilyFlower",
+   "group": "world",
+   "tris": 2856,
+   "blender_dims": [
+    1.52,
+    1.52,
+    1.19
+   ]
+  },
+  {
+   "name": "LilyPad",
+   "group": "world",
+   "tris": 680,
+   "blender_dims": [
+    3.95,
+    3.98,
+    0.21
+   ]
+  },
+  {
+   "name": "Log",
+   "group": "world",
+   "tris": 2312,
+   "blender_dims": [
+    10.14,
+    2.0,
+    2.22
+   ]
+  },
+  {
+   "name": "Lurker_Eye",
+   "group": "world",
+   "tris": 14800,
+   "blender_dims": [
+    6.04,
+    3.162,
+    6.04
+   ]
+  },
+  {
+   "name": "Lurker_Head",
+   "group": "world",
+   "tris": 17861,
+   "blender_dims": [
+    26.0,
+    28.0,
+    22.0
+   ]
+  },
+  {
+   "name": "Plot_Floor",
+   "group": "world",
+   "tris": 8846,
+   "blender_dims": [
+    40.3,
+    30.3,
+    1.03
+   ]
+  },
+  {
+   "name": "Reeds",
+   "group": "world",
+   "tris": 624,
+   "blender_dims": [
+    3.67,
+    3.36,
+    5.76
+   ]
+  },
+  {
+   "name": "Rock_A",
+   "group": "world",
+   "tris": 2400,
+   "blender_dims": [
+    6.65,
+    5.4,
+    3.43
+   ]
+  },
+  {
+   "name": "Rock_B",
+   "group": "world",
+   "tris": 2800,
+   "blender_dims": [
+    9.14,
+    6.64,
+    4.61
+   ]
+  },
+  {
+   "name": "Rock_C",
+   "group": "world",
+   "tris": 1800,
+   "blender_dims": [
+    3.36,
+    2.92,
+    2.92
+   ]
+  },
+  {
+   "name": "Rod_Abyss",
+   "group": "world",
+   "tris": 17184,
+   "blender_dims": [
+    0.514,
+    7.544,
+    0.884
+   ]
+  },
+  {
+   "name": "Rod_Carbon",
+   "group": "world",
+   "tris": 16558,
+   "blender_dims": [
+    0.496,
+    7.022,
+    0.708
+   ]
+  },
+  {
+   "name": "Rod_Fiberglass",
+   "group": "world",
+   "tris": 16876,
+   "blender_dims": [
+    0.467,
+    7.022,
+    0.679
+   ]
+  },
+  {
+   "name": "Rod_Lantern",
+   "group": "world",
+   "tris": 17026,
+   "blender_dims": [
+    0.486,
+    7.022,
+    0.783
+   ]
+  },
+  {
+   "name": "Rod_Oak",
+   "group": "world",
+   "tris": 17372,
+   "blender_dims": [
+    0.486,
+    7.022,
+    0.665
+   ]
+  },
+  {
+   "name": "Rod_Twig",
+   "group": "world",
+   "tris": 12060,
+   "blender_dims": [
+    0.421,
+    7.057,
+    0.563
+   ]
+  },
+  {
+   "name": "Stall_Market",
+   "group": "world",
+   "tris": 16270,
+   "blender_dims": [
+    14.1,
+    10.167,
+    11.0
+   ]
+  },
+  {
+   "name": "Stall_RodShop",
+   "group": "world",
+   "tris": 14202,
+   "blender_dims": [
+    14.1,
+    9.685,
+    11.0
+   ]
+  },
+  {
+   "name": "Tree_Pine",
+   "group": "world",
+   "tris": 2168,
+   "blender_dims": [
+    7.71,
+    7.83,
+    22.16
+   ]
+  },
+  {
+   "name": "Tree_Round",
+   "group": "world",
+   "tris": 2508,
+   "blender_dims": [
+    12.24,
+    11.89,
+    17.67
+   ]
+  },
+  {
+   "name": "Anchor",
+   "group": "vertical",
+   "tris": 4300,
+   "blender_dims": [
+    4.26,
+    1.14,
+    7.09
+   ]
+  },
+  {
+   "name": "Bones",
+   "group": "vertical",
+   "tris": 7820,
+   "blender_dims": [
+    8.0,
+    4.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Cliff_Chunk_A",
+   "group": "vertical",
+   "tris": 1522,
+   "blender_dims": [
+    20.0,
+    18.0,
+    16.0
+   ]
+  },
+  {
+   "name": "Cliff_Chunk_B",
+   "group": "vertical",
+   "tris": 2394,
+   "blender_dims": [
+    14.0,
+    14.0,
+    22.0
+   ]
+  },
+  {
+   "name": "Cliff_Ledge",
+   "group": "vertical",
+   "tris": 6468,
+   "blender_dims": [
+    17.998,
+    14.0,
+    9.811
+   ]
+  },
+  {
+   "name": "Coral_A",
+   "group": "vertical",
+   "tris": 2744,
+   "blender_dims": [
+    6.0,
+    6.0,
+    5.0
+   ]
+  },
+  {
+   "name": "Coral_B",
+   "group": "vertical",
+   "tris": 2276,
+   "blender_dims": [
+    6.0,
+    6.0,
+    4.0
+   ]
+  },
+  {
+   "name": "Crystal_Abyss",
+   "group": "vertical",
+   "tris": 1594,
+   "blender_dims": [
+    6.0,
+    6.0,
+    9.0
+   ]
+  },
+  {
+   "name": "Crystal_Rainbow",
+   "group": "vertical",
+   "tris": 1834,
+   "blender_dims": [
+    7.0,
+    7.0,
+    11.0
+   ]
+  },
+  {
+   "name": "DropRing",
+   "group": "vertical",
+   "tris": 15464,
+   "blender_dims": [
+    92.0,
+    92.0,
+    9.92
+   ]
+  },
+  {
+   "name": "GlowMushroom",
+   "group": "vertical",
+   "tris": 2076,
+   "blender_dims": [
+    4.0,
+    4.0,
+    5.0
+   ]
+  },
+  {
+   "name": "Hazard_Jellyfish",
+   "group": "vertical",
+   "tris": 9882,
+   "blender_dims": [
+    3.0,
+    3.0,
+    4.5
+   ]
+  },
+  {
+   "name": "Hazard_SpikeRock",
+   "group": "vertical",
+   "tris": 5724,
+   "blender_dims": [
+    4.0,
+    4.0,
+    4.0
+   ]
+  },
+  {
+   "name": "Kelp",
+   "group": "vertical",
+   "tris": 2968,
+   "blender_dims": [
+    3.0,
+    3.0,
+    24.0
+   ]
+  },
+  {
+   "name": "Lurker_Tentacle",
+   "group": "vertical",
+   "tris": 17396,
+   "blender_dims": [
+    5.0,
+    5.0,
+    30.0
+   ]
+  },
+  {
+   "name": "Raid_Chest",
+   "group": "vertical",
+   "tris": 6552,
+   "blender_dims": [
+    5.0,
+    3.5,
+    4.5
+   ]
+  },
+  {
+   "name": "Sinkhole_Rim",
+   "group": "vertical",
+   "tris": 8756,
+   "blender_dims": [
+    75.766,
+    75.846,
+    6.074
+   ]
+  },
+  {
+   "name": "Summit_Shrine",
+   "group": "vertical",
+   "tris": 9436,
+   "blender_dims": [
+    10.0,
+    10.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Waterfall_Lip",
+   "group": "vertical",
+   "tris": 4504,
+   "blender_dims": [
+    16.0,
+    10.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Brainrot_Meteor",
+   "group": "story",
+   "tris": 17302,
+   "blender_dims": [
+    30.0,
+    30.0,
+    26.0
+   ]
+  },
+  {
+   "name": "Debris_Cup",
+   "group": "story",
+   "tris": 5686,
+   "blender_dims": [
+    1.237,
+    1.265,
+    2.0
+   ]
+  },
+  {
+   "name": "Debris_Donut",
+   "group": "story",
+   "tris": 8432,
+   "blender_dims": [
+    2.0,
+    1.995,
+    0.685
+   ]
+  },
+  {
+   "name": "Debris_PizzaBox",
+   "group": "story",
+   "tris": 4914,
+   "blender_dims": [
+    1.53,
+    2.0,
+    0.696
+   ]
+  },
+  {
+   "name": "Debris_RubberDuck",
+   "group": "story",
+   "tris": 4086,
+   "blender_dims": [
+    1.257,
+    2.0,
+    1.432
+   ]
+  },
+  {
+   "name": "Debris_Sneaker",
+   "group": "story",
+   "tris": 7752,
+   "blender_dims": [
+    1.056,
+    2.0,
+    1.087
+   ]
+  },
+  {
+   "name": "Debris_Sock",
+   "group": "story",
+   "tris": 6716,
+   "blender_dims": [
+    1.605,
+    2.0,
+    0.406
+   ]
+  },
+  {
+   "name": "Debris_Toast",
+   "group": "story",
+   "tris": 6404,
+   "blender_dims": [
+    1.985,
+    2.0,
+    0.483
+   ]
+  },
+  {
+   "name": "Debris_Trumpet",
+   "group": "story",
+   "tris": 9364,
+   "blender_dims": [
+    0.769,
+    2.0,
+    0.886
+   ]
+  },
+  {
+   "name": "Lake_Sign",
+   "group": "story",
+   "tris": 8632,
+   "blender_dims": [
+    7.0,
+    1.0,
+    9.0
+   ]
+  }
+ ],
+ "problems": []
+}

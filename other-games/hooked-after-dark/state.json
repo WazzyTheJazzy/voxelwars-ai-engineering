@@ -1,0 +1,78 @@
+{
+  "slug": "hooked-after-dark",
+  "name": "Hooked After Dark",
+  "status": "planned",
+  "added": "2026-11-02",
+  "added_by": "Aiden (chat)",
+  "place": null,
+  "next": "Milestone 0, Safe and true (reports/content-plan.md): the fix-first milestone, which can start before the theme gate. It gets its own TYPE C document before anyone builds it; the first Studio boot and mirror-gate (docs/test-plan.md layer 0, waiting_on_aiden #10) come first.",
+  "last_action": "2026-11-02 installed luau 0.743 with Aiden's OK and ran the mock suite: 52/52 in both signal modes, matching the zip's report (reports/baseline-v5.3-rerun.txt). No game code changed. Nothing built, run in real Studio, staged or published.",
+  "waiting_on_aiden": [
+    {
+      "id": 1,
+      "gate": "genre",
+      "ask": "Choose the theme: A (own identity, recommended) or B (stay close to the brainrot trend), and the title (Hooked After Dark or Hook Lake: After Dark). Blocks M1 art, not M0.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 2,
+      "gate": "genre",
+      "ask": "Approve keeping this game on its Blender mesh pack as an exception to the voxel-for-every-game rule; voxel fish would not fit the part budget.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 3,
+      "gate": "universe",
+      "ask": "Create the game's universe in Studio when M0 is ready, and confirm whether any published version or player save already exists.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 4,
+      "gate": "studio_ui",
+      "ask": "Import the rebuilt mesh pack (Home, Import 3D), once per milestone batch, and turn on Studio API access in Game Settings to test saving.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 5,
+      "gate": "questionnaire",
+      "ask": "After M1, answer the fear question with the softened Old Mooch in front of you; if it still counts as mild fear the label is Mild rather than Minimal.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 6,
+      "gate": "questionnaire",
+      "ask": "Decide whether paid Server Luck Boost, which multiplies free fish rolls, must be declared as a paid random item; if yes it gets a fail-closed PolicyService gate.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 7,
+      "gate": "pricing",
+      "ask": "Set all prices and create ids for 6 passes and 7 products (all ids are 0, all prices R$ TBD; README figures are drafts), and decide whether paid Bag Rescue stays.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 8,
+      "gate": "spending",
+      "ask": "No spending is required for M0-M3 (Blender and free store audio). Paid audio or models, or an ads test toward the 250 highly engaged players needed to reach under-16s, would each need your approval.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 9,
+      "gate": "live_publish",
+      "ask": "Going public stays yours; nothing in this roadmap publishes, and staging needs a Private target named for this game.",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 10,
+      "gate": "studio_ui",
+      "ask": "Open HookedAfterDark.rbxlx in Studio so the first real-engine boot and mirror-gate can run. (The luau install in the original ask was approved by Aiden in chat and done 2026-11-02.)",
+      "since": "2026-11-02"
+    },
+    {
+      "id": 11,
+      "gate": "studio_ui",
+      "ask": "HookedAfterDark.rbxlx is git-ignored by the root *.rbxlx rule, so it is not in the commit; the place builds from src by Rojo, decide whether to force-add it or rebuild it from the project.",
+      "since": "2026-11-02"
+    }
+  ]
+}

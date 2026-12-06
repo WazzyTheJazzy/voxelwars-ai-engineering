@@ -1,5 +1,7 @@
 # Screenshots
 
+Two sets of prompt pages: `prompts/` for VoxelWars and `prompts-studio/` for the games before it. 468 prompts in all.
+
 ## prompts/
 
 All 236 prompts I typed to Claude Code for VoxelWars, in order, numbered P001 to P236, on 25 pages.
@@ -42,6 +44,58 @@ Most prompts are short approvals. The ones that carry direction are named in the
 | [23](prompts/prompts-23_2026-11-22_P214-P223.png) | 2026-11-22 to 11-24 | P214 to P223 | P216 Cut-off text; P220 Deadline; feature-switch rule (planning) |
 | [24](prompts/prompts-24_2026-11-24_P224-P232.png) | 2026-11-24 to 11-30 | P224 to P232 | P225 Beanie bug from a clip; P226 Scalability to 50 players (planning) |
 | [25](prompts/prompts-25_2026-11-30_P233-P236.png) | 2026-11-30 to 12-01 | P233 to P236 |  |
+
+## prompts-studio/
+
+The 232 prompts for everything outside VoxelWars, 22 September to 28 October 2026, numbered S001 to
+S232 on 28 pages. Each is tagged with its game. Rendered the same way as the VoxelWars pages, from
+the saved session transcripts; the text is in
+[`../docs/context/prompt-log-studio.md`](../docs/context/prompt-log-studio.md).
+
+Not here: prompts from before 22 September (the transcripts no longer exist) and from the Hype Drop
+build sessions, which ran on a second PC.
+
+| Page | Dates | Prompts | Notable |
+|---|---|---|---|
+| [01](prompts-studio/studio-01_2026-09-22_S001-S009.png) | 2026-09-22 to 09-24 | S001 to S009 | Studio setup, Hold Fast. S002 Run the smoke cycle; S004 The Hold Fast vision; S005 Limit what can be stolen; S008 All games voxel |
+| [02](prompts-studio/studio-02_2026-09-24_S010-S019.png) | 2026-09-24 to 09-25 | S010 to S019 | Hold Fast. S019 Published to the wrong place |
+| [03](prompts-studio/studio-03_2026-09-25_S020-S029.png) | 2026-09-25 to 09-26 | S020 to S029 | Hold Fast. S029 Arrows not visible; reference image |
+| [04](prompts-studio/studio-04_2026-09-26_S030-S039.png) | 2026-09-26 to 09-27 | S030 to S039 | Hold Fast. S031 An asset library; S032 Blender or Claude Design? |
+| [05](prompts-studio/studio-05_2026-09-27_S040-S049.png) | 2026-09-27 to 09-28 | S040 to S049 | Hold Fast. S049 Explain the gameplay first |
+| [06](prompts-studio/studio-06_2026-09-28_S050-S058.png) | 2026-09-28 | S050 to S058 | Hold Fast, Hold Fast pitch. S056 Investor pitch deck |
+| [07](prompts-studio/studio-07_2026-09-29_S059-S068.png) | 2026-09-29 to 10-06 | S059 to S068 | Hold Fast pitch, Hold Fast.  |
+| [08](prompts-studio/studio-08_2026-10-06_S069-S078.png) | 2026-10-06 to 10-08 | S069 to S078 | Hold Fast. S077 Cannons only damage ships |
+| [09](prompts-studio/studio-09_2026-10-08_S079-S088.png) | 2026-10-08 to 10-11 | S079 to S088 | Hold Fast, Heavyweight Harvest. S084 Can bots test it?; S088 The one-shot brief (planning) |
+| [10](prompts-studio/studio-10_2026-10-11_S089-S095.png) | 2026-10-11 | S089 to S095 | Heavyweight Harvest. S095 UI built for the AI developer |
+| [11](prompts-studio/studio-11_2026-10-11_S096-S096.png) | 2026-10-11 | S096 to S096 | Heavyweight Harvest. S096 The handoff prompt for v2 (planning) |
+| [12](prompts-studio/studio-12_2026-10-12_S097-S105.png) | 2026-10-12 to 10-15 | S097 to S105 | Heavyweight Harvest, Studio HQ. S100 Space the environment out; S101 Content for months |
+| [13](prompts-studio/studio-13_2026-10-15_S106-S113.png) | 2026-10-15 to 10-16 | S106 to S113 | Studio HQ, Heavyweight Harvest. S107 One interface for all projects; S108 More modular |
+| [14](prompts-studio/studio-14_2026-10-16_S114-S122.png) | 2026-10-16 to 10-17 | S114 to S122 | Heavyweight Harvest, Studio, Studio tools. S118 Gemini characters look better; S121 Install Meshy; no key in chat |
+| [15](prompts-studio/studio-15_2026-10-17_S123-S132.png) | 2026-10-17 to 10-18 | S123 to S132 | Heavyweight Harvest.  |
+| [16](prompts-studio/studio-16_2026-10-18_S133-S142.png) | 2026-10-18 to 10-20 | S133 to S142 | Heavyweight Harvest. S136 Push back ads |
+| [17](prompts-studio/studio-17_2026-10-20_S143-S152.png) | 2026-10-20 to 10-21 | S143 to S152 | Heavyweight Harvest. S145 Plan the layout first (planning) |
+| [18](prompts-studio/studio-18_2026-10-21_S153-S161.png) | 2026-10-21 | S153 to S161 | Heavyweight Harvest, Hype Drop. S153 Custom NPCs through Meshy; S159 Already been made |
+| [19](prompts-studio/studio-19_2026-10-21_S162-S171.png) | 2026-10-21 to 10-22 | S162 to S171 | Heavyweight Harvest, Hype Drop. S166 HYPE DROP; keep the gear |
+| [20](prompts-studio/studio-20_2026-10-22_S172-S180.png) | 2026-10-22 | S172 to S180 | Heavyweight Harvest. S173 Make pumpkins engaging |
+| [21](prompts-studio/studio-21_2026-10-22_S181-S190.png) | 2026-10-22 to 10-23 | S181 to S190 | Heavyweight Harvest.  |
+| [22](prompts-studio/studio-22_2026-10-23_S191-S200.png) | 2026-10-23 | S191 to S200 | Heavyweight Harvest. S195 Keep the exaggerated video |
+| [23](prompts-studio/studio-23_2026-10-23_S201-S210.png) | 2026-10-23 to 10-24 | S201 to S210 | Heavyweight Harvest. S208 Why wait until the 5th? |
+| [24](prompts-studio/studio-24_2026-10-25_S211-S218.png) | 2026-10-25 to 10-26 | S211 to S218 | Heavyweight Harvest. S218 Video rejected |
+| [25](prompts-studio/studio-25_2026-10-26_S219-S225.png) | 2026-10-26 | S219 to S225 | Heavyweight Harvest, Studio research. S219 Play notes on feel; S222 Read the retention papers; S223 Lift the monetization limits |
+| [26](prompts-studio/studio-26_2026-10-26_S226-S230.png) | 2026-10-26 to 10-27 | S226 to S230 | Heavyweight Harvest, Hype Drop music. S228 Backburner; S229 Music model sheets |
+| [27](prompts-studio/studio-27_2026-10-28_S231-S231.png) | 2026-10-28 | S231 to S231 | Hype Drop music. S231 Music batch log (10 of 40 failed) |
+| [28](prompts-studio/studio-28_2026-10-28_S232-S232.png) | 2026-10-28 | S232 to S232 | Hype Drop music.  |
+
+## Other games
+
+Each game under [`../other-games/`](../other-games/) has its own `screenshots/` folder.
+
+| Folder | What |
+|---|---|
+| `other-games/heavyweight-harvest/screenshots/` | The live store page, UI previews, walkthrough and play captures, my play notes of 26 October, and `meshy-voxelized/`: the AI-generated characters after being rebuilt as voxel models |
+| `other-games/hold-fast/screenshots/` | Captures by cycle (tutorial trail, ship, panels) and `voxel-kit-renders/`: 50 code-generated voxel models |
+| `other-games/hype-drop/screenshots/` | `gameplay/`, `meshy-concepts/` (AI concept sheets for stage gear, the DJ and the crowd), `meshy-images/`, `boards/` |
+| `other-games/hooked-after-dark/screenshots/` | Icon, thumbnails and asset renders |
 
 ## planning/
 

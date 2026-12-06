@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-22T07:19:30.686Z",
+  "mirror": {
+    "at": "2026-10-22T07:19:29.166Z",
+    "place": {
+      "placeVersion": 634,
+      "placeId": 94361761899405,
+      "name": "Heavyweight Harvest",
+      "gameId": 10770294697
+    },
+    "count": 55,
+    "total": 55,
+    "complete": true
+  },
+  "files": 55,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-11T15:31:59.584Z",
+  "mirror": {
+    "at": "2026-10-11T15:31:46.246Z",
+    "place": {
+      "placeVersion": 2,
+      "placeId": 94361761899405,
+      "name": "Place2",
+      "gameId": 10770294697
+    },
+    "count": 14,
+    "total": 14,
+    "complete": true
+  },
+  "files": 14,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

@@ -1,0 +1,377 @@
+[
+ {
+  "name": "DropRing",
+  "category": "drop",
+  "tris": 15464,
+  "size": [
+   92.0,
+   9.92,
+   92.0
+  ],
+  "notes": "Annulus dock, planks radial. Origin = ring centre = bbox centre. Deck top at Y=+1 (measured: see deckTopY). Open hole, inner radius 34 (measured: holeInnerRadius). Rope railing on the outer edge only, 10-stud gap at -Z for the pier. Bbox is taller than 2 because the railing rises above the deck; the pilings below are mirrored to the railing height so the bbox stays centred on the ring centre even if Studio recentres the mesh. HD: plank tops are flat at exactly Y=+1 with 2-segment bevelled edges (0.07); square nail heads sit 0.01 above the deck; 1024 baked texture with per-plank tone variation + AO, plus a normal map.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "budgetClass": "hero",
+  "deckTopY": 1.0,
+  "holeInnerRadius": 34.0,
+  "measuredFromGLB": {
+   "deckTopY": 1.0,
+   "deckTopSamples": 360,
+   "deckTopShare": 0.897,
+   "holeInnerRadius_vertices": 34.046,
+   "holeInnerRadius_edges": 34.0,
+   "anythingAtCentre": null,
+   "bboxMinY": -4.96,
+   "bboxMaxY": 4.96,
+   "bboxCentre": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "railingGapWidthStuds_at_r45": 10.23,
+   "railingGapCentreDeg_glTF": 90.0,
+   "railingGapNote": "glTF angle 90 deg = +Z in glTF = Blender -Y = Roblox -Z after the pack yaw"
+  }
+ },
+ {
+  "name": "Sinkhole_Rim",
+  "category": "drop",
+  "tris": 8756,
+  "size": [
+   75.77,
+   6.07,
+   75.85
+  ],
+  "notes": "Ring of mossy rocks + 4 rune stones (glow_cyan glyphs face the hole). Origin = ring centre = bbox centre.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium",
+  "innerRadius": 33.0
+ },
+ {
+  "name": "Kelp",
+  "category": "decor",
+  "tris": 2968,
+  "size": [
+   3.0,
+   24.0,
+   3.0
+  ],
+  "notes": "Layer: Kelp Forest. Origin = bbox centre (base at Y=-12).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Coral_A",
+  "category": "decor",
+  "tris": 2744,
+  "size": [
+   6,
+   5.0,
+   6
+  ],
+  "notes": "Layer: Twilight. Branching coral on a small seabed rock.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Coral_B",
+  "category": "decor",
+  "tris": 2276,
+  "size": [
+   6,
+   4.0,
+   6
+  ],
+  "notes": "Layer: Twilight. Brain coral + sea fans + tube sponges.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "GlowMushroom",
+  "category": "decor",
+  "tris": 2076,
+  "size": [
+   4.0,
+   5.0,
+   4
+  ],
+  "notes": "Layer: Midnight. Caps are glow_cyan (Neon-able).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Crystal_Abyss",
+  "category": "decor",
+  "tris": 1594,
+  "size": [
+   6,
+   9.0,
+   6
+  ],
+  "notes": "Layer: Abyss.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Crystal_Rainbow",
+  "category": "decor",
+  "tris": 1834,
+  "size": [
+   7.0,
+   11.0,
+   7.0
+  ],
+  "notes": "Layer: Brainrot Core. Every crystal a different rainbow colour.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Bones",
+  "category": "decor",
+  "tris": 7820,
+  "size": [
+   8,
+   3.0,
+   4
+  ],
+  "notes": "Layer: Abyss. Fish skeleton on a sand patch; long axis X, skull at -X.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Anchor",
+  "category": "decor",
+  "tris": 4300,
+  "size": [
+   4.26,
+   7.09,
+   1.14
+  ],
+  "notes": "Layer: Midnight. Rusty anchor standing upright, arms/stock span X. Depth kept at the v5 size (1.14, the anchor is flat).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Hazard_Jellyfish",
+  "category": "hazard",
+  "tris": 9882,
+  "size": [
+   3.0,
+   4.5,
+   3.0
+  ],
+  "notes": "Face toward -Z. Smooth (subdivided) bell, pink gradient to pale tentacle tips; dome spots painted bright cyan/ice (Neon-able).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Hazard_SpikeRock",
+  "category": "hazard",
+  "tris": 5724,
+  "size": [
+   4,
+   4,
+   4
+  ],
+  "notes": "Dark purple-charcoal core with glowing red crack lines; spikes graded dark -> hot red with glowing tips.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Lurker_Tentacle",
+  "category": "hazard",
+  "tris": 17396,
+  "size": [
+   5.0,
+   30.0,
+   5.0
+  ],
+  "notes": "Origin at the BASE centre (bottom of bbox), points up +Y; the bbox centre is at Y=+15 from the origin. Suckers face front (-Z); the tip curls sideways into a hook (toward -X after the pack yaw) so the question-mark silhouette reads from the front. Same palette as Lurker_Head (dark_teal, teal crest fins, charcoal warts, glow_cyan spots).",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": false,
+  "budgetClass": "hero",
+  "originAtBase": true,
+  "bboxCenterOffsetY": 15.0
+ },
+ {
+  "name": "Cliff_Ledge",
+  "category": "waterfall",
+  "tris": 6468,
+  "size": [
+   18.0,
+   9.81,
+   14
+  ],
+  "notes": "Flat walkable top at Y=+2.5 from the origin (origin = bbox centre). Pool opening 8x6 (rounded corners r=1, walls vertical), floor at Y=+1.5; see poolCenter. Back (+Z) face is flat. Bbox is taller than 5 because the reeds rise ~2.4 above the top; the rock underside tapers down by the same amount so the bbox centre stays at the origin.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "budgetClass": "medium",
+  "ledgeTopY": 2.5,
+  "poolFloorY": 1.5,
+  "poolOpeningSize": [
+   8.0,
+   6.0
+  ],
+  "poolCenter": [
+   0.001,
+   2.0,
+   -0.6
+  ],
+  "measuredFromGLB": {
+   "ledgeTopY": 2.5,
+   "ledgeTopShare": 1.0,
+   "maxTopSurfaceY": 2.5,
+   "poolFloorY": 1.5,
+   "poolOpening": [
+    8.0,
+    5.99
+   ],
+   "bboxMinY": -4.906,
+   "bboxMaxY": 4.906,
+   "bboxCentre": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "backFaceZ_glTF": -7.0
+  }
+ },
+ {
+  "name": "Cliff_Chunk_A",
+  "category": "waterfall",
+  "tris": 1522,
+  "size": [
+   20,
+   16.0,
+   18
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Cliff_Chunk_B",
+  "category": "waterfall",
+  "tris": 2394,
+  "size": [
+   14,
+   22.0,
+   14
+  ],
+  "notes": "",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "scatter"
+ },
+ {
+  "name": "Waterfall_Lip",
+  "category": "waterfall",
+  "tris": 4504,
+  "size": [
+   16,
+   6,
+   10
+  ],
+  "notes": "Smooth channel (6 wide) runs along Z and pours over the rounded nose at the front (-Z) edge, which overhangs the rock below it by ~1.3 studs; spawn the waterfall sheet at the front edge, bed centre about 0.4 above the bbox centre.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Summit_Shrine",
+  "category": "waterfall",
+  "tris": 9436,
+  "size": [
+   10,
+   12.0,
+   10
+  ],
+  "notes": "Pillar rune bands and the altar bowl are glow_cyan. Rainbow crystal on top.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium"
+ },
+ {
+  "name": "Raid_Chest",
+  "category": "raid",
+  "tris": 6552,
+  "size": [
+   5.0,
+   4.5,
+   3.5
+  ],
+  "notes": "Lock (Lurker tooth on a dark-teal plate) faces front (-Z).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium"
+ }
+]

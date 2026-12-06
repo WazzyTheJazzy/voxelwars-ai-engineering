@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-26T19:06:54.718Z",
+  "mirror": {
+    "at": "2026-09-26T19:06:54.114Z",
+    "place": {
+      "placeVersion": 38,
+      "placeId": 111785691949117,
+      "name": "HOLD FAST",
+      "gameId": 10767863521
+    },
+    "count": 20,
+    "total": 20,
+    "complete": true
+  },
+  "files": 20,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

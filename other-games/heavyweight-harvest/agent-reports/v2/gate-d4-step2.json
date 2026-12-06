@@ -1,0 +1,44 @@
+{
+  "at": "2026-10-15T15:39:24.797Z",
+  "mirror": {
+    "at": "2026-10-15T15:39:17.659Z",
+    "place": {
+      "name": "Giant Pumpkin Weigh-Off",
+      "placeId": 94361761899405,
+      "gameId": 10770294697,
+      "placeVersion": 39
+    },
+    "count": 44,
+    "total": 44,
+    "complete": true
+  },
+  "files": 44,
+  "counts": {
+    "high": 2
+  },
+  "blocking": 2,
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\SeasonService.luau",
+      "line": 1557,
+      "title": "Remote `Season_Tend` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Season_Tend` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1555| \tapplyDressing(t, true)\n1556| \twriteBeds(t)\n1557| \tRemotes.Season_Tend.OnServerEvent:Connect(onTend)\n1558| \tRemotes.Season_Face.OnServerEvent:Connect(onFace)\n1559| \tRunService.Heartbeat:Connect(onHeartbeat)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\SeasonService.luau",
+      "line": 1558,
+      "title": "Remote `Season_Face` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Season_Face` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1556| \twriteBeds(t)\n1557| \tRemotes.Season_Tend.OnServerEvent:Connect(onTend)\n1558| \tRemotes.Season_Face.OnServerEvent:Connect(onFace)\n1559| \tRunService.Heartbeat:Connect(onHeartbeat)\n1560| end"
+    }
+  ]
+}

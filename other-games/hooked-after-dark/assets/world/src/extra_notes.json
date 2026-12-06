@@ -1,0 +1,62 @@
+{
+ "Lurker_Head": {
+  "eyeOffsets": [
+   [
+    -6.28,
+    4.04,
+    -10.53
+   ],
+   [
+    6.28,
+    4.04,
+    -10.53
+   ]
+  ],
+  "notes": "Eye sockets are empty. Place one Lurker_Eye at each eyeOffsets entry (Roblox studs, relative to the head origin = bbox center, head unrotated; left eye first). Eyes face front (-Z) like the head. Mouth is open (lower jaw dropped). Small glow_cyan cheek spots can be Neon too."
+ },
+ "Stall_Market": {
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    4.25,
+    -1.75
+   ],
+   "size": [
+    8.0,
+    1.9
+   ]
+  },
+  "notes": "Blank cream sign board on top of the awning. signPanel = center of its flat front face (Roblox studs from the origin, face points -Z) and its width x height."
+ },
+ "Stall_RodShop": {
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    4.25,
+    -1.99
+   ],
+   "size": [
+    8.0,
+    1.9
+   ]
+  },
+  "notes": "Blank cream sign board on top of the awning. signPanel = center of its flat front face (Roblox studs from the origin, face points -Z) and its width x height."
+ },
+ "Leaderboard_Board": {
+  "signPanel": {
+   "face": "Front (-Z)",
+   "center": [
+    0.0,
+    -0.7,
+    -0.45
+   ],
+   "size": [
+    9.6,
+    7.6
+   ]
+  },
+  "notes": "Flat cream text panel on the front (-Z). signPanel = center of the panel face in Roblox studs from the origin + width x height. The bbox front face is ~0.05 studs in front of the panel, so a SurfaceGui on Face=Front also works."
+ }
+}

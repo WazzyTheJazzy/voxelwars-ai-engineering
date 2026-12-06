@@ -1,0 +1,10 @@
+{
+  "name": "Game Master script mirror",
+  "srcDir": "src-mirror",
+  "blockOn": [
+    "critical",
+    "high"
+  ],
+  "dataSchemaFile": "src-mirror/ServerScriptService/Services/PlayerSchema.luau",
+  "notes": "Read by `node T-Interactive/pipeline/foreman.mjs mirror-gate`. Paths are relative to this folder (gamemaster/). Set dataSchemaFile to the mirrored path of the module that owns the saved-profile shape, e.g. \"src-mirror/ServerScriptService/Services/PlayerData.luau\" (luau-scripter reports it on its SCHEMA MODULE: line), so schema-guard runs."
+}

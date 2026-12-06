@@ -1,0 +1,29 @@
+{
+ "DropRing": {
+  "deckTopY": 1.0,
+  "holeInnerRadius": 34.0
+ },
+ "Sinkhole_Rim": {
+  "innerRadius": 33.0
+ },
+ "Lurker_Tentacle": {
+  "originAtBase": true,
+  "bboxCenterOffsetY": 15.0
+ },
+ "Cliff_Ledge": {
+  "ledgeTopY": 2.5,
+  "poolFloorY": 1.5,
+  "poolOpeningSize": [
+   8.0,
+   6.0
+  ],
+  "poolCenter": [
+   0.001,
+   2.0,
+   -0.6
+  ]
+ },
+ "Waterfall_Lip": {
+  "notes": "Smooth channel (6 wide) runs along Z and pours over the rounded nose at the front (-Z) edge, which overhangs the rock below it by ~1.3 studs; spawn the waterfall sheet at the front edge, bed centre about 0.4 above the bbox centre."
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "drop",
+  "name": "HYPE DROP",
+  "status": "designed (revision 3)",
+  "genre": "rhythm clicker / incremental (interface-driven, visually intense)",
+  "added": "2026-10-21",
+  "added_by": "Aiden (chat)",
+  "concept": "T-Interactive/games/drop/concept.md",
+  "architecture": "T-Interactive/games/drop/architecture.md",
+  "next": "Designed on paper (revision 3: retention rules R1-R8, Record Crate gacha, Gig Days streak, pay-for-advantage, boards, filtered crowd chat). Next: schedule the build after Giant Pumpkin Drop 5, then Aiden creates the universe (gate #3), prices the products (#7) and answers the questionnaire (#8).",
+  "waiting_on_aiden": [
+    {
+      "id": 1,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-21 by Aiden in chat (Blueprint now; theme DROP). When should the clicker start: after Giant Pumpkin's Drop 5, or sooner in parallel?",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 2,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-21 by Aiden in chat (HYPE DROP). Pick the title: the bare word DROP reads as a dropper/falling obby in Roblox search (The Dropper, DROPPER HELL, Realistic Phone Drop Test), so the architect recommends HYPE DROP, with Drop the Beat! or Build the Drop as alternatives.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 3,
+      "gate": "universe",
+      "ask": "When the game is scheduled, create its universe once in Studio (Baseplate > Publish to Roblox as a new experience, Private).",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 4,
+      "gate": "studio_ui",
+      "ask": "Experience Settings for the new universe: Places > Max Players 8; Avatar > R15 only; Security > Enable Studio Access to API Services.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 5,
+      "gate": "pricing",
+      "ask": "SUPERSEDED 2026-10-26 by #7 (revision 3 product list). Create and price 2 game passes (2x Cheers, VIP Booth cosmetic) and 2 developer products (Hype Shot, Crowd Push), then send the 4 ids; and decide whether an auto-tap pass exists at all (architect recommends no).",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 6,
+      "gate": "questionnaire",
+      "ask": "Answer the maturity questionnaire as Minimal: an all-ages DJ stage show with instrumental licensed music, no violence, blood, fear, romance, crude humour, alcohol or smoking; built-in chat only; no paid random items; no paid trading.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 7,
+      "gate": "pricing",
+      "ask": "Revision 3 price list (all Balance.Prices rows are 0 until you set them): passes 2x Cheers, VIP Booth, Fan Club; products Hype Shot, Crowd Push, Record Crate, Record Crate x10+1, Streak Saver, Cheers Pack, Hype Hour, Starter Bundle, Vinyl Pack; decide whether Auto Groove exists (architect says no). Send each id with its price.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 8,
+      "gate": "questionnaire",
+      "ask": "Revision 3 adds paid random items (Record Crates, odds 70/22/7/1, pity shown), pay-for-advantage and filtered TextChatService chat. Answer the maturity questionnaire honestly; the audience stays 16+. Full detail in architecture.md, Content Label.",
+      "since": "2026-10-26"
+    }
+  ],
+  "hook": "Tap on the beat to hype your crowd until the beat DROPS and the arena erupts; every upgrade is new stage gear that joins the show.",
+  "kits_used": [],
+  "part_budget": 700,
+  "max_players": 8,
+  "board": {
+    "url": "https://claude.ai/artifact/MgUqyKzhQMikPuby8JBt5S",
+    "file": "T-Interactive/games/drop/art/board/index.html",
+    "spec": "T-Interactive/games/drop/experience-spec.md",
+    "directions": [
+      "A Afterglow (neon club, ring, hush)",
+      "B Mainstage (festival, lane, countdown)"
+    ],
+    "pick": "A Afterglow"
+  },
+  "open_design_choices": [],
+  "decisions": [
+    "2026-10-21 Aiden: title HYPE DROP",
+    "2026-10-21 Aiden: look A Afterglow (neon club after dark, beat ring, the hush, dark glass HUD)",
+    "2026-10-21 Aiden: booking a venue keeps your gear (overrules the blueprint reset)"
+  ],
+  "architecture_revision": 2
+}

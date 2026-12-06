@@ -1,0 +1,88 @@
+{
+ "note": "D10 fixture: a real schema v1 profile, written by the v1 code (Studio = mirror 3758dd8 = live place version 99, parity 32/32) in the Studio drill store, never the live store. Seeded with DevHooks Rejoin, then changed by the game itself: Receipt CoinsS (ledger), Gift_Claim (daily tile 4, +2 Jarrahdale seeds), Garden_Harvest slot 1 (312 lbs: index, records, coins), Shop_BuySeed patch (shopWindow, shopBought); SaveNow; session released on Stop. Read back in Edit with DataStoreService GetAsync (UseCache false). Drop 2 drill D10 loads this exact entry with the v2 code (DevDataMode Store, DevStoreTag d10) and compares.",
+ "store": "GiantPumpkinPlayer_v1_Studio_d10",
+ "key": "u_45671162",
+ "written": "2026-10-12 by the Game Master (Studio 03036d08, play session, v1 code)",
+ "value": {
+  "shopBought": {
+   "patch": 1
+  },
+  "SCHEMA_VERSION": 1,
+  "index": {
+   "lumina:frosted": 300,
+   "patch:plain": 312
+  },
+  "lastSeen": 1791844984,
+  "tutorialStep": 6,
+  "slotsBought": 1,
+  "slots": {
+   "s5": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s1": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s4": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s3": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s2": {
+    "crop": "lumina",
+    "plantedAt": 1791844310,
+    "accruedAt": 1791844984,
+    "waterReadyAt": 1791844940,
+    "growthSec": 448,
+    "instantGrows": 1
+   }
+  },
+  "coins": 7613,
+  "records": {
+   "heaviestCrop": "patch",
+   "harvests": 13,
+   "heaviestMutation": "frosted",
+   "heaviestLbs": 777,
+   "coinsEarned": 5867
+  },
+  "daily": {
+   "lastDay": 20738,
+   "tile": 4
+  },
+  "shopWindow": 5972816,
+  "growTokens": 2,
+  "goldenDone": true,
+  "rowsPaid": {
+   "patch": true
+  },
+  "seeds": {
+   "atlantic": 2,
+   "jarrahdale": 2,
+   "patch": 4,
+   "lumina": 1
+  },
+  "receipts": {
+   "drill-d10-v1-1": 1791844923
+  }
+ }
+}

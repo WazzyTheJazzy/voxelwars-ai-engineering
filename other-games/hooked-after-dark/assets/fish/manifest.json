@@ -1,0 +1,291 @@
+[
+ {
+  "name": "Fish_ToastiniTroutini",
+  "category": "fish",
+  "tier": "Common",
+  "tris": 16242,
+  "size": [
+   1.091,
+   2.954,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Toast-slice trout: crust lip, toasted crumb faces, melting butter pat, spotted salmon trout tail, lidded eyes, lips."
+ },
+ {
+  "name": "Fish_SockeyeSockaroni",
+  "category": "fish",
+  "tier": "Common",
+  "tris": 16304,
+  "size": [
+   1.236,
+   1.566,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Green-headed red sockeye with scales and gills; back half in a knit striped tube sock, tail out of a toe hole."
+ },
+ {
+  "name": "Fish_BubblegumGuppino",
+  "category": "fish",
+  "tier": "Common",
+  "tris": 15464,
+  "size": [
+   1.523,
+   1.668,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Hot-pink guppy with a polka-dot purple fan tail blowing a huge glossy bubblegum bubble (bubble is the front)."
+ },
+ {
+  "name": "Fish_PicklePerchio",
+  "category": "fish",
+  "tier": "Common",
+  "tris": 16850,
+  "size": [
+   1.68,
+   1.91,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Bumpy glossy pickle body with perch bars and warts, orange spiny dorsal with ribs, lidded eyes, lips."
+ },
+ {
+  "name": "Fish_CroissantoCarpo",
+  "category": "fish",
+  "tier": "Rare",
+  "tris": 17378,
+  "size": [
+   1.591,
+   2.056,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Koi carp head (scales, gills, barbels, lidded eyes) on an arched 7-segment flaky croissant body, koi tail."
+ },
+ {
+  "name": "Fish_SneakerinoSalmone",
+  "category": "fish",
+  "tier": "Rare",
+  "tris": 15478,
+  "size": [
+   1.85,
+   2.895,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Chunky knit blue sneaker (treaded white sole, laces + chrome eyelets, stitching, bolt) with a face on the toe cap, salmon tail out of the collar."
+ },
+ {
+  "name": "Fish_DonuttoDorado",
+  "category": "fish",
+  "tier": "Rare",
+  "tris": 16270,
+  "size": [
+   1.268,
+   3.368,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Scaled dorado head on a fried ring donut with drippy pink icing and raised sprinkles; ribbed dorsal rides the ring."
+ },
+ {
+  "name": "Fish_PizzarelliPikeroni",
+  "category": "fish",
+  "tier": "Epic",
+  "tris": 17778,
+  "size": [
+   2.455,
+   1.772,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Pizza-slice pike: tip is the toothy snout, bubbly cheese, pepperoni, basil, cheese drips, puffy crust before the tail."
+ },
+ {
+  "name": "Fish_CappuccinoCatfisho",
+  "category": "fish",
+  "tier": "Epic",
+  "tris": 16100,
+  "size": [
+   3.38,
+   3.211,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Spotted catfish head in a glazed cappuccino cup on a saucer, foam cap with latte heart, long whiskers, spoon, sugar cube."
+ },
+ {
+  "name": "Fish_BurgerfinBassolini",
+  "category": "fish",
+  "tier": "Epic",
+  "tris": 16046,
+  "size": [
+   2.644,
+   3.239,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Largemouth bass as the patty between glossy sesame buns with melty cheese, lettuce, seeded tomato and a toothpick flag."
+ },
+ {
+  "name": "Fish_TostapaneTunarino",
+  "category": "fish",
+  "tier": "Legendary",
+  "tris": 16690,
+  "size": [
+   2.766,
+   3.303,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Bevelled chrome toaster tuna: toast slices pop out of glowing slots, browning dial + lever, brows and lids, crescent tail, cord + plug."
+ },
+ {
+  "name": "Fish_RockettoSwordfino",
+  "category": "fish",
+  "tier": "Legendary",
+  "tris": 16910,
+  "size": [
+   1.495,
+   1.448,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Rocket swordfish: riveted panel hull, steel sword nose, ribbed sail fin, red rocket fins, portholes, nozzle with layered glow flame."
+ },
+ {
+  "name": "Fish_DiscoballAngleroni",
+  "category": "fish",
+  "tier": "Mythic",
+  "tris": 17772,
+  "size": [
+   2.245,
+   2.375,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Scaled dark anglerfish with angry brows, lipped toothy grin, photophores; lure is a mirror-tiled disco ball (flat-shaded tiles)."
+ },
+ {
+  "name": "Fish_FridgeonFlounderini",
+  "category": "fish",
+  "tier": "Mythic",
+  "tris": 16402,
+  "size": [
+   1.559,
+   2.759,
+   4.0
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Flat mint enamel retro-fridge flounder: both lidded eyes on top, chrome handles, magnets and note, ribbed frill fins, icicles."
+ },
+ {
+  "name": "Fish_TrumpettoSharkatino",
+  "category": "fish",
+  "tier": "Brainrot God",
+  "tris": 16718,
+  "size": [
+   2.048,
+   2.011,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Shark whose back half becomes a brass trumpet (valves, slide, copper-lined bell as tail), glossy shades, gills, toothy grin."
+ },
+ {
+  "name": "Fish_LurkerinoLarvissimo",
+  "category": "fish",
+  "tier": "Brainrot God",
+  "tris": 15998,
+  "size": [
+   2.96,
+   2.56,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Baby lake monster: bumpy dark teal body, huge glowing yellow slit eye with heavy lid, tiny teeth, suckered tentacles, glow spots."
+ },
+ {
+  "name": "Fish_PescatriceSuprema",
+  "category": "fish",
+  "tier": "Secret",
+  "tris": 16104,
+  "size": [
+   2.06,
+   2.43,
+   4
+  ],
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "notes": "Regal golden fish: jewelled crown with pearls, red velvet cape with ermine trim, forehead jewel, pearl necklace, veil tail, lashes."
+ }
+]

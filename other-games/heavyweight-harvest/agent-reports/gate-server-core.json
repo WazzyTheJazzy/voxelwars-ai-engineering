@@ -1,0 +1,99 @@
+{
+  "at": "2026-10-11T14:22:22.565Z",
+  "mirror": {
+    "at": "2026-10-11T14:22:08.935Z",
+    "place": {
+      "placeVersion": 2,
+      "placeId": 94361761899405,
+      "name": "Place2",
+      "gameId": 10770294697
+    },
+    "count": 12,
+    "total": 12,
+    "complete": true
+  },
+  "files": 12,
+  "counts": {
+    "high": 7
+  },
+  "blocking": 7,
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\GardenService.luau",
+      "line": 1724,
+      "title": "Remote `Garden_Plant` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Garden_Plant` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1722| \twritePriceLabels()\n1723| \trefreshBoard()\n1724| \tRemotes.Garden_Plant.OnServerEvent:Connect(onPlant)\n1725| \tRemotes.Garden_Water.OnServerEvent:Connect(onWater)\n1726| \tRemotes.Garden_Harvest.OnServerEvent:Connect(onHarvest)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\GardenService.luau",
+      "line": 1725,
+      "title": "Remote `Garden_Water` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Garden_Water` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1723| \trefreshBoard()\n1724| \tRemotes.Garden_Plant.OnServerEvent:Connect(onPlant)\n1725| \tRemotes.Garden_Water.OnServerEvent:Connect(onWater)\n1726| \tRemotes.Garden_Harvest.OnServerEvent:Connect(onHarvest)\n1727| \tRemotes.Garden_Boost.OnServerEvent:Connect(onBoost)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\GardenService.luau",
+      "line": 1726,
+      "title": "Remote `Garden_Harvest` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Garden_Harvest` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1724| \tRemotes.Garden_Plant.OnServerEvent:Connect(onPlant)\n1725| \tRemotes.Garden_Water.OnServerEvent:Connect(onWater)\n1726| \tRemotes.Garden_Harvest.OnServerEvent:Connect(onHarvest)\n1727| \tRemotes.Garden_Boost.OnServerEvent:Connect(onBoost)\n1728| \tRunService.Heartbeat:Connect(onHeartbeat)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\GardenService.luau",
+      "line": 1727,
+      "title": "Remote `Garden_Boost` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Garden_Boost` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "1725| \tRemotes.Garden_Water.OnServerEvent:Connect(onWater)\n1726| \tRemotes.Garden_Harvest.OnServerEvent:Connect(onHarvest)\n1727| \tRemotes.Garden_Boost.OnServerEvent:Connect(onBoost)\n1728| \tRunService.Heartbeat:Connect(onHeartbeat)\n1729| end"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\ShopService.luau",
+      "line": 382,
+      "title": "Remote `Shop_BuySeed` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Shop_BuySeed` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "380| \tpublishStock(window, stock)\n381| \t_day = PlayerData.today()\n382| \tRemotes.Shop_BuySeed.OnServerEvent:Connect(onBuySeed)\n383| \tRemotes.Shop_BuySlot.OnServerEvent:Connect(onBuySlot)\n384| \tRemotes.Gift_Claim.OnServerEvent:Connect(onGiftClaim)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\ShopService.luau",
+      "line": 383,
+      "title": "Remote `Shop_BuySlot` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Shop_BuySlot` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "381| \t_day = PlayerData.today()\n382| \tRemotes.Shop_BuySeed.OnServerEvent:Connect(onBuySeed)\n383| \tRemotes.Shop_BuySlot.OnServerEvent:Connect(onBuySlot)\n384| \tRemotes.Gift_Claim.OnServerEvent:Connect(onGiftClaim)\n385| \tRunService.Heartbeat:Connect(onHeartbeat)"
+    },
+    {
+      "id": "R1",
+      "severity": "high",
+      "gate": "remote-audit",
+      "file": "ServerScriptService\\Services\\ShopService.luau",
+      "line": 384,
+      "title": "Remote `Gift_Claim` is handled on the server but never fired by any client file",
+      "detail": "No FireServer/InvokeServer call site for `Gift_Claim` exists in client code. It is either dead code or a surface only an exploiter would ever reach.",
+      "remedy": "Delete the handler, or document why it is reachable (Cmdr, admin panel, another server).",
+      "context": "382| \tRemotes.Shop_BuySeed.OnServerEvent:Connect(onBuySeed)\n383| \tRemotes.Shop_BuySlot.OnServerEvent:Connect(onBuySlot)\n384| \tRemotes.Gift_Claim.OnServerEvent:Connect(onGiftClaim)\n385| \tRunService.Heartbeat:Connect(onHeartbeat)\n386| end"
+    }
+  ]
+}

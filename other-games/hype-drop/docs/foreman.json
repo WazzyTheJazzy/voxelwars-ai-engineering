@@ -1,0 +1,10 @@
+{
+  "name": "hype-drop script mirror",
+  "srcDir": "src-mirror",
+  "blockOn": [
+    "critical",
+    "high"
+  ],
+  "dataSchemaFile": "src-mirror/ServerScriptService/Services/PlayerSchema.luau",
+  "notes": "Read by `node T-Interactive/pipeline/foreman.mjs mirror-gate T-Interactive/games/drop`. Paths are relative to this folder. HYPE DROP (architecture revision 2); never point this at gamemaster/. dataSchemaFile is the ModuleScript ServerScriptService.Services.PlayerSchema (SCHEMA_VERSION, DEFAULTS, MIGRATIONS) for the data store HypeDropPlayer_v1, which never changes after launch."
+}

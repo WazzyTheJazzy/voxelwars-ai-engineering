@@ -1,0 +1,567 @@
+{
+  "engineFlags": {
+    "unreadable": [
+      "playerScriptsUseInputActionSystem",
+      "authorityMode",
+      "createDefaultPlayerModule"
+    ]
+  },
+  "tags": [],
+  "meta": {
+    "placeVersion": 13,
+    "placeId": 210134422,
+    "name": "Game",
+    "gameId": 94771938
+  },
+  "lighting": {
+    "clockTime": 14,
+    "brightness": 2.5,
+    "atmosphereDensity": "none"
+  },
+  "ui": {
+    "returnButtonPosition": "missing",
+    "returnButtonSize": "missing",
+    "sailColumnPosition": "missing"
+  },
+  "scripts": [
+    {
+      "bytes": 3058,
+      "path": "ReplicatedStorage.Shared.Config.Balance",
+      "class": "ModuleScript",
+      "hash": 820201959,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 4084,
+      "path": "ReplicatedStorage.Shared.Config.Mutators",
+      "class": "ModuleScript",
+      "hash": 1132769357,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2025,
+      "path": "ReplicatedStorage.Shared.Config.Obstacles",
+      "class": "ModuleScript",
+      "hash": 3066814518,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8009,
+      "path": "ReplicatedStorage.Shared.Config.Themes",
+      "class": "ModuleScript",
+      "hash": 3173511733,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1581,
+      "path": "ReplicatedStorage.Shared.Remotes",
+      "class": "ModuleScript",
+      "hash": 2985128496,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 5639,
+      "path": "ServerScriptService.Services.DataService",
+      "class": "ModuleScript",
+      "hash": 2274476439,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2036,
+      "path": "ServerScriptService.Services.Monetization",
+      "runContext": "Legacy",
+      "enabled": true,
+      "class": "Script",
+      "hash": 617519868,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 3194,
+      "path": "ServerScriptService.Services.ObstacleDriver",
+      "class": "ModuleScript",
+      "hash": 3671434085,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 4365,
+      "path": "ServerScriptService.Services.PlacementService",
+      "class": "ModuleScript",
+      "hash": 2189635732,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 781,
+      "path": "ServerScriptService.Services.RateLimiter",
+      "class": "ModuleScript",
+      "hash": 3242839528,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8433,
+      "path": "ServerScriptService.Services.RoundService",
+      "runContext": "Legacy",
+      "enabled": true,
+      "class": "Script",
+      "hash": 3267192935,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2700,
+      "path": "ServerScriptService.Services.ThemeService",
+      "class": "ModuleScript",
+      "hash": 2239716044,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 6541,
+      "path": "ServerScriptService.Services.TowerService",
+      "class": "ModuleScript",
+      "hash": 1026973992,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 257,
+      "path": "ServerStorage.Tests.DataSchemaIsVersioned",
+      "class": "ModuleScript",
+      "hash": 2346688670,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 4489,
+      "path": "ServerStorage.Tests.MutatorRotationIsSafe",
+      "class": "ModuleScript",
+      "hash": 1462350602,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1132,
+      "path": "ServerStorage.Tests.ObstacleConfigIntegrity",
+      "class": "ModuleScript",
+      "hash": 2204039617,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1967,
+      "path": "ServerStorage.Tests.ObstacleDriverPose",
+      "class": "ModuleScript",
+      "hash": 2817766410,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 906,
+      "path": "ServerStorage.Tests.PlacementNeverSealsAFloor",
+      "class": "ModuleScript",
+      "hash": 699995871,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 991,
+      "path": "ServerStorage.Tests.PlacementRejectsBadInput",
+      "class": "ModuleScript",
+      "hash": 1844289244,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1524,
+      "path": "ServerStorage.Tests.RemotesExist",
+      "class": "ModuleScript",
+      "hash": 3412082496,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 7911,
+      "path": "ServerStorage.Tests.ThemeRotationIsSafe",
+      "class": "ModuleScript",
+      "hash": 2139362580,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 903,
+      "path": "ServerStorage.Tests.TowerBuildsFromData",
+      "class": "ModuleScript",
+      "hash": 1705856509,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2097,
+      "path": "ServerStorage.Tests.TowerIsClimbable",
+      "class": "ModuleScript",
+      "hash": 832687787,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8331,
+      "path": "StarterPlayer.StarterPlayerScripts.GauntletClient",
+      "runContext": "Legacy",
+      "enabled": true,
+      "class": "LocalScript",
+      "hash": 1671659903,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 793,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule",
+      "class": "ModuleScript",
+      "hash": 957965673,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 25338,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule",
+      "class": "ModuleScript",
+      "hash": 274112954,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 24180,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.BaseCamera",
+      "class": "ModuleScript",
+      "hash": 3180358458,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1408,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.BaseOcclusion",
+      "class": "ModuleScript",
+      "hash": 3578244736,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 17552,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraInput",
+      "class": "ModuleScript",
+      "hash": 751338623,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2487,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraToggleStateController",
+      "class": "ModuleScript",
+      "hash": 2279887473,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 747,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraUI",
+      "class": "ModuleScript",
+      "hash": 3158382023,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 9012,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraUtils",
+      "class": "ModuleScript",
+      "hash": 4095874101,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8368,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ClassicCamera",
+      "class": "ModuleScript",
+      "hash": 2121320459,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 22534,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.Invisicam",
+      "class": "ModuleScript",
+      "hash": 1708910827,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 3858,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.LegacyCamera",
+      "class": "ModuleScript",
+      "hash": 628939590,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 7109,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.MouseLockController",
+      "class": "ModuleScript",
+      "hash": 3054732796,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 12814,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.OrbitalCamera",
+      "class": "ModuleScript",
+      "hash": 4013888954,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 3487,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.Poppercam",
+      "class": "ModuleScript",
+      "hash": 958035008,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 6715,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.TransparencyController",
+      "class": "ModuleScript",
+      "hash": 3542184916,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 11744,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRBaseCamera",
+      "class": "ModuleScript",
+      "hash": 3348070325,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 17013,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRCamera",
+      "class": "ModuleScript",
+      "hash": 210824720,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2031,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRCameraTeleportDetector",
+      "class": "ModuleScript",
+      "hash": 3170599399,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2524,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRCameraTeleportDetector.spec",
+      "class": "ModuleScript",
+      "hash": 1897224850,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 11145,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRVehicleCamera",
+      "class": "ModuleScript",
+      "hash": 1007483259,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 7001,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera",
+      "class": "ModuleScript",
+      "hash": 659677003,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1860,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig",
+      "class": "ModuleScript",
+      "hash": 1488134471,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 4678,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore",
+      "class": "ModuleScript",
+      "hash": 3319570061,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 3598,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController",
+      "class": "ModuleScript",
+      "hash": 1668846336,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 13497,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "class": "ModuleScript",
+      "hash": 3797469464,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2917,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.CameraWrapper",
+      "class": "ModuleScript",
+      "hash": 1448639906,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1128,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.CameraWrapper.spec",
+      "class": "ModuleScript",
+      "hash": 235744766,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 5367,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.CharacterUtil",
+      "class": "ModuleScript",
+      "hash": 1210645343,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 1804,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.ConnectionUtil",
+      "class": "ModuleScript",
+      "hash": 1603627691,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2431,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.ConnectionUtil.spec",
+      "class": "ModuleScript",
+      "hash": 2703222532,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 545,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.FlagUtil",
+      "class": "ModuleScript",
+      "hash": 4099553867,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 24195,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule",
+      "class": "ModuleScript",
+      "hash": 1595456610,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2154,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+      "class": "ModuleScript",
+      "hash": 680133749,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 2040,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.BaseCharacterController",
+      "class": "ModuleScript",
+      "hash": 2752499726,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 38016,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveController",
+      "class": "ModuleScript",
+      "hash": 3060101631,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 17784,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+      "class": "ModuleScript",
+      "hash": 562673154,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 22216,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.DynamicThumbstick",
+      "class": "ModuleScript",
+      "hash": 2260303173,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8635,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Gamepad",
+      "class": "ModuleScript",
+      "hash": 258869186,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 5858,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Keyboard",
+      "class": "ModuleScript",
+      "hash": 487886403,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 4010,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.PathDisplay",
+      "class": "ModuleScript",
+      "hash": 1844343170,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 9237,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchJump",
+      "class": "ModuleScript",
+      "hash": 2551719173,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 8962,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchThumbstick",
+      "class": "ModuleScript",
+      "hash": 1654424610,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 14122,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VRNavigation",
+      "class": "ModuleScript",
+      "hash": 3408748162,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 6320,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VehicleController",
+      "class": "ModuleScript",
+      "hash": 3758715163,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 193,
+      "path": "StarterPlayer.StarterPlayerScripts.PlayerScriptsLoader",
+      "runContext": "Legacy",
+      "enabled": true,
+      "class": "LocalScript",
+      "hash": 3891283922,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 13029,
+      "path": "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds",
+      "runContext": "Legacy",
+      "enabled": true,
+      "class": "LocalScript",
+      "hash": 3741230837,
+      "sourceReadable": true
+    },
+    {
+      "bytes": 7469,
+      "path": "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds.AtomicBinding",
+      "class": "ModuleScript",
+      "hash": 1011340606,
+      "sourceReadable": true
+    }
+  ],
+  "helmSeat": "missing",
+  "remotes": [],
+  "collision": {
+    "shipsShips": true,
+    "groups": [
+      "Default"
+    ],
+    "charactersShips": true,
+    "localCharacterShips": true,
+    "shipsGangplanks": true
+  },
+  "world": {
+    "zones": [],
+    "voxelKit": false,
+    "serverStorageChildren": [
+      "Tests"
+    ],
+    "spawns": [],
+    "workspaceChildren": [
+      "Terrain:Terrain"
+    ],
+    "agentHelpers": false,
+    "workspaceParts": 0,
+    "sloopParts": -1
+  },
+  "probe": {
+    "via": "open-cloud",
+    "universeId": 94771938,
+    "placeId": 210134422,
+    "version": null,
+    "at": "2026-10-07T17:01:27.769Z"
+  }
+}

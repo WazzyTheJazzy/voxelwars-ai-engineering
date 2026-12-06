@@ -1,0 +1,232 @@
+[
+ {
+  "name": "Debris_Toast",
+  "category": "debris",
+  "tris": 6404,
+  "size": [
+   1.99,
+   0.48,
+   2
+  ],
+  "notes": "Buttered toast (Fish_ToastiniTroutini): crust lip, butter pat + melt puddle. Lies flat as it floats; ~2 studs largest.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2
+  }
+ },
+ {
+  "name": "Debris_Sneaker",
+  "category": "debris",
+  "tris": 7752,
+  "size": [
+   1.06,
+   1.09,
+   2.0
+  ],
+  "notes": "Chunky blue sneaker (Fish_SneakerinoSalmone): white sole with orange stripe, white laces, yellow bolt, navy collar. Toe toward -Z.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2.0
+  }
+ },
+ {
+  "name": "Debris_Cup",
+  "category": "debris",
+  "tris": 5686,
+  "size": [
+   1.24,
+   2,
+   1.26
+  ],
+  "notes": "Takeaway coffee cup (Fish_CappuccinoCatfisho): white cup, red sleeve, lid with sip slot and a coffee drip. Upright.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2
+  }
+ },
+ {
+  "name": "Debris_PizzaBox",
+  "category": "debris",
+  "tris": 4914,
+  "size": [
+   1.53,
+   0.7,
+   2
+  ],
+  "notes": "Closed, sagging (soggy) kraft pizza box with a pepperoni slice (Fish_PizzarelliPikeroni) drooping out of the front (-Z) gap.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2
+  }
+ },
+ {
+  "name": "Debris_Donut",
+  "category": "debris",
+  "tris": 8432,
+  "size": [
+   2.0,
+   0.69,
+   2.0
+  ],
+  "notes": "Pink-iced ring donut with sprinkles standing off the icing (Fish_DonuttoDorado).",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2.0
+  }
+ },
+ {
+  "name": "Debris_RubberDuck",
+  "category": "debris",
+  "tris": 4086,
+  "size": [
+   1.26,
+   1.43,
+   2
+  ],
+  "notes": "Classic yellow rubber duck (bonus), beak toward -Z.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2
+  }
+ },
+ {
+  "name": "Debris_Sock",
+  "category": "debris",
+  "tris": 6716,
+  "size": [
+   1.6,
+   0.41,
+   2.0
+  ],
+  "notes": "Crumpled striped tube sock (Fish_SockeyeSockaroni): white, red/navy cuff stripes, red heel + toe. Lies flat.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2.0
+  }
+ },
+ {
+  "name": "Debris_Trumpet",
+  "category": "debris",
+  "tris": 9364,
+  "size": [
+   0.77,
+   0.89,
+   2
+  ],
+  "notes": "Brass trumpet (Fish_TrumpettoSharkatino): bell toward -Z, three valves with pearl buttons.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": false,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "largestDimension": 2
+  }
+ },
+ {
+  "name": "Brainrot_Meteor",
+  "category": "story",
+  "tris": 17302,
+  "size": [
+   30,
+   26.0,
+   30
+  ],
+  "notes": "Dark cratered space-rock core split by glowing rainbow fissures, rainbow crystals erupting from the fissures. Climax of the deepest dive. Fissures + crystals are painted bright and saturated (rainbow): make the crystal tips / crack glow with a PointLight or a Neon overlay part; the texture alone stays readable in the dark.",
+  "texture": [
+   1024,
+   1024
+  ],
+  "normalMap": true,
+  "budgetClass": "hero",
+  "measuredFromGLB": {
+   "bbox": [
+    30,
+    26.0,
+    30
+   ]
+  }
+ },
+ {
+  "name": "Lake_Sign",
+  "category": "story",
+  "tris": 8632,
+  "size": [
+   7.0,
+   9.0,
+   1.0
+  ],
+  "notes": "Rustic welcome sign on two log posts, carved board, painted fish carving on top. Flat blank light text panel on the front (-Z). Front (-Z after the pack yaw) carries a flat, blank, light cream panel for the SurfaceGui text; its measured size/centre/face plane are in textPanel.",
+  "texture": [
+   512,
+   512
+  ],
+  "normalMap": true,
+  "budgetClass": "medium",
+  "measuredFromGLB": {
+   "textPanel": {
+    "sizeStuds": [
+     4.42,
+     2.307
+    ],
+    "centre_glTF": [
+     0.085,
+     1.057,
+     0.2
+    ],
+    "centre_RobloxAfterPackYaw": [
+     -0.085,
+     1.057,
+     -0.2
+    ],
+    "facing": "glTF +Z = Roblox -Z after the pack yaw (front)",
+    "flatness": 0.0,
+    "areaStuds2": 10.197,
+    "triangles": 2,
+    "isFrontmostSurface": true,
+    "meanColourSRGB": [
+     247.5,
+     235.5,
+     209.5
+    ],
+    "colourSpread": 1
+   }
+  }
+ }
+]

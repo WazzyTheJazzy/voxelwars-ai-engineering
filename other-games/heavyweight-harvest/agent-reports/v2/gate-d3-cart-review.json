@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-14T13:54:08.745Z",
+  "mirror": {
+    "at": "2026-10-14T13:53:59.831Z",
+    "place": {
+      "name": "Giant Pumpkin Weigh-Off",
+      "placeId": 94361761899405,
+      "gameId": 10770294697,
+      "placeVersion": 39
+    },
+    "count": 41,
+    "total": 41,
+    "complete": true
+  },
+  "files": 41,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

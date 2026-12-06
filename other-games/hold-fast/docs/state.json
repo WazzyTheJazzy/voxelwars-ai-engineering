@@ -1,0 +1,466 @@
+{
+  "system": "t-interactive-gamemaster",
+  "structure": "ClaudeBlox (github.com/Claudeblox/claudeblox), adapted",
+  "current_cycle": 19,
+  "game_status": "playable",
+  "game": {
+    "slug": "hold-fast",
+    "genre": "Sea of Thieves-style naval adventure with a steal layer: ship as your base, solo harbor to learn, template ship with slot customization, then ship-vs-ship open sea; only unbanked voyage cargo is stealable",
+    "hook": "Your ship is your base and nobody can ever take it, but the treasure in your hold is fair game until you sail it home and bank it.",
+    "studio_place": "HOLD FAST (Studio c87ff585-7e00-4d85-a79e-58f6e67942be)",
+    "universe_id": 10767863521,
+    "place_id": 111785691949117,
+    "content_label_target": "Minimal",
+    "audience": "16+ until the highly-engaged gate is passed",
+    "kits_used": [],
+    "stage": {
+      "universe_id": 10767863521,
+      "place_id": 111785691949117,
+      "private_required": true,
+      "decided": "2026-09-25 by Aiden (option B): Hold Fast's own private place is the stage; the test experience 94771938/210134422 is no longer Hold Fast's stage (left at version 13)"
+    }
+  },
+  "last_action": "2026-10-10 cycle 19 (M5d1 Crew core, dark) passed the quality gate and ended at STAGE BLOCKED (Path B): one Alt+P (#42) stages it; the newest cloud save v248 already reads IDENTICAL to the build.",
+  "last_cycle": {
+    "number": 19,
+    "started": "2026-10-09T09:46:12-04:00",
+    "finished": "2026-10-10T03:00-04:00 (STAGE BLOCKED, waiting on Aiden's Alt+P #42)",
+    "duration_min": "~300 wall clock across two sittings (2026-10-09 09:46-13:13 and 2026-10-10 ~01:25-03:00), excluding the pause Aiden asked for",
+    "steps_completed": [
+      "1 (Studio = mirror 18b = v235 by hash)",
+      "Aiden: bots carry the M5d gate, real two-player proof at M5g (option 1; no two-client probe)",
+      "2 (design: r1 4 surveys + architect + 3 verifiers + revise (43); r2 5 verifiers + R2 (60); r3 2 verifiers + R3 (9); M5d split: M5d1 Crew core now, M5d2 cycle 20; committed 0a57d75)",
+      "0 (D0, greps, Teams 0)",
+      "3 (luau-scripter: 2 new + 14 changed; verified by MCP, rows hash 3997880912)",
+      "4 (mirror 19a 3de83d6 + gate PASS; review PASS x4: value, Harbor parity, exploits/privacy, client/kid/data; LOWs to doc-sync)",
+      "5 (playtester PASS 8/8; gate.json)",
+      "PAUSED 2026-10-09 by Aiden after step 5; RESUMED 2026-10-10 (parity re-proved, rows hash 3997880912)",
+      "6 (helpers; drills H 7/7 (H6b give VOID: H5's restored chest already held slot 1), CC 9/9, CM 13/13)",
+      "7 (computer-player call CR yes, call H yes, call T (Treasure Part A: Doubloons 200, Mint; DropButton and StowPrompt stows first try) Level completed: yes)",
+      "quality gate PASS",
+      "7 (record)",
+      "8 (helpers removed; pre-flight D0 + rows hash 3997880912 = mirror 19a + gate + grep; roblox-publisher STAGE BLOCKED, Path B; v248 preview IDENTICAL; #42 filed)"
+    ],
+    "agents_called": {
+      "design workflow r1 (4 surveys, architect, 3 verifiers, revise)": 9,
+      "design workflow r2 (5 verifiers, architect r2)": 6,
+      "design workflow r3 (2 verifiers, architect r3)": 3,
+      "luau-scripter": 1,
+      "mirror helper (general-purpose)": 1,
+      "luau-reviewer (4 lenses)": 4,
+      "roblox-playtester": 1,
+      "drill runner (general-purpose; stopped at the pause, then H+CC, CM)": 3,
+      "computer-player (call CR, call H, call T)": 3,
+      "roblox-publisher": 1
+    },
+    "mcp_calls_estimate": "~1,250 MCP calls (estimate): design verifiers ~350, scripter ~120, mirror helper ~35, reviewers ~160, playtester ~90, drill runners ~270, computer-player ~340 (CR 67, H 123, T 149 tool uses), publisher ~40, Game Master ~30",
+    "context_estimate": "~10.2M tokens across the Game Master and all subagents (estimate; three design rounds ~5.1M)",
+    "notes": "Cycle 19 built M5d1 Crew core dark, with bots (Studio synthetic crewmates) carrying the gate per Aiden's option 1 (2026-10-09). Paused by Aiden after step 5 and resumed the next day with parity re-proved. Every drill and play-test passed; one drill line (H6b's give) was a test-method VOID. No game bug was found."
+  },
+  "pending_fixes": [
+    {
+      "id": 46,
+      "priority": "LOW",
+      "description": "LeaveHelmButton ignored the first click 2 of 4 times in cycle 12; 0 of 4 in cycles 13 and 15 call H (one more regression)",
+      "owner": "ui-designer"
+    },
+    {
+      "id": 47,
+      "priority": "LOW",
+      "description": "Carrier far from the isle while moored there: any BoardPrompt served as the isle bollard (proven fix in cycle-013/luau-reviewer-guide.md #1)",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 48,
+      "priority": "LOW",
+      "description": "The engine HelmPrompt billboard still draws while seated at the helm",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 49,
+      "priority": "LOW",
+      "description": "Selected Shipwright tab glyph nearly invisible on the amber fill",
+      "owner": "ui-designer"
+    },
+    {
+      "id": 50,
+      "priority": "LOW",
+      "description": "Plank pips have no backing and weak lit/lost contrast (optional)",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 51,
+      "priority": "LOW",
+      "description": "Aim coach can flip AimUp/AimDown between two 3-degree steps (not reproduced in cycle 15 call H)",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 53,
+      "priority": "LOW",
+      "description": "Berth numerals small on all eight BerthSigns; left-facing signs low contrast",
+      "owner": "world-builder"
+    },
+    {
+      "id": 54,
+      "priority": "LOW",
+      "description": "ActionButton hidden 10.7 s before a sink at the port slots 2/5 stand point (not reproduced in cycle 15 call H)",
+      "owner": "roblox-architect"
+    },
+    {
+      "id": 56,
+      "priority": "LOW",
+      "description": "ChartController's WaitForChild(\"ChartBeacon\") warns 'Infinite yield possible' on slow Play starts (harmless) (recurred once in cycle 17 playtester boot 1 while Studio was not rendering)",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 57,
+      "priority": "LOW",
+      "description": "Anchor/person/two-person emoji draw in one fixed blue with near-zero luminance contrast on dark surfaces (copy sweep)",
+      "owner": "roblox-architect"
+    },
+    {
+      "id": 58,
+      "priority": "LOW",
+      "description": "VoyageBeacon reads by hue only against sky and rests on a lamp roof from the pier (BeaconPosition Y 18; optional beacon disc)",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 59,
+      "priority": "LOW",
+      "description": "CrewGui glyph/label size caps and fixed curtain glyphs look sparse on large or near-square windows",
+      "owner": "ui-designer"
+    },
+    {
+      "id": 60,
+      "priority": "LOW",
+      "description": "A party harbor's withdraw (closeIfIdle/startReservation -> HarborRegistry.withdraw) removes the reserver's u_ unconditionally, so a later ReserveSolo listing can vanish until the next refresh (self-heals; dark). Fix: HarborRegistry.withdrawParty (forget, then s_/h_), exact code in cycle-016/luau-reviewer-handoff.md #1",
+      "owner": "luau-scripter"
+    },
+    {
+      "id": 61,
+      "priority": "MEDIUM",
+      "description": "At the helm with GuideCue Button:AnchorButton, the AnchorButton GuidePointer (R key plate) overlaps CargoLabel at 1651x1153 (first read cycle 17 call T; not caused by cycle 17). Fix: hide CargoLabel while AtHelm or AtCannon, or move one so the rects never intersect at desktop and phone sizes (cycle 18: not folded; any fix changes the live Harbor HUD; next Harbor-visible slot)",
+      "owner": "ui-designer"
+    },
+    {
+      "id": 62,
+      "priority": "LOW",
+      "description": "A ship's ladder TrussPart is climbed by walking into it; its top ledge is 8.7 studs from the ClimbPrompt (reach 8), so a walker must drop back into the water and press E (cycle 17 call S #1; pre-existing since M1). Decide: prompt reach/placement so the ladder top is inside reach, or a non-climbable truss so E is the only way up; re-probe stepping from the top onto the deck (it must never make you count as aboard a rival without the server's standingOn)",
+      "owner": "world-builder"
+    },
+    {
+      "id": 64,
+      "priority": "LOW",
+      "description": "SplashButton's hover tint is invisible while the button is ready: ShipHud.UIAnimations tints the button's own BackgroundColor3, and a full CooldownFill covers the face, so desktop players get the 0.97 press scale but no hover cue on this one button (ui-designer cycle 18 #1; phones have no hover). Fix in a later Harbor-visible slot: UiSkipAnim on SplashButton with StealView tinting CooldownFill, or extend UIAnimations to tint the fill",
+      "owner": "luau-scripter"
+    }
+  ],
+  "completed_features": [
+    "CLICK SMOKE: server-authoritative click counter with two input paths (world ClickDetector + ScreenGui TextButton), shared rate limiter, sliding-window quota, leaderstat + replicated attribute, Minimal-label UI. 6 scripts, 9 parts.",
+    "VOXEL KIT M1 (2026-09-25; architecture Build Order step 0a): PierSection re-authored (PilingPort and PilingStarboard, each an exact 2x9x2 union; a section is 3 parts), Gangplank (one-box walk Part 6x1x8 plus a trim union, flattened into Berth<N>), BerthSign (Board and Post, 2 Parts), Boulder (one 6x4x6 union), FinishFlag (Pole, Flag, Cap: 3 Parts). Each was built in Studio with VoxelBuilder and measured against the box spec (then deleted); a 4-lens review with skeptics found no geometry or build problems. Design system v10 carries their cards.",
+    "M1 SAIL (cycle 4, 2026-09-25): Shore, HarborCove (pier, 4 berths with gangplanks and signs, hut, lighthouse) and BuoyCourse (3 gates + finish) in voxel style, 156 parts; the 158-part voxel Sloop spawned per player at a berth; server-owned constraint ship (Drive/SeaHold/Attitude) with sail notches, rudder, anchor and stop-when-empty; boarding by bollard prompt, gangplank and ladders; helm with a three-step exit; DeckFollow idle lock and the Characters/LocalCharacter collision split; the 8-step tutorial and the 4-gate course (CourseComplete); ShipHud with touch-sized helm controls; measured Speed. 16 scripts, Minimal label, no purchases, no free text.",
+    "FOREMAN STAGE GUARD (2026-09-25, decision B): the CI key loads only through loadStageKey; STAGE_TARGETS pair allowlist (94771938->210134422; 10767863521->111785691949117 marked buildPlace, so never published to by Foreman), a Private-only lookup that fails closed, a choke point in opencloud.request() on the final URL, exit 5 + 'FOREMAN STAGE GUARD:' on refusal, a malformed-key refusal, redaction of every Open Cloud answer and release record, and no key or key-path echo in errors. Tests: stage-guard.test.mjs plus the gates and mirror suites.",
+    "M1 TUTORIAL GUIDE (cycle 5, 2026-09-25; Aiden's request): client-only GuideRules (pure resolve/rudderCoach/edgePlacement/validate) + GuideView (snapshot, BindToRenderStep drawing, debug attributes on GuideLayer) + HudController hooks. One amber cue at a time: TargetMarker over on-screen targets, EdgeArrow toward off-screen targets, GuidePointer + GuideHalo on the HUD button to press (key letter on keyboard), a steering coach with pin recovery, reduced-motion aware, landscape-locked. 0 parts, 0 remotes, no server change; 18 scripts. Also #6 (finder bob), #17 (ReturnButton lower third).",
+    "M1 POLISH (cycle 6, 2026-09-26): close-gate steering (chunk + coach: centre inside the hard-turn circle), step-done pulse and toast slide (#7), button feedback numbers in Balance (#8), helm-exit hand-back warning (#15), edge arrow kept clear of the buttons on short screens (#18). 0 parts, 0 remotes, 18 scripts.",
+    "FOREMAN STAGE FINGERPRINT (2026-09-26): probe --fingerprint (pinned --version, provenance record) and stage-diff (mirror scripts by path/class/bytes/hash/RunContext/enabled; engine defaults from engine-defaults.json with exact hashes and per-target layout; IDENTICAL/DIFFERENT/UNREADABLE/ENGINE_CHANGED); guarded output paths; publisher STAGED rule uses it.",
+    "M1 GUIDE TRAIL (cycle 7, 2026-09-26; Aiden's reference image): client-only GuideTrailRules (pure routes with ship-part vias and the reviewed detour rule, window/slots/bands/rowsShown, tilt maths, validate) + GuideTrail (24 pooled Neon parts under the local Camera, per-stud height profile from cached rays, one BulkMoveTo per frame in HullRoot space so it rides the sailing deck, clear-chevron counting against the avatar's screen box, whole chevrons only, opaque 5/3/1 arrowheads, one-shot 50 degree look-down tilt at spawn/boarding with input cancel and helm restore). GuideMode gains Trail. GuideView ATTR/MODE fold (#19, 187/200 locals). 0 parts, 0 remotes, no server change; 20 scripts. Kill switches: Guide.Trail.Enabled, Guide.Trail.TiltEnabled.",
+    "M1 LOW BATCH (cycle 8, 2026-09-26; Aiden's request): #21-#27 fixed: edge arrow on short layers, swim routes round the rudder (SwimObstacleNames), world rays skip every character, cell-edge height samples, held target ladder (GuideRules.ladderSide), ride probe aims first and counts empty frames, 4/2.5/1 arrowheads. 0 parts, 0 remotes, no server change; 20 scripts. STAGED as HOLD FAST v59.",
+    "M2 FIGHT (cycle 9, 2026-09-27; Aiden's request): SparringWaters practice zone and buoy; the Sloop re-authored with 4 cannons (gun ports), a BailHatch and 6 hole slots; 6 new services (CannonMath, SeatStation, ProjectileService, CannonService, HullService, AiShipService) and 14 changed scripts; the Cannon_Command remote (rate-limited, index-only payloads); a practice ship Ai_1 that patrols, is provoked only by its target's hit, comes alongside parallel (TurnRateScale 3, far-side rounding, settle), fires back, and holds your holes at 2 (mercy); holes, water, patching and bailing; a cartoon sinking with a 16 s respawn; CannonPanel and HullGauge; the fight chain in the tutorial guide (FightSteps 5, cannon cues, trail to the cannon). Kid-safety: ships only, no avatar damage (hp at max at every read), no explosions, no purchases, no free text. 26 scripts, 159 Workspace parts, Sloop 175. STAGED as HOLD FAST v82.",
+    "M3 CUSTOMIZE (cycle 10, 2026-09-28; Aiden's go): the Shipwright at the harbormaster's Counter and the FigureheadDisplay plinth. Four free look slots (hull stripe 4, sails 3, figurehead 3, flag 3 with Star/Wave emblems), applied to the live ship at once, with a ViewportFrame preview. The first saved data: PlayerData on HoldFastPlayer_v1 (schema v1 + fightComplete, per-load session lock, retries, autosave, BindToClose, Studio Memory mode). A returning player keeps the tutorial, the first fight and the look, and a beacon leads a kid there after the fight. Kid-safety: nothing sold, pick-from-list only, no trading. 32 scripts, 164 Workspace parts, ShipParts 5 unions. CannonType deferred to M5. STAGED as HOLD FAST v105.",
+    "FOREMAN SCHEMA SNAPSHOT (2026-09-28, cycle 11 prep): `schema-snapshot --stage-version --staged-commit` records the profile-schema baseline after a STAGED stage (refusing dirty, drifted or unsafe trees), so schema-guard S2/S3 are live. Baseline: v1 da333170be26db25 for v105. S3 detection is scoped to MIGRATIONS. 158 + 28 tests.",
+    "M4 TREASURE (cycle 11, 2026-09-28; Aiden's 'go'): Treasure Isle (landing, jetty, 8 chest spawns, 3 LootModels: Small 50, Captain 150, Gilded 400); carry (Carrying attribute, 0.8 walk), stow on a 6-slot rack in the hold, drop, owner-only floating loot, the anti-teleport stow rule, the death rule and a harbor-sink rack restore; the landing verbs ('👣 Go ashore', '⚓ Board'); bank at the harbor (BankService, the only doubloon writer; lid pops, '+V 🟡 banked!', a count-up wallet); the Shipwright buy flow (Shipwright_Buy, 50/150/400 earned doubloons, never Robux); the daily gift chest claimed at grant time; the treasure tutorial chain (6 steps) with guide cues and a compass; PlayerSchema v2 (dailyClaims, upgrades, records; MIGRATIONS[1]); 4 new scripts (DayMath, CargoService, TreasureSpawner, BankService), 36 in all; 7 remotes; fix series V (carrier cue, finder, flow-keyed compass, stow-reach warning), W (glyphs 🟡 🏊 ❌ and the glyph rule) and X ('Night').",
+    "FOREMAN ENGINE DEFAULTS v132 (cycle 11, 2026-09-28): the Roblox PlayerModule update (ControlModule, AvatarAbilitiesInterface, InputSetup) recorded as new engine-default rows with a same-version re-probe of v105 as evidence; stage-diff.test.mjs updated (306 checks).",
+    "BUG #40 FIXED (cycle 12): ChartBeacon.Glyph TextScaled false, TextSize 48; the X draws at the isle on the real path (drills 7a).",
+    "CHARTS (cycle 12, 2026-09-29): a daily treasure map at the harbor ChartBoard (one invitation; session-only map), the red X over today's mound on Treasure Isle, a dig that needs your own ship anchored at the isle, a fixed 150 🟡 Chart chest granted through BankService.grantChart with the claim in dailyClaims.Chart (undo judged by count), the compass rule, MapGraceDays 1, \"⚓ Board\" on every berth; no new remote, no schema change.",
+    "POST-CHARTS LOW BATCH (cycle 13, 2026-09-29): #36 carrier guide rule and the R1 rescue cue (Guide.IsleNearStuds 400), the ChartGui chest line on one line (#41), \"Chest worth 150 🟡\" (#42), Shipwright prompts hidden while the panel is open (#31), plank pip corners (#30), and walkthrough/doc fixes #33, #40, #43, #44, #45; #28, #29 accepted; #32 closed (not reproduced across 10 climbs); 0 parts, 0 new scripts, 0 remotes, no schema change.",
+    "M5a OPEN SEA FOUNDATIONS (cycle 14, 2026-09-30; dark): M5 sliced M5a-M5g. The server mode is decided once at boot by the pure MatchmakingRules.modeFor and cached by ShipRegistry; every live server stays a Harbor while Balance.Server.OpenSeaEnabled is false; Studio reaches the open sea through the Edit-only DevServerMode. Pier2/Pier3 with Berth5-8 and LampPost5-8, HarborCove.HarborSafeZone, narrower shore steps plus six stubs, non-colliding course buoys, one berth order per mode (Harbor 1-4; open sea 1,2,5,6,7,8,3,4), the open-sea cannon zone (outside every SafeZone), no practice ship on an open-sea server, DevHooks Mode and Respawn. +85 parts (306), 1 new script (39), 0 remotes, no schema change.",
+    "M5b HARBORS AND FRIENDS (cycle 15, 2026-09-30; dark on live servers): friends routing core. One boot predicate MatchmakingRules.voyagesLive (true only in Studio, or live with Server.OpenSeaEnabled exactly true); MatchmakingRules.route and pure siblings; MatchmakingService (route on join, Voyage_Request/Harbor_FriendHint/Harbor_Join/Harbor_FriendList, the VoyageBoard clone, the handoff runner with retries and a 45 s watchdog, derived graduation, [HF-M5] evidence lines); TeleportPort, FriendsPort and HarborRegistry (the second store module: MemoryStore map HoldFastHarbors_v1 live, a Memory adapter in Studio; signed off) with Studio fakes; PlayerData.beginHandoff/endHandoff (a freeze that keeps the lock across a teleport; no schema change); CargoService.hasAny; CrewGui voyage and friends panel, VoyageCurtain, VoyageBeacon, CrewGui.UIAnimations; ServerStorage.WorldTemplates.VoyageBoard (2 parts). 45 scripts, 11 remotes, 306 Workspace parts, PlayerSchema byte-identical. Party routing moves to M5b2.",
+    "M5b2 PARTY ROUTING (cycle 16, 2026-10-06; dark on live servers): a party is routed together. The party's same-server rows (record, PartyHere) come after the final reasons and before M5b's follow rows; its away and ReserveParty rows come after them. One server-local record per party owns the reservation and the announce with pre-claims; every member gets its own JoinParty hand (own beginHandoff, own claim when listed, own single-player teleport on the record's code); a member past the 4 berths keeps M5b's default with one toast (Messages 36 PartyHarborFull); a departed member never loops back and is re-routed without the party. FriendsPort is the only SocialService/PartyId/GetPartyAsync file (codes stripped, 5 s cache, fail closed, Studio NextJoinFacts fake); HarborRegistry announce pre-claims + forget; Balance.Party. 6 scripts changed, 0 new scripts (45), 0 remotes (11), 0 parts (306), no schema change; PlayerData, PlayerSchema, Main and TeleportPort byte-identical. M5g live script L3/L4/L11 aligned (kind=Reserved), L9 written.",
+    "M5c1 STEAL (cycle 17, 2026-10-07; dark on live servers): the steal core plus bug #55. Pure StealRules + StealService (the runtime StealPrompt on RackBase.StealPoint only while a ship can be robbed; a server hold check; standingOn with no grace; an Include ray; the shield and Protected owner-keyed in server memory; a 900 s pair lock); CargoService grabFromRack/canGrab/releaseStolen (the single let-go placement) with the personal flag (gift and chart chests never stealable); a stolen chest keeps its first victim as the only owner of record (fix round 1: no laundering through re-robbery; only the first victim reclaims clean); the let-go on a drop off your deck, a landed hit, the thief's ship sinking or entering safe water (mid-carry Heartbeat), death, reset, leave and despawn; BankService's split credit (thief 75% x payoutPercent, robberies; salvage 25% to the first victim, timesRobbed), salvage, endProtection and the open-sea protected-voyage decrement; HullService PvP rules 2-3 behind an OpenSea-only decider (no avatar effect, no sink credit, no hit into or out of safe water grown by 40, Protected immune both ways); bug #55 fixed client-side (nearest of your hatch, bail, repair and cannon prompts wins on open-sea servers). 0 parts, 47 scripts (+2), 11 remotes, no schema change. M5c2 (splash, chase marker, StealView, respawn grace) split out.",
+    "M5c2 SPLASH AND CHASE (cycle 18, 2026-10-08; dark on live servers): Crew_Splash (no payload; RateLimiter first, then _live, a 4 s client / 3.5 s server cooldown never extended by a refusal, the caller outside safe water, the first-victim search keyed on stolenFromUserId, splashMiss with a 10-stud range and a 120 degree cone from the server's own facing and a lead-point second try, 4 s target immunity, the let-go through releaseStolen); the owner-only Steal_State (FireClient, numbers and one boolean, on change); StarterPlayerScripts.StealView (dark outside OpenSea; SplashButton + F, ShieldBadge with 🛡️, the victim-only gold 🧰 ChaseMarker, the client-local 'Ends your protection 🛡️' hint); ProtectedVoyages (44) and ProtectedShot (45) toasts; the PvP respawn grace (armed at a sink respawn, started outside the zone, ended by your grab or cannon); the stolen-stow travel floor (34.8 studs/s, slack 16; Harbor stowSlot byte-identical); an OpenSea sink sends stolen rack chests home as held data; the Studio RivalCarrier dummy (built before its grab; fix round 1: a Studio-only DevNoCollide collision group, bug #63). Alt-bought shield ACCEPTED. 0 parts, 48 scripts (+1), 13 remotes (+2), 3 hidden GUI trees, no schema change.",
+    "M5d1 CREW CORE (cycle 19, 2026-10-10; dark on live servers): the M5d row split; M5d1 builds the crew core with Studio synthetic crewmates (bots) as the gate (Aiden's option 1). Pure CrewRules (canCommand over a closed verb set Helm/Cannon/Stow/Repair/Ashore/Bank, joinRefusal, bankShares, pairKey) and CrewService (membership in server memory; a member's own ship laid up at its berth; shipFor and canCommand replacing 23 owner checks in BoardingService, HelmService, CannonService, SeatStation, HullService, CargoService and BankService, each reducing to the old owner expression on a Harbor server; the crew-hop lock; seat release on leave (forceRelease, never placed); streaming persistence of real members on the crew ship; CrewShipId the one crew attribute, open-sea only). The captain banks: a writable-member divisor, floor per member, the remainder to the captain, unwritable members skipped with CrewShareMissed, a failed member write moved back to the captain; stats by part. Protected means every member (the shooter side stays the shooter's own); the respawn grace belongs to the firing ship; same-crew, crew-hop and interim member grabs refused. HudController follows the commanded ship. Messages 46-53. 0 parts, 0 remotes, 0 GUI, 50 scripts (+2), no schema change. M5d2 (invites, CrewView, the crew steal layer) is next."
+  ],
+  "next_planned": [
+    "M5d2 Crew invites and crew steal (cycle 20; dark on live servers). Remotes: Crew_Invite (candidateIndex, listVersion into the server's own Crew_State list), Crew_Respond (actionIndex into Content.CrewActions {Accept, Decline, Leave, Remove}, plus inviteId or memberIndex) and the owner-only Crew_State push (FireClient; numbers and booleans only). Each is connected on every server, rate limit first, then the OpenSea `_live` check, and fired by a new CrewGui.CrewView ModuleScript in the same build (R1). CrewController inits CrewView only when ServerMode is OpenSea, with a per-panel mode. ShipHud.CrewButton, ShipHud.InviteCard (a two-tap Accept with an arm delay, a TtlBar with no digits) and CrewGui.CrewPanel (two-tap Leave; captain-only two-tap remove; an InviteRow pick list from Players, or Studio DevCrewNames; DisplayName only; no TextBox); a ui-designer pass. Anti-harassment: one pending invite per target, Crew.InviteCooldownSeconds per captain, Crew.DeclineMuteSeconds per captain-target pair after a decline, expiry or removal, a client block-list auto-decline and pick-list filter, and the same nameless 'No answer this time' for a decline and an expiry. Invites only between graduated players in safe water. The crew steal layer: one answering ship (CrewService.shipFor) in grabFacts.thiefShipInZone, carryUnanswerable (graced by the ship's owner key) and CargoService.letGoFromShip; a stolen chest stows only on shipFor(carrier); rules C1/C2 (crew pickups and reclaims belong to the crew; a leave or a removal while carrying ends the carry); reclaim, isStolen and the floating pickup as first-victim crew tests; splash, chase and Steal_State shieldUntil on crew keys; the crew pair lock; sticky loss of crew Protected until safe water; remove the M5d1 interim 'crew' grab refusal. The invite and Protected toasts. Optional Studio DevHooks: SinkOwn 'rival' for a member's ShipSinking proof. Decide whether a crew bank's stolen share ends a Protected member's protection, or goes to the captain instead (cycle 19 Risk Areas). The M5g live script gains L15, the only real two-player proof of crews (Aiden, 2026-10-09, option 1: bots carry the M5d quality gates). L15 must cover his three items. (a) The second account's saved split share: its DoubloonLabel gains the CrewShare part, and after it leaves and plays the place again the same total loads (PeekStore cannot be read live). (b) The invite as the second account sees it on its own screen: an InviteCard with the DisplayName only, a two-tap Accept, decline and mute, and block. (c) The second avatar's physics aboard the crew ship: standing and walking on the deck while the captain helms at notch 1-2, manning the helm and a cannon while she moves, and a leave and a disband while seated, each time never flung, pushed, knocked back or placed, with Health unchanged (#7). L15 must also cover a member 1,500 studs from the crew ship who still sees ReturnButton and boards with it, the ShipSinking, Leak and Raided toasts on the member's client, and a member's board at the captain's berth. L0 already carries 'M5d2 staged' for L15 (added in cycle 19). There is no two-client Studio probe: Aiden declined it on 2026-10-09, and only a new recorded decision of his reopens it.",
+    "M5e Open-sea world and load: the water and wall expansion (existing walls tagged HarborWall and destroyed at boot on open-sea servers; 4 FillBlocks, 4 seabed tiles, 8 walls); OpenSeaBounds back to {±1800, -2800} with a 200-stud boot assert; OutpostEast/West with LandingId-scoped bank volumes and their own SafeZone aprons (zone blocks written first); IsleNorth/IsleEast with per-isle ChestSpawn pools (IsleId) and landings or an explicit swim-only decision; OpenSeaCamera; Charts.BeaconMaxStuds by mode; the Shipwright and Charts open-sea decision; a DevHooks GhostFleet load drill whose Stats become the evidence for gate #9. Also a Guide.Trail PierEntry per pier (worldRoute knows only Pier1; luau-reviewer-client.md #3, cycle 14) before any guided flow starts on Pier2/Pier3, and bug #53's berth-sign fix at this world touch. [cycle 19] a crew member keeps his own berth and laid-up ship, so crews never free berths: Server.OpenSeaMaxShips 8 still seats 8 players. AiShipService's provoke (getShip(shooter)) cannot reach a crew member today, because isValidTarget is Harbor-only and crews exist only on the open sea. If M5e lets AI ships fight on the open sea, the AI must answer CrewService.shipFor(shooter), never a member's laid-up ship",
+    "M5f Depth and live-ops: Content.RenownTiers (derived from stats.valueBanked) and the badge; TideEvents (Golden Tide on spawn chests only, with Bank.MaxPayout re-derived; Convoy Day AI merchants capped at the isle rate, and the Ai.MaxShips decision); CannonTypes (loadout.cannonType); per-isle charts; AI patrol avoidance (#29). [cycle 17] StealRules.tierOf derived from v2 stats (no v3), with the LevelGapThreshold re-tune. [cycle 18] robberies and timesRobbed never feed a tier, renown, reward or board (cycle 18 alt-shield decision). [cycle 19] crew stats come from split parts (valueBanked and voyagesBanked per paid part; chestsBanked and robberies the captain's), so a tier never counts one chest twice. But every paid member gains voyagesBanked +1 on any crew bank that holds an own chest, however late he joined. So no tier may be derived from voyagesBanked without discounting crew banks. Graduation is safe, because joiners are already graduated. After M5g: a captain hand-off when a captain leaves (today the crew rack goes with him, as a solo leave) and a crew offer to a party on arrival",
+    "M5g Live enablement (Aiden's gates), in order, after M5b2 is staged. A reviewed change sets Server.OpenSeaEnabled true in a build staged only to the Private stage. Aiden answers the cycle-15 friend-visit question and sets Max Players (the cycle-14 addendum to #9). Aiden runs 'The M5g live script' (architecture.md, PLAY-TEST WALKTHROUGH) L0-L13 with two friended accounts; a fail reverts the flag in the next build. Going public (live_publish) only after a pass. SetTeleportGui and a ReplicatedFirst arrival screen land with it. [cycle 17] Answer #7 (and #6 if the splash changes) before live_publish; L14 steal step; the M5g live gate opens only after M5c2 (the PvP respawn grace) has passed the quality gate. [cycle 18] L14 has its splash step. L0's M5c2 precondition is met once cycle 18 is staged. #7 was RESOLVED 2026-10-07 ('cannons only damage ships'), so the cycle-17 'Answer #7' clause is done, and #6 is still not needed (the splash is cargo-only). Analytics watch for repeated robberies by one account pair (the accepted alt shield). [cycle 19] M5d1 forms crews only through Studio DevHooks, so a live open-sea server has no crew until M5d2 ships; L15 (crews) is written in M5d2 and runs only once M5d2 is staged. Aiden decided on 2026-10-09 that L15 is the only real two-player crew proof. It must cover a second player's saved split share (read after a rejoin), the invite on the second person's screen, and the second avatar's physics aboard the crew ship",
+    "Hold (after M5): Content.HoldUpgrades and upgrades.Hold, 8 then 10 rack slots, doubloons only (never Robux; a content-lint rule), a RackBase re-author.",
+    "M7 Harbor pride (regatta personal best in records, then a leaderboard via OrderedDataStore with reviewer sign-off, trophies on one Deck slot) and M8 Captain's Log (log flags in records, mascots on the Deck slot; fishing only after an Originality re-check against Fish It). M6 Cosmetics floats on Aiden's pricing gate #8. These rows replace the old 'M2 Fight, M3 Customize, M4 Treasure, M5 Open Sea, M6 Cosmetics' sequence row.",
+    "Tooling: make the padded, saved-to-disk dump the standard mirror path; teach luau-notes that walkthrough ship-local points need HullRoot.CFrame:PointToWorldSpace before character_navigation (the Part B task chip), within the 650-line cap. Cycle 15 luau-notes lessons (luau-notes is at 649 of 650 lines, so trim first): MCP screen_capture does not draw BillboardGuis (judge beacons with T-Interactive/tools/capture-studio.ps1, PrintWindow); an off-screen ProximityPrompt is not shown and InputHoldBegin on it does nothing (face the camera first); time drills with os.clock/os.time, not DistributedGameTime. Cycle 16 lessons: computer-use open_application('Roblox Studio') launches a NEW empty Studio instance instead of focusing HOLD FAST (closed at once, cycle 16); focus Studio with studio-front.ps1 only. Studio may reopen on a local AutoRecovery file after an update; check list_roblox_studios' place name and placeId before any build. Creator Hub's version list can be read reliably through develop.roblox.com/v1/assets/<placeId>/published-versions (signed-in browser, read-only) when the page's toggle does not apply.",
+    "vfx (Phase 2): a client bob for floating loot.",
+    "Phase 2: remaining upstream roster (lighting-director takes over Build Order step 1b; vfx-designer tunes the ShipVisuals particles); world export for the Rojo staging path.",
+    "From the M2 Build Order (Game Master step 8 list): move HelmService onto SeatStation; a landing ring and a cannon camera; a Foreman content-lint rule that runs the kid-safety greps; per-player practice ships (Harbor mode only; never on an open-sea server).",
+    "Tooling (Foreman key hygiene leftovers, wf_a1fd3706-24d): mutation-killing tests for the JSON-escaped and \\/ redaction forms and object-key redaction.",
+    "Consider a GameStateBridge helper that returns a click-ready screen coordinate for a world part (the GUI inset).",
+    "Tooling (engine-defaults reviewer, non-blocking): stage-diff judges each engine path on its own, so a place with the old ControlModule and the new AvatarAbilitiesInterface/InputSetup reads IDENTICAL; consider requiring all engine copies to come from one seen generation. Cycle 17 (v210 rows): the test-experience target (94771938/210134422) now reads ENGINE_CHANGED on its two classic VR rows (VRBaseCamera 11744/3348070325, VRCamera 17013/210824720; evidence gamemaster/reports/cycle-017/engine-evidence-test_experience_now_fingerprint.json, an unpinned probe) and its PlayerScriptsLoader row lacks runContext/enabled; give that target its own reviewed change from a --version-pinned probe before it is used again. The local Studio build (0.741.19) still inserts the old PlayerModule copies.",
+    "Guide: cue DropButton for a carrier whose ship is beyond Cargo.MaxStowFromPickupStuds of the pickup (a GuideButtons DropButton row, a snapshot stowReachable field, and a Ui_Notify on CargoService Stow check 9); cycle 13 #36 residual. Fold #47 (gate both isle clauses on s.nearIsle ~= false; proven code and rows 40-42 in gamemaster/reports/cycle-013/luau-reviewer-guide.md #1) into the same GuideRules touch.",
+    "HUD/UI LOW batch: #48 (hide the local HelmPrompt/CannonPrompts while seated; ui-designer's plan in cycle-013/ui-designer.md #1), #49 (Shipwright selected tab: dark fill, amber 3 px stroke), #50 (plank pip backing, optional), #51 (aimCoach pitch hysteresis), #46 (one more regression; a timed client drill for the fast-click case). Also (cycle 15): #53 (berth numerals, world-builder), #56 (ChartBeacon wait without the infinite-yield warning), #57 (a glyph copy sweep: ⛵/🏠 for low-luminance ⚓/👤/👥; capture first), #58 (VoyageBeacon Y 18, optional beacon disc for all three beacons), #59 (CrewGui size caps and TextScaled curtain glyphs), then re-capture at a phone aspect with capture-studio.ps1.",
+    "Doc sync (architect, cycle 13-19 follow-ups): Build Order step 0d and the ROLLBACK line (Foreman writes no schema snapshot for an unchanged hash; the revert range starts at the first cycle commit); the Balance Guide edge case (a missing key warns once in GuideView's pcall, it does not switch the guide Off; scripter report #1); the render gate lists prompt holds and action=/ActionButton reads as render-dependent, and the hold starts before any idle timeout (session S run 1); Fight step 9's read-only background samplers as a designed transport (call 3 #3); the ShipwrightController streaming note (luau-reviewer-ui.md (d)). Cycle 14: M1 step 8 uses one more Under-way walk leg to (-16, 5, 3), never AgentControl.moveTo after the walk chunk (bug #52, a transport artifact: the chunk leaves WalkToPart = HullRoot); the Open Sea walkthrough step 4 stops the steering chunk by distance (SECONDS 25, or stop on the Sea read past z -180) and step 6 names CannonPort2's stand point (-5.5, 8, 5) while MooredAt=Isle, the helm approach (3, 11, 21), and the Under-way walk leg as the at-sea stand-point transport (call O #1, #2); Fight step 9 gains the read-only prompt observer as a designed transport and repeats the port slot-2 read (#54). Cycle 15: the Build Order's Stand and the Voyages walkthrough step 2 turn the camera toward the board first (an off-screen ProximityPrompt is not shown and InputHoldBegin does nothing); V18b runs inside the 60 s friend-verdict cache (one Server chunk); drills time with os.clock/os.time, never DistributedGameTime (it lags wall time); HarborRegistry.refresh writes nothing for an empty harbor (data review #1); attempt sets hand.sent before the send and charges only its own hand; CrewController releases its one-send lock on the next panel open while Handoff is nil (the scripter's reading (h)) and the scripter's readings (a)-(i); the step-2 grep pattern becomes `[^%.%w:]wait%(`; the UI Brief notes that ScrollingFrame CanvasSize Scale resolves against the parent (the redrawTiles fix); the NotSavingVoyage toast wrap accepted like NotSavingChart. Cycle 16: the Party routing walkthrough's step 5 says the fake Succeed 'leaves the session frozen', but the 45 s watchdog releases it (refused=Timeout, as PA9 proves; call P observation); fold bug #60's withdrawParty into Script Modifications and any registry-count drill; the scripter's partyPeers note (its dark return follows a local declaration; reviewer: no change). Cycle 17: TH3's rival-local (2.5, 8, -11) probe overlaps the Capstan (use (3.5, 8, -11)); session N's seed G has no isle compass target, so seed N with {\"tutorialComplete\":true,\"fightComplete\":true} (as call O) or give the steering chunk the hull-frame isle bearing; the Steal walkthrough's step-5 ladder approach is a water point about 5 studs from the ladder base ((-51.5, -1, 110) for Rival_1.LadderStarboard) and step 6's stand point is reached via world (-61, 8.6, 101) plus W (rival-local (3, 8, -13) reads Path Blocked); StealPrompt.HoldDuration reads 2.0 (the walkthrough says 2.3 s); decide whether a reclaim should shield the robbed rack owner (it does today, like every grab). Cycle 18: the SC walkthrough's step-6 deck legs can read 'Path Blocked' near the port rail (route via world (-32, 8.6, 108.5)); the pier point near (-2, 7.5, 106) is about 15 studs from the pier end, so the keyboard audit's W walks off it; a user_mouse_input click on SplashButton logs a harmless Assistant 'VirtualInput … hits CoreGUI' line; a hidden ShieldBadge keeps a stale count text (invisible); P5's second refused shot needs an impact watcher, since `pvp` already reads 'refused shooter'. Cycle 19: H6b's 'GiveChest Small 1' is refused because H5 leaves its restored Small chest on slot 1 (CargoService.devGive refuses a taken slot): give on slot 2 or rely on H5's chest; the doc's 'CrewShipId is never read by any server code' should read 'never read for a decision' (CrewService.setCrewShipId compares before it writes, and devProbe/devRead are Studio-only reads; reviewers c19 LOW); refresh StealService.splashLead's comment when M5d2 rewrites the splash for crews (a member's AboardShipId names the crew ship); CM6's 'about 80 studs north' assumes no tool latency (it sailed about 490 in the drill; no later step depends on it); the hidden CargoLabel keeps stale text after a bank empties the rack (invisible).",
+    "Tooling: luau-notes STUDIO RULES: one local Play client only; no agent chunk names StudioTestService, ExecuteMultiplayerTestAsync, AddPlayers or PartyEmulatorService. Aiden declined a two-client Studio probe on 2026-10-09 (bots carry the crew gates; the real two-player proof is M5g L15); only a new recorded decision of his reopens it (cycle 19)"
+  ],
+  "waiting_on_aiden": [
+    {
+      "id": 1,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-09-23 by Aiden: Sea of Thieves-style naval game, ship as base, solo harbor first, template ship with slot customization, ship-vs-ship open sea, and a limited steal layer (little stealable, to avoid rage-quits). Name the first genre. Until then the architect has nothing to design and every cycle stops at step 1. The smoke cycle proved the pipeline works end to end, so the studio is ready to build for real.",
+      "since": "2026-09-21"
+    },
+    {
+      "id": 2,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-22 for the smoke cycle: Studio was open on a throwaway place with the MCP attached and the cycle ran unattended. Keep this arrangement for real cycles; staging a real game will still need a human Publish (Alt+P) until Phase 2 adds the world exporter.",
+      "since": "2026-09-21"
+    },
+    {
+      "id": 3,
+      "gate": "universe",
+      "ask": "Smoke-cycle only, raised by the architect: no universe is needed unless you want the throwaway click-counter place kept. Staging was skipped this cycle, so this can be closed as not-applicable.",
+      "since": "2026-09-22"
+    },
+    {
+      "id": 4,
+      "gate": "studio_ui",
+      "ask": "Roblox Studio is closed (2026-09-23 16:40, only RobloxPlayerBeta running), so cycle 2 cannot build. Open Studio on a fresh Baseplate for the naval game with Assistant > Manage MCP Servers > Enable Studio as MCP server on. Publishing it once as a new private experience also settles the universe gate and gives the work a cloud home, because the MCP cannot save.",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 5,
+      "gate": "universe",
+      "ask": "Create the Hold Fast universe (publish a new experience from the Studio place) once M1 passes; reserved solo-harbor servers (M5) and DataStores (M3) only work in a published game. GM note 2026-09-25: universe 10767863521 (HOLD FAST, Private) exists and is now Hold Fast's stage (decision B); M1 is published there as version 28.",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 6,
+      "gate": "questionnaire",
+      "ask": "Decide whether crews may ever fight avatars (melee or pistols); the design has none by default and targets Minimal, and adding it likely moves the label to Mild. (cycle 17: still not needed; the steal is a hold prompt and the M5c2 splash is cargo-only, with no avatar push.) (cycle 18: the splash is built, cargo-only: no avatar push, damage or knockback; still not needed)",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 7,
+      "gate": "questionnaire",
+      "ask": "RESOLVED 2026-10-07 by Aiden: \"cannons only damage ships\". The declaration for the maturity questionnaire: cannon combat (practice ships from M2, and from M5g other players' ships at sea) damages ships only, with no avatar harm, no blood and cartoon sinking. The build already enforces it (HullService: no avatar damage; PvP rules 2-3 hit ships only, no sink credit, never into or out of safe water, never on or from a Protected ship). Aiden enters the answers himself in Creator Hub when the questionnaire is filled (a Creator Hub action the MCP cannot take). Original ask: From M2, declare cannon combat that damages ships only (no avatar harm, no blood, cartoon sinking); we believe it fits Minimal, but the declaration is yours. (cycle 17: from M5g, cannon hits also damage other players' ships at sea. They hit ships only, with no avatar effect and no sink credit. They never land inside safe water (grown by 40), never come from a ship inside it, never land on a Protected ship and never come from a Protected shooter. Answer before the M5g live_publish.)",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 8,
+      "gate": "pricing",
+      "ask": "Approve the M6 plan (cosmetic-only developer products for hull paints, sail patterns, figureheads and flags, plus a private-server price; no paid random items, no paid currency), all R$ TBD, and create the products so ids exist.",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 9,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-27 by Aiden (the DataStore part): 'ok saved'. File > Experience Settings > Security > 'Enable Studio Access to API Services' is on. The Game Master opened the dialog (in the new Studio UI it is Experience Settings); Aiden flipped the switch and saved. A read-only probe now reads ok=true (a GetAsync on a never-written key; nothing written). The open-sea server size stays an M5 question. Original ask: After the universe exists: enable Studio Access to API Services (Game Settings > Security) for M3 DataStore tests, and set the open-sea server size (proposed 16 players, 8 ships). GM 2026-09-27 (cycle 10, M3): now needed. A read-only DataStore probe in the HOLD FAST session returned '502: API Services rejected request ... Error code: 7 Reason: Studio access to APIs is not allowed'. In the open HOLD FAST Studio window: Home > Game Settings > Security > turn on 'Enable Studio Access to API Services' > Save. The universe stays Private. M3 builds and reviews on PlayerData's in-memory fallback until then, but its proof (the loadout survives a rejoin) needs this switch. The open-sea server size is an M5 question and can wait. (cycle 19: a crew member keeps his own berth and laid-up ship, so crews do not seat extra players; Max Players stays 8 with the open sea on)",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 10,
+      "gate": "studio_ui",
+      "ask": "Art path (Game Master, raised 2026-09-23): the ship and world use Roblox parts plus at most 10 Studio-generated meshes. Blender-made models would need an Open Cloud key with asset-upload permission, which only you can create in Creator Hub. Say whether you want that path.",
+      "since": "2026-09-23"
+    },
+    {
+      "id": 11,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-25 by Aiden: 'it published to the HOLD FAST place, not the test one'. M1 is published on Hold Fast's own private place 111785691949117 (universe 10767863521); Aiden played the tutorial there. Content not probed (the CI key covers only universe 94771938); the public asset Updated reads 2026-09-25T19:43:08Z, after the AgentHelpers uninstall. Original ask: Save M1 first: in the open Studio (HOLD FAST, placeId 111785691949117) press File > Publish to Roblox (Alt+P), to its own universe 10767863521, kept private. The MCP cannot save, so until then the cycle-4 world (156 parts), the Sloop template and the collision groups exist only in the open Studio session. The 16 scripts are safe in the git mirror (commit 0637d55); the world would have to be rebuilt from the blueprint. GM update 2026-09-25 21:55Z: the HOLD FAST session is a Team Create live session, so edits are saved to Roblox automatically; the place asset was updated 19:43:08Z, right after the last edit. M1 is very likely saved (unpublished). This ask is now a precaution, not a rescue: confirm in Creator Hub > HOLD FAST > Version History, or press Alt+P.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 12,
+      "gate": "live_publish",
+      "ask": "RESOLVED 2026-09-25 by Aiden's choice B (the stage is Hold Fast's own private place; the test experience is no longer Hold Fast's stage). Original ask: From roblox-publisher, cycle 4: Hold Fast M1 \"Sail\" passed the full quality gate (reviewer PASS round 5; mirror-gate PASSED, 16 scripts, 0 findings; playtester PASS 8/8; computer-player round 3 Level completed: yes, CourseComplete=true CourseGate=4 TutorialStep=9 TutorialComplete=true) and is ready to stage. But the open Studio place (HOLD FAST, placeId 111785691949117) is Hold Fast's own place, not the test experience (universe 94771938 / place 210134422), so a plain Publish goes to Hold Fast's own universe 10767863521.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 13,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-25 by Aiden's choice B (the stage is Hold Fast's own private place; the test experience is no longer Hold Fast's stage). Original ask: Stage M1 on the test experience (from roblox-publisher, route corrected by the Game Master). After the save above: in the HOLD FAST session use File > Publish to Roblox As... > the test experience (universe 94771938) > place 210134422 > overwrite. The publisher's step 'Open from Roblox > place 210134422, then Publish' would only re-publish that place's current version 13. Afterwards reopen Hold Fast's own place (File > Open from Roblox) so later cycles keep building there. Then tell the Game Master, so roblox-publisher can re-run with 'Human publish: done' and 'Previous version: 13' and verify through the Open Cloud probe. GM update 2026-09-25 21:55Z: after Aiden reported 'published', the Open Cloud probe and fingerprint show place 210134422 still at version 13 (the 2026-09-11 Gauntlet stage); no version 14 exists (gamemaster/reports/cycle-004/stage-verification.md). Still open. If Publish As is not offered in the Team Create session, File > Save to File As... an .rbxl and tell the Game Master (Foreman can upload it to the test place with the CI key).",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 14,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-25 by Aiden's choice B (the stage is Hold Fast's own private place; the test experience is no longer Hold Fast's stage). Original ask: From roblox-publisher (Path B follow-up, 2026-09-25 21:47Z), route corrected by the Game Master: Hold Fast M1 has NOT reached the test experience; universe 94771938 / place 210134422 is unchanged at version 13 (71 scripts, the old Gauntlet content). Redo the publish starting in the HOLD FAST session: File > Publish to Roblox As... > universe 94771938 > place 210134422 > overwrite, and wait for 'Successfully published'. (The publisher's own wording, 'open place 210134422 and press Publish', would only re-publish the Gauntlet content; its agent file is now fixed.) Then tell the Game Master so roblox-publisher re-runs with 'Human publish: done' and 'Previous version: 13'. GM update 2026-09-25 22:40Z (second follow-up, reports/cycle-004/roblox-publisher-verify2.md): after Aiden's 'published as', place 210134422 is still version 13 (v14 404; asset Updated still 2026-09-11), no new place or experience exists among his 8 owned places, Hold Fast's own place is unchanged since 19:43:08Z and the Studio session was not re-targeted. The Publish As most likely did not complete or is not offered from the Team Create session. Tell the Game Master what the dialog showed; the robust alternative is File > Save to File As... an .rbxl for a Foreman upload. GM update 2026-09-25 22:43Z (after 'successfully published'): place 210134422 is still version 13, Hold Fast's own place is unchanged since 19:43:08Z, and no new place exists. Which experience and place did the publish dialog show? A screenshot of the dialog, or Creator Hub > Creations, would settle it.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 15,
+      "gate": "live_publish",
+      "ask": "RESOLVED 2026-09-25 by Aiden's choice B (the stage is Hold Fast's own private place; the test experience is no longer Hold Fast's stage). Original ask: From roblox-publisher (Path B follow-up, 2026-09-25): Hold Fast M1 \"Sail\" still passes the full quality gate (reviewer PASS round 5; mirror-gate PASSED 16 scripts / 0 findings; playtester PASS 8/8; computer-player round 3 Level completed: yes) and is ready to stage, but as of this verification it has not reached the test experience (still version 13, unrelated content). This stays open until a probe after a confirmed publish shows a version above 13 with Hold Fast's content. GM update 2026-09-25 22:40Z: still open after the second follow-up (STAGE FAILED at verify).",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 16,
+      "gate": "universe",
+      "ask": "RESOLVED 2026-09-25 by Aiden: B. Original ask: Choose the staging target. Publish As from the Team Create session has twice landed on HOLD FAST instead of the test experience. (A, recommended) Keep the test experience 94771938 / 210134422 as the separate stage. You do File > Save to File As... an .rbxl once per stage, and the Game Master adds a Foreman command that uploads it with the CI key and probes it. The test universe's settings (genre Horror, max players 6, avatar R6) should then match Hold Fast's (R15, 50 players) in Game Settings. (B) Make Hold Fast's own private place the stage. That needs the CI key extended to universe 10767863521 so the probe can verify it, and staging and live then share one place, where going public is the only barrier.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 17,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-26 by Aiden: the CI key now has luau-execution-sessions on HOLD FAST; foreman probe on 10767863521/111785691949117 completed (placeVersion 39, stage guard passed, Private). Remember: remove this scope before Hold Fast goes public. Original ask: Extend the CI key to Hold Fast's universe so the Game Master can verify stages there. A probe on 2026-09-25 returned 403 'The required scope <universe.place.luau-execution-session:10767863521:write> is missing'. In Creator Hub > Open Cloud > API Keys, edit the T-Interactive CI key; under Access Permissions add the API system 'luau-execution-sessions', choose the experience HOLD FAST, grant read and write, and save. The key file does not change. Then say so, and the Game Master probes the published HOLD FAST place to verify the cycle-4 stage. Before Hold Fast ever goes public, remove HOLD FAST from this key's scope again (the Game Master removes it from Foreman's STAGE_TARGETS at the same time). Reconfirmed 2026-09-26 by roblox-publisher (cycle 5, reports/cycle-005/roblox-publisher.md): the stage guard passed (the pair is registered and Private) and the probe got 403 missing universe.place.luau-execution-session:10767863521:write; STAGE FAILED at probe, nothing staged. Alternatively rotate the key, scoped only to the granted stage targets, and replace T-Interactive/.secrets/openapi-key.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 18,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-26 by Aiden: cycle 5 is published as HOLD FAST version 38 (2026-09-25 11:07 PM, Published mark in Creator Hub Version History, read by the Game Master through Chrome, read-only); v39 (2026-09-26 08:25) is a later unpublished save. Original ask: Publish cycle 5 (M1 + the tutorial guide arrows) to Hold Fast's own private place: press File > Publish to Roblox (Alt+P) in the HOLD FAST Studio window and wait for 'Successfully published'. It passed the full quality gate (reviewer PASS, mirror-gate PASS, playtester 8/8, computer-player Level completed: yes); the place is Private, so nothing goes live. Verification (probe plus the Version History mark) follows once #17 lands. Also close the extra, empty Studio window (the 'Welcome, Partydude896' start page) that the Game Master opened by mistake.",
+      "since": "2026-09-25"
+    },
+    {
+      "id": 19,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-26 by Aiden: published as HOLD FAST v43 (Version History Published mark, 10:41 AM, read by the Game Master through Chrome); roblox-publisher verified STAGED (fingerprint --version 43 + stage-diff IDENTICAL). Original ask: Publish cycle 6 (M1 polish) to the stage target (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'; the place is Private, so nothing goes live. Then tell the Game Master, who reads Version History and re-invokes roblox-publisher (Human publish: done, Version History: v<n> marked Published, Previous version: 38).",
+      "since": "2026-09-26"
+    },
+    {
+      "id": 20,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-26 by Aiden: 'successfully published' (~16:28); Version History marks v55 Published (the 3:46 PM Team Create save taken after the helpers were removed; the publish created no newer version). roblox-publisher verified STAGED (fingerprint --version 55 + stage-diff IDENTICAL). Original ask: Publish cycle 7 (M1 guide trail) to the stage target (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published' (the place is Private, so nothing goes live). Then tell the Game Master, who reads Version History and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 43.",
+      "since": "2026-09-26"
+    },
+    {
+      "id": 21,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-27 by Aiden: 'done'; Version History marks v59 (2026-09-26 6:02 PM, the save after the helpers were removed) Published, read by the Game Master through Chrome; roblox-publisher verified STAGED (fingerprint --version 59 + stage-diff IDENTICAL). Original ask: Publish cycle 8 (M1 LOW batch #21-#27) to the stage target (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published' (the place is Private, so nothing goes live). Then tell the Game Master, who reads Version History and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 55. Cycle 9 (M2) touches Studio only after this publish.",
+      "since": "2026-09-26"
+    },
+    {
+      "id": 22,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-27 by Aiden: 'continue' (~16:40); the HOLD FAST window now renders (Client RenderStepped 61 in 2 s, viewport 1651x1153). The computer-use grant still names the old Studio build, so a later update may need this again. Original ask: Let Studio render again so cycle 9 can finish its play-test. Roblox Studio updated itself today (new version folder), which voided Claude's permission to click its window. Without that click the unattended HOLD FAST window never draws (RenderStepped 0), so the prompts and HUD buttons cannot be used. Either approve Claude's computer-use request for Roblox Studio the next time it appears, or click once on the HOLD FAST Studio window's title bar and leave it uncovered. Then say 'continue': the Game Master resumes cycle 9 at step 6 (the play-through), then stages it for your Alt+P.",
+      "since": "2026-09-27"
+    },
+    {
+      "id": 23,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-27 by Aiden: 'continue' (~18:45). Studio renders again (Client RenderStepped 30 in 2 s, viewport 1651x1153), and the Game Master's display hold runs for play-test run 2. Original ask: Wake Studio once more so the Fight play-test can finish. Your click at 16:40 worked: the tutorial and the first two Fight steps passed. But the PC's display turns off after 15 minutes idle, and Studio stops drawing when it does, about 25 min into the run. When you are at the PC: click once on the HOLD FAST Studio window's title bar, leave it uncovered, and say 'continue'. Before the run the Game Master starts a temporary keep-the-display-on request (a background process, no settings changed, stopped when the test ends), so it will not go dark again mid-run. To avoid this for future unattended cycles, Settings > System > Power > 'Turn off my screen after' = Never (your choice; the Game Master does not change system settings).",
+      "since": "2026-09-27"
+    },
+    {
+      "id": 24,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-27 by Aiden: 'continue'. Version History marks v82 (7:21 PM, the save after the helpers and the template backup were removed) Published; read by the Game Master through Chrome. roblox-publisher verified STAGED (fingerprint --version 82 + stage-diff IDENTICAL). Original ask: Publish cycle 9 (M2 Fight) to the stage target (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published' (the place is Private, so nothing goes live). Then tell the Game Master, who reads Version History and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 59.",
+      "since": "2026-09-27"
+    },
+    {
+      "id": 25,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-28 by Aiden: 'published and saved'. Version History marks v105 (1:02 AM, the save after the helpers were removed) Published; read by the Game Master through Chrome. roblox-publisher verified STAGED (fingerprint --version 105 + stage-diff IDENTICAL). Original ask: Publish cycle 10 (M3 Customize) to the stage target (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published' (the place is Private, so nothing goes live). Then tell the Game Master, who reads Version History and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 82, Previous updated: 2026-09-28T05:02:18Z.",
+      "since": "2026-09-28"
+    },
+    {
+      "id": 26,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-28 by Aiden: 'published and saved' then 'check again'. The first attempts failed during Roblox's \"Studio publish issues\" incident (Studio: Server Publish Failure, Internal server error, repeated Server Save Failures, one 503 Adaptive Concurrency Limits). Version History then marked v132 (7:18 PM, the save after the Game Master's pre-flight) Published; v133 (7:53 PM) is a later save. The Game Master verifies v132 next (probe --version 132 + stage-diff, after a reviewed engine-defaults update for 3 Roblox PlayerModule scripts). Original ask: Publish cycle 11 (M4 Treasure) to Hold Fast's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio session press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Nothing goes live. Then tell the Game Master; it reads Version History (read-only) for the version marked Published, re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous published: v105, and verifies with probe --fingerprint --version <n> + stage-diff. Then it records the PlayerSchema v2 baseline (foreman.mjs schema-snapshot). Pre-flight done 2026-09-28 19:20: helpers and M4TemplateBackup removed, 36/36 scripts equal mirror 11d (a8accf9). Note: the newest Team Create save before the publish (v131) still holds the play-test helpers; the rollback target is the last Published version, v105. UPDATE 2026-09-28 19:30: the first attempt (about 19:18-19:20) FAILED on Roblox's side: Studio logged \"Server Publish Failure: PublishService AssetUpload failed. Info: UploadStatusPolling max polling retry reached\", \"Internal server error.\" and four \"Server Save Failure\" lines, and status.roblox.com shows an active incident \"Studio publish issues\" (Service Disruption, identified 16:05 PDT). Version History still marks v105 as the last Published. Keep the HOLD FAST Studio session open and press Alt+P again once status.roblox.com shows the incident resolved; wait for \"Successfully published\". Safety net: the last good save, v132 (7:18 PM), already holds the tested build (probe --version 132 + stage-diff: 36/36 mirror scripts matched, agentHelpers false, parts 215, 1 spawn; 3 Roblox engine PlayerModule scripts changed, which the verify step handles with a reviewed engine-defaults update).",
+      "since": "2026-09-28"
+    },
+    {
+      "id": 27,
+      "gate": "studio_ui",
+      "ask": "After the v2 publish above, shut down (or 'Migrate to latest update') any server still running the pre-v2 build, for example a leftover Team Test server on HOLD FAST, so no v1-build server writes a player profile after v2 exists (architect round 2). Rollback note: once v2 profiles exist, restoring v105 or earlier makes them read-only (Newer) on that build and loses banks made there; restoring also reverts the team's working place. A restore is Aiden's call.",
+      "since": "2026-09-28"
+    },
+    {
+      "id": 28,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-29 by Aiden: 'I turned my screen back on'. Studio painted again at once, without a restart: the glyph capture ran and both world captures followed. The cause was a monitor that was off; Studio does not paint while it is off, and the display hold cannot turn a monitor back on. Original ask: Restart Roblox Studio: close it (File > Exit, or the window X), start it again and open HOLD FAST from the start page (Recent). Why: after the display slept overnight, Studio stopped painting (a white 3D view and blank panels) and clicks do not wake it; Roblox's resolved \"Studio publish issues\" incident also says \"You may need to restart your Studio client\". Team Create saves work again (v134 at 12:13 AM, 2026-09-29), so nothing unsaved is at risk. The Game Master's close click did nothing and it stopped there rather than drive a UI it cannot see. The cycle-12 build continues through the MCP; the glyph capture, the build captures and every play session wait for the restart.",
+      "since": "2026-09-29"
+    },
+    {
+      "id": 29,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-29 by Aiden: 'published and saved'. Version History marks v147 (10:35 AM, the Team Create save right after the helpers were removed) Published; the publish created no newer version. roblox-publisher verified STAGED (probe --fingerprint --version 147 + stage-diff --studio IDENTICAL), re-checked by the Game Master. Original ask: Publish cycle 12 (Charts) to Hold Fast's own Private place (universe 10767863521 / place 111785691949117). The HOLD FAST Studio window is minimized: restore it, then press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private). Then tell the Game Master. It reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 132, Previous updated: 2026-09-29T14:35:29Z. It verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-012/studio-fingerprint.json) and then records the schema baseline (still v2). Pre-flight done 2026-09-29 10:30: helpers removed, 38/38 scripts equal mirror 12b (720c09b/111cfb2), no Dev attribute. Rollback target: v132.",
+      "since": "2026-09-29"
+    },
+    {
+      "id": 30,
+      "gate": "live_publish",
+      "ask": "Updated 2026-10-07 (cycle 17 verify): the staged build is now HOLD FAST v210 (cycle 17, M5c1 Steal + bug #55, dark); rollback target v196 (restoring also reverts the team's working place; your call). Updated 2026-10-07 (cycle 16 verify): the staged build is now HOLD FAST v196 (cycle 16, M5b2 Party routing, dark); rollback target v185 (restoring also reverts the team's working place; your call). Updated 2026-10-06 (cycle 15 verify): the staged build is now HOLD FAST v185 (cycles 14+15, M5a Open Sea foundations + M5b Harbors and friends, both dark: every server is a Harbor); rollback target v158 (restoring also reverts the team's working place; your call). Updated 2026-09-30 (cycle 13 verify): the staged build is now HOLD FAST v158 (Post-Charts LOW batch); rollback target v147. From roblox-publisher (cycle 12 verify): Charts is staged and verified as HOLD FAST v147 on Hold Fast's own Private place (universe 10767863521 / place 111785691949117); nothing is live. Going public stays your call. Before it happens, remove universe 10767863521 from the CI key's scope in Creator Hub, and the Game Master removes it from STAGE_TARGETS. Rollback target if you want cycle 12 undone: v132 in Version History (restoring also reverts the team's working place). (cycle 18: the stage is now v235; the rollback target is v210.)",
+      "since": "2026-09-29"
+    },
+    {
+      "id": 31,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-09-30 by Aiden: 'published and saved'. Version History marks v158 (2026-09-29 3:56 PM, the Team Create save at mirror 13b) Published; the publish created no newer version (published-only list: 158, 147, 132, ...). roblox-publisher verified STAGED (probe --fingerprint --version 158 + stage-diff --studio IDENTICAL), re-checked by the Game Master; schema-snapshot UNCHANGED (v2). Original ask: Publish cycle 13 (Post-Charts LOW batch) to Hold Fast's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 147, Previous updated: 2026-09-29T19:24:08Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-013/studio-fingerprint.json). Rollback target: v147 (restoring also reverts the team's working place; your call). Pre-flight done 2026-09-29 16:00: no helpers, 38/38 scripts equal mirror 13b (72b5312), no Dev attribute, 1 spawn, 221 parts, mirror-gate PASS.",
+      "since": "2026-09-29"
+    },
+    {
+      "id": 32,
+      "gate": "studio_ui",
+      "ask": "Server size, an addendum to #9 (no action while HOLD FAST stays Private): until the open sea is switched on for the public (after your live friends test in M5g), every server is a harbor with 4 berths, so Game Settings > Places > Max Players must be 4 or less before any public launch, or a 5th player gets no ship; once the open sea is on, 8 (one ship per berth) is the recommendation, and more only when crews can seat the extra players. A survey's read-only Studio read showed Players.MaxPlayers 60. (roblox-architect, cycle 14; confirmed by luau-reviewer-server.md)",
+      "since": "2026-09-30"
+    },
+    {
+      "id": 33,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-06 by Aiden's publish of cycles 14+15 (#36; v185 STAGED). Original ask: SUPERSEDED 2026-09-30 by #36 (one publish now stages cycles 14 and 15 together; this entry stays until Aiden's publish resolves both). NOTE 2026-09-30 11:20 (Game Master): cycle 15 (M5b) has started building in the same HOLD FAST session, so from now until cycle 15 reports, Studio holds in-progress work. Please do not publish until the cycle-15 report; its publish request will include everything in this one (v158 stays the staged rollback target). Publish cycle 14 (M5a Open Sea foundations, dark) to Hold Fast's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and this build is dark: every server is a Harbor). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 158, Previous updated: 2026-09-29T19:56:09.77Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-014/studio-fingerprint.json). Rollback target: v158 (restoring also reverts the team's working place; your call). Pre-flight done 2026-09-30 09:50Z: no helpers, 39/39 scripts equal mirror 14b (8aab75b), no Dev attribute, 1 spawn, 306 parts, mirror-gate PASS, stage universe Private; the cloud already holds an unmarked Team Create save (v165) identical to the build.",
+      "since": "2026-09-30"
+    },
+    {
+      "id": 34,
+      "gate": "live_publish",
+      "ask": "Before the open sea goes live (M5g): a kid's friends can see that the kid is in a harbor (and its free berths) and visit it from the voyage panel. The game cannot read anyone's Roblox 'who can join me' or online-visibility setting, and a modified client can ask about any of its friends, not only the ones Roblox shows online. So any Roblox friend of anyone in a harbor (including a visitor's friends) could find and join it, even if the kid set those stricter. Keep friend visits as built, limit visits to friends of the harbor's first player, or turn visits off until a 'friends welcome' switch exists? (roblox-architect, cycle 15; confirmed in code by luau-reviewer-server.md; unreachable while OpenSeaEnabled is false) (cycle 16: the answer also governs a party member's join into an existing harbor elsewhere; party members who start in the same server share their party's own new harbor.)",
+      "since": "2026-09-30"
+    },
+    {
+      "id": 35,
+      "gate": "live_publish",
+      "ask": "M5g live friends test, for later: after M5b2 and the M5g Private-stage build with the open-sea switch on are staged, run 'The M5g live script' in gamemaster/architecture.md (PLAY-TEST WALKTHROUGH, steps L0-L13) with your account and a friended alt, and report each step's read (F9 > Log > Server lines starting [HF-M5], and the on-screen reads). Nothing to do before then. (Game Master note: the build's [HF-M5] Teleport lines print kind=Public/Reserved; the script's L3/L4 expect ReserveSolo/JoinHarbor and will be aligned in the doc sync before M5g.) (Game Master note, cycle 16: aligned. L3, L4 and L11 now expect kind=Reserved and L6 kind=Public; L9 (party) is written as 9a/9b and L9b-L9d, and needs the two accounts in one Roblox Party.) (cycle 17: L14, a real two-client steal, is added. The M5g live gate also needs M5c2 (the PvP respawn grace) to have passed the quality gate; M5c1 alone never opens it.) (cycle 18: L14 gains the splash step; L0's M5c2 precondition is met once cycle 18 is staged) (cycle 19: M5d1 adds no live step. Aiden decided on 2026-10-09 (option 1): no two-client Studio probe; bots carry the M5d gate. L15 (crews, written in M5d2; L0 already carries 'M5d2 staged' for L15 since cycle 19) is the only real two-player crew proof. It must cover a second account's saved split share, read after a rejoin; the invite as that account sees it; and that account's avatar physics aboard the crew ship)",
+      "since": "2026-09-30"
+    },
+    {
+      "id": 36,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-06 by Aiden: 'published now' (cycle 16 step 1; an earlier 'published' that morning had not reached Version History). Version History marks v185 (2026-10-06 11:11 AM, the Team Create save of the gated build) Published; the publish created no newer version (develop published-versions: 185, 158, 147, ...; read by the Game Master through Chrome, read-only). roblox-publisher verified STAGED (probe --fingerprint --version 185 + stage-diff --studio IDENTICAL: 45 matched, 53 engine defaults, 0 unexpected, fields 0 differences); schema-snapshot UNCHANGED (v2 36631f4f719c5d56). Original ask: Publish cycles 14 and 15 together (M5a Open Sea foundations and M5b Harbors and friends, both dark) to Hold Fast's own Private place (universe 10767863521 / place 111785691949117); this supersedes #33: in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and this build is dark: every server is a Harbor). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 158, Previous updated: 2026-09-29T19:56:09.77Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-015/studio-fingerprint.json). Rollback target: v158 (restoring also reverts the team's working place; your call). Pre-flight done 2026-09-30 21:30Z: no helpers, 45/45 scripts equal mirror 15c (f2e5cc0), no Dev attribute, 1 spawn, 306 parts, mirror-gate PASS, stage universe Private; the cloud already holds an unmarked Team Create save (v183) identical to the build.",
+      "since": "2026-09-30"
+    },
+    {
+      "id": 37,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-07 by Aiden (\"continue\" after the cycle-16 report): Version History marks v196 (the 2026-10-06 3:11 PM Team Create save of mirror 16a) Published (develop published-versions: 196, 185, 158, ...; read by the Game Master through Chrome, read-only); the publish created no newer version. roblox-publisher verified STAGED (probe --fingerprint --version 196 + stage-diff --studio IDENTICAL: 45 matched, 53 engine defaults, 0 unexpected, fields 0 differences); schema-snapshot UNCHANGED (v2). Original ask: Publish cycle 16 (M5b2 Party routing, dark) to HOLD FAST's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and the build is dark: Balance.Server.OpenSeaEnabled is false, so every server is a Harbor). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 185, Previous updated: 2026-10-06T15:11:01.3499932Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-016/studio-fingerprint.json). Rollback target: v185 (restoring also reverts the team's working place; your call). Pre-flight done 2026-10-06 19:15Z: no helpers, 45/45 scripts equal mirror 16a (e5d5ed2), no Dev attribute, 1 spawn, 306 parts, mirror-gate PASS, stage universe Private; the cloud already holds an unmarked Team Create save (v196) identical to the build, awaiting your publish.",
+      "since": "2026-10-06"
+    },
+    {
+      "id": 38,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-07 11:13 by Aiden's \"continue\": both displays enumerated again and Studio drew after studio-front2.ps1 (SW_RESTORE + SW_MAXIMIZE + the ALT foreground workaround); every drill and play session read RenderStepped 14-37. Original ask: Wake the PC screen so Studio can draw again: in cycle 17 (2026-10-07 ~05:40) Studio stopped painting (a uniform dark frame; RenderStepped 0). A mouse move and a title-bar click did not revive it, and only one display is listed, so the monitor looks switched off (the same as cycle 12, #28). Turn the monitor on (or move the mouse / press a key at the PC), leave the HOLD FAST Studio window uncovered, and say \"continue\". Cycle 17 resumes at step 6 (helpers, render gate, drill sessions H/S/V/P/N, then computer-player calls H, T, S). Nothing is lost: the build is reviewed, mirrored (17b) and committed.",
+      "since": "2026-10-07"
+    },
+    {
+      "id": 39,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-07 by Aiden: \"published now\". Version History marks v210 (the 2026-10-07 12:52 PM Team Create save of mirror 17b) Published (develop published-versions: 210, 196, 185, ...; read by the Game Master through Chrome, read-only); the publish created no newer version. roblox-publisher verified STAGED (probe --fingerprint --version 210 + stage-diff --studio IDENTICAL: 47 matched, 53 engine defaults incl. the reviewed v210 rows, 0 unexpected, fields 0 differences); schema-snapshot UNCHANGED (v2). Original ask: Publish cycle 17 (M5c1 Steal plus bug #55, dark) to HOLD FAST's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and the build is dark: Balance.Server.OpenSeaEnabled is false, so every server is a Harbor and the steal never runs). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 196, Previous updated: 2026-10-07T16:52:30.9433367Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-017/studio-fingerprint.json). Rollback target: v196 (restoring also reverts the team's working place; your call). Pre-flight done 2026-10-07 16:57Z: no helpers, 47/47 scripts equal mirror 17b (9a51ede), no Dev attribute, 1 spawn, 306 parts, mirror-gate PASS, stage universe Private; the cloud already holds an unmarked Team Create save (v210) identical to the build, awaiting your publish.",
+      "since": "2026-10-07"
+    },
+    {
+      "id": 40,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-08 by Aiden (\"studio disconnected\"; HOLD FAST reopened from the cloud, studio d88416d3-2b7a-4711-bc30-418385938fed, placeId 111785691949117). The Game Master proved the session equals the cycle-18 build tree and the cloud save v214 (48/48 scripts by bytes and djb2; 13 remotes; the 3 new GUI trees present and hidden; 306 parts; helpers=false; dev=0). Original ask: Reopen HOLD FAST in Studio (cycle 18, 2026-10-08). At 16:55 UTC Roblox shut the HOLD FAST Team Create server down for maintenance; Studio reconnect failed (error 279) and Studio went back to its start page (Studio log). Nothing is lost: the cloud save v214 (16:48 UTC) holds the whole cycle-18 build (Open Cloud probe: the 8 new or changed scripts match the scripter bytes and djb2; 13 remotes; 306 parts), and Studio also wrote AutoRecovery_0.rbxl locally. Ask: open the cloud place HOLD FAST from Studio's start page (not an AutoRecovery file) and say \"studio is open\". The Game Master then proves the session equals v214 by hash, dumps mirror 18a and continues the cycle at step 4 (the code review runs meanwhile from the hash-proven scratch tree).",
+      "since": "2026-10-08"
+    },
+    {
+      "id": 41,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-08 by Aiden (\"published now\"): Version History marks v235 (the 2026-10-08 22:18Z Team Create save of mirror 18b) Published (develop published-versions: 235, 210, 196, ...; read by the Game Master through Chrome, read-only); the publish created no newer version. roblox-publisher verified STAGED (probe --fingerprint --version 235 + stage-diff --studio IDENTICAL: 48 matched, 53 engine defaults, 0 engine changed, 0 unexpected, fields 0); universe Private; schema-snapshot UNCHANGED (v2). Original ask: Publish cycle 18 (M5c2 Splash and chase with fix round 1, dark) to HOLD FAST's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and the build is dark: Balance.Server.OpenSeaEnabled is false, so every server is a Harbor and the splash, chase and steal never run). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 210, Previous updated: 2026-10-08T22:18:37.758Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-018/studio-fingerprint.json). Rollback target: v210 (restoring also reverts the team's working place; your call). Pre-flight done 2026-10-08 ~22:20Z: no helpers, 48/48 scripts equal mirror 18b (3778287), no Dev attribute, DevNoCollide unregistered, 1 spawn, 306 parts, mirror-gate PASS, stage universe Private; the newest cloud save (v235, an unmarked Team Create save) already reads STAGE DIFF IDENTICAL to the build.",
+      "since": "2026-10-08"
+    },
+    {
+      "id": 42,
+      "gate": "studio_ui",
+      "ask": "Publish cycle 19 (M5d1 Crew core, dark) to HOLD FAST's own Private place (universe 10767863521 / place 111785691949117): in the open HOLD FAST Studio window press File > Publish to Roblox (Alt+P) and wait for 'Successfully published'. Do not edit anything first; leave Studio in Edit; the test helpers are removed and must stay removed. Nothing goes live (the place is Private, and the build is dark: Balance.Server.OpenSeaEnabled is false, so every server is a Harbor and crews exist only through Studio-only hooks). Then tell the Game Master: it reads Version History (read-only) for the version marked Published and re-invokes roblox-publisher with Human publish: done, Version History: v<n> marked Published, Previous version: 235, Previous updated: 2026-10-10T06:56:07.089Z, and verifies with probe --fingerprint --version <n> + stage-diff (Studio fingerprint gamemaster/reports/cycle-019/studio-fingerprint.json). Rollback target: v235 (restoring also reverts the team's working place; your call). Pre-flight done 2026-10-10 ~06:55Z: no helpers in Studio, 50/50 scripts equal mirror 19a (3de83d6), rowsDjb2 3997880912, no Dev attribute, DevNoCollide unregistered; the newest cloud save (v248, an unmarked Team Create save) already reads STAGE DIFF IDENTICAL to the build. Avoid v247 (an autosave from before the helper uninstall).",
+      "since": "2026-10-10"
+    }
+  ],
+  "stats": {
+    "total_scripts": 50,
+    "total_parts": 306,
+    "total_parts_note": "306 BaseParts in Workspace (unchanged in cycles 15 and 16); ServerStorage.WorldTemplates.VoyageBoard adds 2 parts, cloned into HarborCove only while VoyagesLive (never on a dark live server); the template Sloop has 179 parts; each player's ship clone adds 179 at run time (+2 per racked chest, +1 with a flag emblem); the practice ship Ai_1 (Harbor only) another 179.",
+    "last_playtest": "2026-10-10 cycle 19: playtester PASS 8/8; Game Master sessions H 7/7 (H6b give VOID, test method), CC 9/9, CM 13/13; computer-player call CR (Crew core: CrewBank 275/275, Doubloons 100->375), call H (Harbor M1+Fight; CrewProbe parity 12/12, site 17 Leak once) and call T (Treasure Part A: Doubloons 200, Mint; DropButton and StowPrompt stows first try) Level completed: yes",
+    "last_gate_run": "2026-10-09T16:44Z mirror-gate PASS (mirror 19a, 50 scripts, 0 findings, schema v2 unchanged)",
+    "last_mirror": "2026-10-09T16:44Z mirror 19a (50 scripts; cycle 19: 2 new CrewRules/CrewService, 14 changed)",
+    "last_stage": "2026-10-10 ~06:57Z STAGE BLOCKED (Path B, build place) for cycle 19; current stage v235 (cycle 18); preview of the unmarked save v248: STAGE DIFF IDENTICAL (50 matched, 53 engine defaults, 0 engine changed); v247 carried the helpers (avoid). Rollback: v235.",
+    "schema_baseline": "v2 36631f4f719c5d56 (unchanged at stages v147, v158, v185, v196 and v210; Foreman kept the stage v132 record, staged commit a8accf9) Unchanged at v235 (cycle 18)."
+  }
+}

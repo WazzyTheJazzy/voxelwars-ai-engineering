@@ -1,0 +1,133 @@
+{
+  "pack": "HYPE DROP music prompts",
+  "version": 1,
+  "updated": "2026-10-27",
+  "generator": "YuE2",
+  "chapter": "space",
+  "chapterName": "Chapter 4: The Space Stage",
+  "storyBeat": "HOOPLA stands frozen at VOLT's console while the broadcast ring charges to beam the Forever Loop to every speaker on the planet. Your final drop breaks the last tower, frees HOOPLA and the world, and VOLT glitches away into the static.",
+  "status": "partial: the anthem is complete; the instrumental and boss entries are outlines to finish later",
+  "conventions": {
+    "beatZero": "bar 1 beat 1 is the first kick and the game's beat 0; bar b starts at beat 4 x (b - 1)",
+    "drops": "every drop bar starts on a multiple of 16 beats (bars 5, 9, 13, 17, 21, 25, 29, 33, 37), after one silent beat (beat 4 of the bar before)",
+    "ending": "final hit on beat 1 of excerpt.finalHitBar (the second-to-last bar), then a 2 s ring-out; the song is over by excerpt.lengthBeats",
+    "bpmBands": "sets 96-140, anthems 104-136, bosses 128-140 or 150-158; never 141-149, never 160 or more",
+    "lengthCap": "excerpt.lengthBeats <= 160 (Balance.Set.MaxLengthBeats)",
+    "rowsFrom": "Content.Tracks rows take bpm, audioOffset, lengthBeats and musicDrops from the measured upload, never from this plan"
+  },
+  "tracks": [
+    {
+      "id": "anthem_breakloop",
+      "title": "Break the Loop",
+      "role": "anthem",
+      "story": "The one record VOLT could not erase, so he locked it inside the Space Stage tower. Its chorus lands on your final drop.",
+      "flow": "song",
+      "style": "Euphoric trance pop anthem, epic, hopeful, cosmic, soaring female lead vocal, group choir chant, call-and-response, shimmering arpeggios, wide supersaw chords, warm synth bass, punchy kick, 134 BPM, steady tempo, 4/4, kick on the very first beat, D major, clear English lyrics",
+      "lyrics": [
+        "[intro]",
+        "",
+        "[verse]",
+        "Up on a stage beyond the stars,",
+        "The tower hums its four-beat tune,",
+        "Our friend stands frozen at the deck,",
+        "The ring is filling like a moon.",
+        "",
+        "[pre-chorus]",
+        "Pip is here, and Knox came too,",
+        "Frost and Plume and all the crew,",
+        "Every friend we set free,",
+        "Three, two, one...",
+        "",
+        "[chorus]",
+        "Break the loop!",
+        "Together!",
+        "All the world is dancing too!",
+        "Together!",
+        "One more drop to break it through!",
+        "Together!",
+        "Break the loop!",
+        "Together, together!",
+        "",
+        "[verse]",
+        "The tower cracked, the ring went dark,",
+        "And Hoopla laughed and danced again,",
+        "The robot glitched and blinked away,",
+        "And four beats turned to five, then ten.",
+        "",
+        "[bridge]",
+        "Is everybody here?",
+        "We're here!",
+        "Is everybody free?",
+        "We're free!",
+        "",
+        "[chorus]",
+        "Break the loop!",
+        "Together!",
+        "All the world is dancing too!",
+        "Together!",
+        "One more drop to break it through!",
+        "Together!",
+        "Break the loop!",
+        "Together, together!",
+        "",
+        "[outro]",
+        "Break the loop!"
+      ],
+      "bpm": { "target": 134, "accept": [130, 136] },
+      "meter": "4/4",
+      "key": "D major",
+      "form": [
+        ["intro", 4, "bars 1-4: kick on bar 1 beat 1, no pickup; the groove and the chorus tune on shimmering arpeggios; no voice"],
+        ["verse", 4, "bars 5-8: verse 1, one sung line per bar, light groove"],
+        ["pre-chorus", 4, "bars 9-12: build with a riser and the Prologue's countdown, one line per bar; the last word lands on bar 12 beat 3; bar 12 beat 4 silent"],
+        ["chorus", 8, "bars 13-20: DROP on bar 13 beat 1 (beat 48): full groove; lead calls, crowd answers, one line per bar"],
+        ["verse", 4, "bars 21-24: verse 2, one sung line per bar"],
+        ["bridge", 4, "bars 25-28: breakdown to pads and voices, call-and-response, then a build; bar 28 beat 4 silent"],
+        ["chorus", 8, "bars 29-36: DROP on bar 29 beat 1 (beat 112): last chorus, everyone sings"],
+        ["outro", 4, "bars 37-40: the title once more on bars 37-38; final hit on bar 39 beat 1, 2 s ring-out, silence"]
+      ],
+      "excerpt": { "startBar": 1, "lengthBeats": 160, "dropBars": [13, 29], "finalHitBar": 39 },
+      "game": { "pattern": "1", "difficulty": "Normal", "arena": false },
+      "takes": 6,
+      "earCheck": ["\"loop\" with its p (not \"loo\")","\"free\""],
+      "credit": "Original music for HYPE DROP by T-Interactive, made with YuE2"
+    }
+  ],
+  "outlines": [
+    {
+      "id": "space_launch",
+      "title": "Launch Window",
+      "role": "set",
+      "bpm": { "target": 108 },
+      "styleIdea": "Instrumental, no vocals, synthwave, retro arpeggios, half-time drums, starry pads"
+    },
+    {
+      "id": "space_orbit",
+      "title": "Low Orbit",
+      "role": "set",
+      "bpm": { "target": 128 },
+      "styleIdea": "Instrumental, no vocals, space disco, funky bass, string swells, twinkling synths"
+    },
+    {
+      "id": "space_signal",
+      "title": "Starlight Signal",
+      "role": "set",
+      "bpm": { "target": 136 },
+      "styleIdea": "Instrumental, no vocals, melodic trance, shimmering arpeggios, wide pads"
+    },
+    {
+      "id": "space_comet",
+      "title": "Comet Trail",
+      "role": "set",
+      "bpm": { "target": 140 },
+      "styleIdea": "Instrumental, no vocals, uplifting trance, rolling bass, fast plucks"
+    },
+    {
+      "id": "boss_volt",
+      "title": "Forever Loop",
+      "role": "boss",
+      "bpm": { "target": 152 },
+      "styleIdea": "Instrumental, no vocals, relentless robotic electro, a four-beat chrome synth loop that glitches and cracks open at each drop"
+    }
+  ]
+}

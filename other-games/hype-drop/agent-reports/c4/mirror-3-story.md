@@ -1,0 +1,27 @@
+MIRROR PASS 3 (full re-dump, story build) DONE: gate PASS, hashes 36/36 identical. Nothing committed or staged.
+
+- Marker: `-- mirror-c4 5b8e17c4`, then `return "marker"`.
+- Manifest: 36 scripts, 1,272,392 B, placeVersion 153, place "music game" (106505494394351). The 4 new ones are in: ModeService, StoryService, StoryCast, StoryClient. AgentHelpers excluded (INCLUDE_AGENT_HELPERS = false).
+- Dump: all 36 scripts were re-dumped from Studio, none reused. 32 were one page each (PAGE_SIZE 1). 4 came as byte ranges and were assembled with chunks.mjs, each hash/bytes/lines/contiguity verified against the manifest:
+  - Content 94,451 B: 2 chunks, split {48000}.
+  - ClientState 99,070 B: 2 chunks, split {50000}.
+  - Showtime 125,437 B: 2 chunks, split {63000}.
+  - StageFx 127,173 B: 2 chunks, split {64000}.
+- Deviation: Showtime and StageFx used 2 chunks (~68K chars each, under the 100K cap) instead of your 3-chunk {42000,84000} plan. No page or chunk was truncated.
+- checkpage: all 36 pages "ok: exactly one dump-scripts page, hashes match".
+- write-mirror (from the repo root, `--out T-Interactive/games/drop/src-mirror --prune`): exit 0, "36 file(s) written".
+- mirror-gate `T-Interactive/games/drop`: exit 0, MIRROR GATE PASSED, 36 scripts, mirrored 2026-10-27T08:46:54Z. Findings exactly as printed:
+  - remote-audit 0 {"handlers":9,"callers":11,"purchaseRegions":0}
+  - exploit-lint 0 {"files":36}
+  - content-lint 0 {"files":36}
+  - schema-guard 0 {"version":2,"hash":"b8868fce6b91e958","previous":null}
+  - selene 0 {"exit":0,"findings":0}
+  - stylua 0 {"exit":0,"dirty":0}
+  - totals: clean, blocking (critical/high): 0
+  - schema-guard saw version 2 but "previous":null, so it had no prior snapshot to diff. PlayerSchema.luau does have SCHEMA_VERSION = 2 and MIGRATIONS[1] (v1 to v2).
+- Hash cross-check: `node s4/hash.mjs .` inside src-mirror, "./" stripped, sorted, diffed against r4-local-hashes.txt (36 lines): IDENTICAL, 36/36.
+- Files under src-mirror: 38 (36 .luau + .gitkeep + .mirror-manifest.json).
+- Studio: Edit mode, nothing written to it.
+- git, read-only: 24 tracked files modified: 22 .luau under src-mirror, `.mirror-manifest.json` and `reports/last-gate.json`. 4 new untracked .luau: ModeService, StoryService, StoryCast, StoryClient. Four other tracked files (decisions.md and three c4 reports) and the untracked luau-reviewer-4b-client.md were already dirty before this pass. Nothing was staged or committed.
+- Scratch: `<scratch>\mirror-c4\` holds the manifest, 36 pages, chunk files and `repo-mirror-hashes.txt`.
+- Nothing failed.

@@ -1,0 +1,10 @@
+{
+  "name": "hooked-after-dark script mirror",
+  "srcDir": "src-mirror",
+  "blockOn": [
+    "critical",
+    "high"
+  ],
+  "dataSchemaFile": "src-mirror/ServerScriptService/Server/Services/DataService.luau",
+  "notes": "Read by `node T-Interactive/pipeline/foreman.mjs mirror-gate T-Interactive/games/hooked-after-dark`. Paths are relative to this folder; never point this at gamemaster/. dataSchemaFile is the ModuleScript ServerScriptService.Server.Services.DataService (default.project.json maps src/server to ServerScriptService.Server) for the data store HAD_PlayerData_v4, which never changes after launch. It has no SCHEMA_VERSION yet, so expect S1."
+}

@@ -1,0 +1,62 @@
+{
+ "Debris_Toast": {
+  "largestDimension": 2
+ },
+ "Debris_Sneaker": {
+  "largestDimension": 2.0
+ },
+ "Debris_Cup": {
+  "largestDimension": 2
+ },
+ "Debris_PizzaBox": {
+  "largestDimension": 2
+ },
+ "Debris_Donut": {
+  "largestDimension": 2.0
+ },
+ "Debris_RubberDuck": {
+  "largestDimension": 2
+ },
+ "Debris_Sock": {
+  "largestDimension": 2.0
+ },
+ "Debris_Trumpet": {
+  "largestDimension": 2
+ },
+ "Brainrot_Meteor": {
+  "bbox": [
+   30,
+   26.0,
+   30
+  ]
+ },
+ "Lake_Sign": {
+  "textPanel": {
+   "sizeStuds": [
+    4.42,
+    2.307
+   ],
+   "centre_glTF": [
+    0.085,
+    1.057,
+    0.2
+   ],
+   "centre_RobloxAfterPackYaw": [
+    -0.085,
+    1.057,
+    -0.2
+   ],
+   "facing": "glTF +Z = Roblox -Z after the pack yaw (front)",
+   "flatness": 0.0,
+   "areaStuds2": 10.197,
+   "triangles": 2,
+   "isFrontmostSurface": true,
+   "meanColourSRGB": [
+    247.5,
+    235.5,
+    209.5
+   ],
+   "colourSpread": 1
+  }
+ }
+}

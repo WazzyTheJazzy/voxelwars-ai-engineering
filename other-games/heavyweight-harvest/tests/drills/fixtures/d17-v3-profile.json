@@ -1,0 +1,115 @@
+{
+ "note": "D17 fixture: a schema v3 profile written by the v723 code (Studio = mirror 2748546 = live place version 723, 55 scripts, djb2 sum 118,879,002,620: E1 v723 PASS; E1's rows rebased from v586 to v723 by GM decision 40's rule) in the Studio drill store, never the live store. Seeded with DevHooks Rejoin raw (D17 SEED_V3: the d12 profile's values plus an unplanted season block wearing face 3, the keepsake fall2026_bronze and the title d17), then changed by the game itself: Receipt CoinsS drill-d17-v3-1 (the ledger and coins), one Season_Tend (SeasonService planted the Prize), SaveNow; the session released on Stop (lastSeen and s2's growth settled by the game). Read in Edit with D17 E3 (GetAsync, UseCache false). canonDjb2 is E3's canonical djb2 of value (F); p4CanonDjb2 is 1B.1's P4 number. Drop 4.2 drill D17 part 2 migrates this value with the 4.2 code and compares every field.",
+ "store": "GiantPumpkinPlayer_v1_Studio_d17",
+ "key": "u_45671162",
+ "written": "2026-10-23 17:16 UTC by game-master (Studio 243a5d40-e977-4672-8c47-bb1fe08dd8d9, play session 1A, v723 code)",
+ "canonDjb2": 260730858,
+ "p4CanonDjb2": 86240651,
+ "value": {
+  "shopBought": {
+   "patch": 1
+  },
+  "SCHEMA_VERSION": 3,
+  "index": {
+   "lumina:frosted": 300,
+   "patch:plain": 312
+  },
+  "lastSeen": 1792775775,
+  "slotsBought": 1,
+  "slots": {
+   "s5": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s1": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s4": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s3": {
+    "crop": "",
+    "plantedAt": 0,
+    "accruedAt": 0,
+    "waterReadyAt": 0,
+    "growthSec": 0,
+    "instantGrows": 0
+   },
+   "s2": {
+    "crop": "lumina",
+    "plantedAt": 1792066806,
+    "accruedAt": 1792775775,
+    "waterReadyAt": 1792070436,
+    "growthSec": 59338,
+    "instantGrows": 1
+   }
+  },
+  "coins": 10613,
+  "daily": {
+   "lastDay": 20738,
+   "tile": 4
+  },
+  "growTokens": 2,
+  "keepsakes": {
+   "fall2026_bronze": true
+  },
+  "rowsPaid": {
+   "patch": true
+  },
+  "receipts": {
+   "drill-d10-v1-1": 1791844923,
+   "drill-d17-v3-1": 1792775708
+  },
+  "contest": {
+   "thirds": 3,
+   "entered": 9,
+   "firsts": 2,
+   "seconds": 1,
+   "lastRound": 1792000800
+  },
+  "records": {
+   "heaviestCrop": "patch",
+   "harvests": 13,
+   "heaviestMutation": "frosted",
+   "heaviestLbs": 777,
+   "coinsEarned": 5867
+  },
+  "title": "d17",
+  "tutorialStep": 6,
+  "goldenDone": true,
+  "shopWindow": 5972816,
+  "season": {
+   "startDay": 20749,
+   "lastTendDay": 20749,
+   "tendsToday": 1,
+   "id": 1,
+   "face": 3,
+   "finaleAt": 0,
+   "accruedDay": 20749,
+   "lbs": 200,
+   "lastTendAt": 1792775723,
+   "finaleLbs": 0,
+   "tendDays": 1
+  },
+  "seeds": {
+   "atlantic": 2,
+   "jarrahdale": 2,
+   "patch": 4,
+   "lumina": 1
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+  "pack": "HYPE DROP music prompts",
+  "version": 1,
+  "updated": "2026-10-27",
+  "generator": "YuE2",
+  "chapter": "festival",
+  "chapterName": "Chapter 2: The Festival",
+  "storyBeat": "A whole festival field frozen solid under DJ FROST, looped into VOLT's lieutenant (\"Stay... still.\"). Beat FROST and the field wakes; freed FROST warns that the last tower is on the Space Stage. At the end HOOPLA jumps in front of VOLT's loop meant for you (\"Keep DROPPING, DJ!\") and is taken.",
+  "status": "partial: the anthem is complete; the instrumental and boss entries are outlines to finish later",
+  "conventions": {
+    "beatZero": "bar 1 beat 1 is the first kick and the game's beat 0; bar b starts at beat 4 x (b - 1)",
+    "drops": "every drop bar starts on a multiple of 16 beats (bars 5, 9, 13, 17, 21, 25, 29, 33, 37), after one silent beat (beat 4 of the bar before)",
+    "ending": "final hit on beat 1 of excerpt.finalHitBar (the second-to-last bar), then a 2 s ring-out; the song is over by excerpt.lengthBeats",
+    "bpmBands": "sets 96-140, anthems 104-136, bosses 128-140 or 150-158; never 141-149, never 160 or more",
+    "lengthCap": "excerpt.lengthBeats <= 160 (Balance.Set.MaxLengthBeats)",
+    "rowsFrom": "Content.Tracks rows take bpm, audioOffset, lengthBeats and musicDrops from the measured upload, never from this plan"
+  },
+  "tracks": [
+    {
+      "id": "anthem_wakeup",
+      "title": "Wake Up the Field",
+      "role": "anthem",
+      "story": "The festival's sunrise anthem, frozen mid-chorus the day FROST was looped. Sing it and a whole field shakes off the cold.",
+      "flow": "song",
+      "style": "Festival pop anthem, euphoric, sunny, uplifting, bright powerful female lead vocal, big crowd chant backing vocals, call-and-response, acoustic guitar strums, bright supersaw chords, marimba plucks, stomping kick, handclaps, 126 BPM, steady tempo, 4/4, kick on the very first beat, A major, clear English lyrics",
+      "lyrics": [
+        "[intro]",
+        "",
+        "[verse]",
+        "A thousand people, not a sound,",
+        "The flags all frozen in the air,",
+        "A frosty DJ hummed, \"Stay still,\"",
+        "And no one moved a single hair.",
+        "",
+        "[pre-chorus]",
+        "We climbed the stage into the light,",
+        "Hoopla called, \"Now turn it up!\"",
+        "Feel the morning start to rise,",
+        "Everybody, now...",
+        "",
+        "[chorus]",
+        "Wake up the field!",
+        "Hey, hey!",
+        "Sun on the hill!",
+        "Hey, hey!",
+        "No more standing still!",
+        "Hey, hey!",
+        "Wake up, wake up the field!",
+        "Hey, hey, hey!",
+        "",
+        "[verse]",
+        "The drop came down like morning sun,",
+        "And Frost began to smile and spin,",
+        "\"The last big tower's out in space,",
+        "Go find it, DJ, you can win!\"",
+        "",
+        "[bridge]",
+        "If the cold comes back again,",
+        "We will dance it off, my friend,",
+        "Hoopla calls, \"Keep dropping, DJ!\"",
+        "Wake it up, wake it up!",
+        "",
+        "[chorus]",
+        "Wake up the field!",
+        "Hey, hey!",
+        "Sun on the hill!",
+        "Hey, hey!",
+        "No more standing still!",
+        "Hey, hey!",
+        "Wake up, wake up the field!",
+        "Hey, hey, hey!",
+        "",
+        "[outro]",
+        "Wake up the field!"
+      ],
+      "bpm": { "target": 126, "accept": [122, 130] },
+      "meter": "4/4",
+      "key": "A major",
+      "form": [
+        ["intro", 4, "bars 1-4: kick on bar 1 beat 1, no pickup; the groove and the chorus tune on marimba and supersaw; no voice"],
+        ["verse", 4, "bars 5-8: verse 1, one sung line per bar, light groove"],
+        ["pre-chorus", 4, "bars 9-12: build with guitar strums and a riser, one line per bar; the last word lands on bar 12 beat 3; bar 12 beat 4 silent"],
+        ["chorus", 8, "bars 13-20: DROP on bar 13 beat 1 (beat 48): full groove; lead calls, crowd answers, one line per bar"],
+        ["verse", 4, "bars 21-24: verse 2, one sung line per bar"],
+        ["bridge", 4, "bars 25-28: breakdown to guitar, claps and voices, then a build; bar 28 beat 4 silent"],
+        ["chorus", 8, "bars 29-36: DROP on bar 29 beat 1 (beat 112): last chorus, everyone sings"],
+        ["outro", 4, "bars 37-40: the title once more on bars 37-38; final hit on bar 39 beat 1, 2 s ring-out, silence"]
+      ],
+      "excerpt": { "startBar": 1, "lengthBeats": 160, "dropBars": [13, 29], "finalHitBar": 39 },
+      "game": { "pattern": "1", "difficulty": "Normal", "arena": false },
+      "takes": 6,
+      "earCheck": ["\"field\"","\"still\""],
+      "credit": "Original music for HYPE DROP by T-Interactive, made with YuE2"
+    }
+  ],
+  "outlines": [
+    {
+      "id": "fest_sunrise",
+      "title": "Field Sunrise",
+      "role": "set",
+      "bpm": { "target": 104 },
+      "styleIdea": "Instrumental, no vocals, tropical house, calm and sunny, marimba, steel-drum-like synth, soft kick: the field before it froze"
+    },
+    {
+      "id": "fest_wristband",
+      "title": "Wristband Bounce",
+      "role": "set",
+      "bpm": { "target": 122 },
+      "styleIdea": "Instrumental, no vocals, electro pop bounce, cheerful, brass stabs, bouncy synth bass, handclaps"
+    },
+    {
+      "id": "fest_thaw",
+      "title": "The Big Thaw",
+      "role": "set",
+      "bpm": { "target": 128 },
+      "styleIdea": "Instrumental, no vocals, progressive house, icy plucks that melt into warm chords at the drop"
+    },
+    {
+      "id": "fest_ferris",
+      "title": "Ferris Wheel",
+      "role": "set",
+      "bpm": { "target": 130 },
+      "styleIdea": "Instrumental, no vocals, euphoric melodic house, sparkling arpeggios, wide open chords"
+    },
+    {
+      "id": "boss_frost",
+      "title": "Deep Freeze",
+      "role": "boss",
+      "bpm": { "target": 132 },
+      "styleIdea": "Instrumental, no vocals, icy electro, crystalline arpeggios, a stiff robotic groove that thaws at each drop"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+MIRROR PASS 1 (cycle 5, cast actors) DONE: gate PASS. 36/36 FNV identical to live Studio, and 8/8 match the Game Master's hashes. Nothing committed or staged.
+
+- Marker: `-- mirror-c5 3f9a61d2`, then `return "marker"`. Transcript agent-a543a7365a5e10eaf.jsonl, fromLine 62.
+- Manifest: 36 scripts, 1,308,225 B, placeVersion 153, place "music game" (106505494394351, GameId 10772403712). AgentHelpers were excluded (INCLUDE_AGENT_HELPERS = false). Compared with the committed `.mirror-manifest.json` (09:58:26Z), exactly 8 scripts differ by hash or bytes and nothing is new or gone: Assets, Balance, Content, Main, AnimSync, ClientState, Showtime, StoryCast.
+- Dump (the mirror-c4b method: the changed scripts are re-dumped and the unchanged pages reused):
+  - 9 pages dumped fresh from Studio: the 8 changed scripts, plus RhythmMath (page 6), which was the spill-size probe. 6 came as single pages (PAGE_SIZE 1): 1 Assets, 2 Balance, 6 RhythmMath, 7 Main, 19 AnimSync, 34 StoryCast. 3 came as byte ranges, each assembled with chunks.mjs and checked against the manifest for hash, bytes, lines and contiguity:
+    - Content 107,844 B: 2 chunks, split {54000} (1..54012 / 54013..107844).
+    - ClientState 101,191 B: 2 chunks, split {50000} (1..50017 / 50018..101191).
+    - Showtime 125,722 B: 2 chunks, split {63000} (1..63014 / 63015..125722).
+  - 27 pages copied from `scratchpad\mirror-c4b\` after checkpage against the c5 manifest. Their path, djb2 and bytes all equal the live Studio values. StageFx (page 33, 127,173 B) has not changed and is among them, so it needed no chunks this time.
+  - Deviation from mirror-3-story: that pass re-dumped all 36 scripts. This pass reused 27 unchanged pages, as mirror-c4b did, to keep about 0.9 MB of source out of the context. To cover the reused pages, a read-only Studio query took FNV-1a 32 of all 36 live Sources and compared them with the files on disk (see the hash cross-check below).
+  - No page or chunk was truncated. The spilled results (4 Content and ClientState chunks, 2 Showtime chunks, Main) were copied byte for byte from the harness files.
+- checkpage: all 36 pages print "ok: exactly one dump-scripts page, hashes match".
+- write-mirror (run from the repo root with `--out T-Interactive/games/drop/src-mirror --prune`): exit 0, "36 file(s) written".
+- Hash cross-check (FNV-1a 32 on raw bytes, `s4/hash.mjs` on disk against the Studio-side FNV of every Source): 36/36 IDENTICAL. The mirror on disk is 36 .luau files, 1,308,225 B. The 8 changed scripts match the Game Master's values exactly:
+  - Content cc0816f5 / 107,844
+  - Assets 6cfcda2a / 9,604
+  - Balance 662a4977 / 41,405
+  - AnimSync f77baf7c / 23,692
+  - ClientState 4f99daea / 101,191
+  - StoryCast 807b1712 / 32,224
+  - Showtime 7c3387bb / 125,722
+  - Main bd4efda9 / 47,908
+- mirror-gate `T-Interactive/games/drop`: exit 0, MIRROR GATE PASSED, 36 scripts, mirrored 2026-10-27T16:00:30.245Z. Findings, exactly as printed:
+  - remote-audit 0 {"handlers":9,"callers":11,"purchaseRegions":0}
+  - exploit-lint 0 {"files":36}
+  - content-lint 0 {"files":36}
+  - schema-guard 0 {"version":2,"hash":"b8868fce6b91e958","previous":null}
+  - selene 0 {"exit":0,"findings":0}
+  - stylua 0 {"exit":0,"dirty":0}
+  - totals: clean; blocking (critical/high): 0
+  - schema-guard has the same hash as c4 (b8868fce6b91e958), so the player-data schema did not change. It still has no prior snapshot ("previous":null).
+- Gate report: `T-Interactive/games/drop/reports/last-gate.json` (at 2026-10-27T16:01:16.885Z, findings []). It was copied byte for byte to `T-Interactive/games/drop/reports/c5/gate-1-pre-review.json`.
+- Files under src-mirror: 38 (36 .luau, `.gitkeep` and `.mirror-manifest.json`).
+- Studio: Edit mode before and after this pass, and nothing was written to it. Every execute_luau call only read: the marker, the manifest, 6 pages, 6 chunks and the FNV query. No play session was started.
+- git (read-only): 10 tracked files are modified, all of them expected: the 8 .luau files above under src-mirror, `src-mirror/.mirror-manifest.json` and `reports/last-gate.json`. 2 files are new and untracked: `reports/c5/gate-1-pre-review.json` and this report. No other src-mirror file changed, and nothing outside the drop game was touched (gamemaster/ and giant-pumpkin were left alone). Nothing is staged or committed.
+- Scratch: `C:\Users\aiden\AppData\Local\Temp\claude\C--Users-aiden-LifeIsRoblox\8ea24262-9490-4cb6-a108-472cc1d1159e\scratchpad\mirror-c5\` holds the manifest, 36 pages, 6 chunk files, studio-fnv.txt, disk-fnv.txt, gate.txt and PROGRESS.txt.
+- Nothing failed.

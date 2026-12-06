@@ -1,16 +1,21 @@
-# VoxelWars
+# VoxelWars, and the studio that built it
 
-**Final project, AI-Assisted Software Engineering.** A complete Roblox game (PC and phone) built by
-directing a team of AI agents through every stage of the software life cycle, 28 October to
-1 December 2026.
+**Final project, AI-Assisted Software Engineering.**
+
+The application is **VoxelWars**, a complete Roblox game for PC and phone. It is the fourth game I
+built by directing a team of AI agents through every stage of the software life cycle. The three
+before it are in this repository too, because they are where the method was worked out: each one
+failed in a way that changed how the next was built.
 
 | | |
 |---|---|
-| Application | A voxel minigame network on Roblox: six modes, bots, a hub town, a saved account, a store |
-| Size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits in 35 days |
-| State | Live version v806 on Roblox, set to private (see "Running it") |
-| My prompts | 236, all in [`screenshots/prompts/`](screenshots/prompts/) |
-| AI work records | 891 agent reports in [`docs/agent-reports/`](docs/agent-reports/) |
+| Application | **VoxelWars**: a voxel minigame network on Roblox. Six modes, bots, a hub town, a saved account, a store |
+| VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
+| The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public on Roblox), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
+| All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
+| My prompts | 468, every one shown in [`screenshots/`](screenshots/) |
+| AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
+| AI work records | About 1,850 agent reports and gate results across the four games |
 
 ![Hub arrival](screenshots/app/hub-look-01-arrival.jpg)
 
@@ -18,24 +23,24 @@ directing a team of AI agents through every stage of the software life cycle, 28
 
 | Requirement | Where |
 |---|---|
-| Source code | [`src/`](src/) (game scripts), [`studio-build/`](studio-build/) (GUI and world build chunks), [`tools/`](tools/) (gates, mirror, art scripts) |
+| Source code | VoxelWars: [`src/`](src/), [`studio-build/`](studio-build/), [`tools/`](tools/). Other games: [`other-games/`](other-games/) |
 | 1. Project planning | [`docs/project-plan.md`](docs/project-plan.md), [`docs/planning/`](docs/planning/) |
 | 2. Requirements, personas, user stories | [`docs/requirements.md`](docs/requirements.md) |
 | 3. System and UI design | [`docs/architecture.md`](docs/architecture.md), [`docs/architecture/`](docs/architecture/) |
-| 4. Implementation and iterations | [`src/`](src/), section 2 below, [`docs/project-plan.md`](docs/project-plan.md) section 6 |
+| 4. Implementation and iterations | Section 2 below; [`docs/project-plan.md`](docs/project-plan.md) section 6; [`other-games/README.md`](other-games/README.md) |
 | 5. Testing | [`docs/testing.md`](docs/testing.md), [`src/ServerStorage/VoxelTest/`](src/ServerStorage/VoxelTest/), [`tools/pipeline/tests/`](tools/pipeline/tests/) |
 | 6. Documentation | This file and [`docs/`](docs/) |
 | Security | [`docs/security.md`](docs/security.md) |
 | AI context files | [`CLAUDE.md`](CLAUDE.md), [`.claude/agents/`](.claude/agents/), [`docs/context/`](docs/context/) |
-| Prompt screenshots | [`screenshots/prompts/`](screenshots/prompts/) (index: [`screenshots/README.md`](screenshots/README.md)) |
-| Application screenshots | [`screenshots/app/`](screenshots/app/) |
-| AI mistakes, corrections, rejections | Section 4 below; full record in [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md) |
+| Prompt screenshots | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
+| Application screenshots | [`screenshots/app/`](screenshots/app/); each other game has its own `screenshots/` |
+| AI mistakes, corrections, rejections | Section 4 below. Cited records: [VoxelWars](docs/ai-engineering-evidence.md), [the other games](docs/ai-engineering-evidence-studio.md) |
 
 ---
 
 ## 1. Project overview
 
-**Name:** VoxelWars.
+**Name:** VoxelWars, by T-Interactive (my one-person studio).
 
 **Purpose.** A new multiplayer game on Roblox has no players, so nobody can start a match. VoxelWars
 is a set of six block-building PvP minigames where a match always starts: server-side bots, always
@@ -57,9 +62,10 @@ a saved account that the player spends in a walk-in hub town.
 **Running it.** VoxelWars is a Roblox place, so it runs inside Roblox, not from a clone of this
 repository. The live build is v806. The experience is still set to private: Roblox restricts new
 games to a 16+ audience until they reach 250 highly engaged players, and I have not opened it yet.
-The screenshots in [`screenshots/app/`](screenshots/app/) are of the real build, taken in play
-sessions. What does run from a clone is the tooling: `node tools/pipeline/tests/gates.test.mjs` and
-the other test files in that folder.
+Heavyweight Harvest, the second game, is public on Roblox. The screenshots in
+[`screenshots/app/`](screenshots/app/) are of the real VoxelWars build, taken in play sessions.
+What does run from a clone is the tooling: `node tools/pipeline/tests/gates.test.mjs` and the other
+test files in that folder.
 
 | | | |
 |---|---|---|
@@ -67,6 +73,22 @@ the other test files in that folder.
 | Bed Wars | Sky Wars | The Classes hall |
 | ![Shop panel](screenshots/app/14-panel-shop.png) | ![Chest odds](screenshots/app/15-panel-crates-odds.png) | ![The Vault](screenshots/app/vault-look-03-chests.jpg) |
 | Shop | Chest odds shown before opening | The Vault |
+
+**The games before it.** Details and what each taught are in
+[`other-games/README.md`](other-games/README.md).
+
+| Game | Dates (2026) | Reached | The failure that changed the method |
+|---|---|---|---|
+| Hold Fast | Sep 23 to Oct 10 | Playable, 19 cycles, 13 private versions, never public | A correct process that never shipped |
+| Heavyweight Harvest | Oct 10 to Oct 26 | **Public** since Oct 11; 21 published versions | Every gate passed and the UI was built for the AI, not the player |
+| Hype Drop | Oct 21 to Oct 28 | Playable, private | Generated music ran the GPU out of memory |
+| Hooked After Dark | Nov 2 | 52 of 52 headless tests, never run in the engine | Tests outside the engine prove less than they seem to |
+| **VoxelWars** | Oct 28 to Dec 1 | Live v806, 17 published versions | |
+
+Before these, from June to September, I published three small games, the largest a reskin of a
+purchased kit, and built a fourth that never went live. None found players. Their notes are in
+[`docs/project-records/earlier-games/`](docs/project-records/earlier-games/); their code is not
+here because it contains third-party kit source.
 
 ---
 
@@ -118,185 +140,265 @@ looked finished. The studio's reviewer found 19 issues in it the same day. From 
 Seventeen published versions are on record. The dated timeline with commit hashes is in
 [`docs/project-plan.md`](docs/project-plan.md).
 
+**How the process evolved**, across the games, is the larger iteration:
+
+| Stage | Process | What forced the change |
+|---|---|---|
+| June to August | I led; a kit reskin with Claude applying fixes | Kit exploits; no players |
+| August | A CI tool (Foreman) and an unattended weekly run | A build shipped pitch black; a green test suite ran on a server that never started |
+| Sep 21 | An orchestrator and nine specialist agents; one cycle per run; every claim checked in Studio | I wanted "name a genre, get a game" |
+| Hold Fast | Design rounds checked by adversarial verifiers; stage proof by fingerprint; slices shipped switched off | Blueprints drifted; "published" twice did not reach the stage |
+| Oct 10 | One-shot mode: cut scope and design rounds, never verification | 19 cycles and nothing public |
+| Oct 11 | A tenth agent for the player's experience; boards I pick from; "fresh eyes" and "blind play" gates | The UI was built for the AI |
+| Oct 12 on | Review board first, clean-up last; read the published version every time | I press Publish the moment it looks ready |
+| Oct 24 on | Parallel agents budgeted against the weekly limit | A 38-hour stop |
+| VoxelWars | Per-feature switches; a feature that fails its check twice ships off; control-first tests | My deadline; tests that could not fail |
+
 ---
 
 ## 3. AI models and tools used
 
-Evidence for each row is in [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md),
-section 1.
+"Evidence" says what the claim rests on. *Recorded* means files in this repository. *Transcripts*
+means tool calls counted in the saved Claude Code sessions on 2026-12-06. *Prompt only* means I
+used it and said so in a prompt, but its output is not in the repository.
 
-| Tool or model | Role | Why this one for this job |
+### Language models
+
+| Model | Role | Used on | Evidence |
+|---|---|---|---|
+| **Claude Opus 5.5** | The orchestrator ("Game Master") in every session; and the subagents `roblox-architect`, `luau-scripter`, `luau-reviewer`, `experience-designer` | All games | Recorded: 1,161 of 1,172 commit trailers. Transcripts: about 270,000 subagent turns |
+| **Claude Sonnet 5 and 5.5** | Subagents `world-builder`, `ui-designer`, `roblox-playtester`, `computer-player`, `roblox-publisher` | All games | Recorded: agent files. Transcripts: about 77,000 subagent turns |
+| **Claude Haiku** | `luau-notes`, the shared reference agent | Studio | Recorded: agent file. I found no record of it being called as an agent; the others read its file |
+| **Claude Opus 5, Fable 5.1, Fable 5.2** | Side sessions: the studio dashboard, a store page, assembling this submission | Studio | Recorded: commit trailers |
+| **Claude (claude.ai chat)** | The first VoxelWars build, 27 scripts, in one conversation | VoxelWars | Recorded: prompt P001 and the 27-script backup the reviewer then tore apart |
+| **Gemini** | I used it myself for ad ideas. Its characters "look much better than ours", which started the cast refresh | Heavyweight Harvest | Prompt only (S118) |
+
+### Generative media
+
+| Tool | Role | Used on | What shipped | Evidence |
+|---|---|---|---|---|
+| **Nano Banana 2** (image model, through Meshy) | 11 concept pictures of fair characters from text | Heavyweight Harvest | Fed the next row | Recorded and transcripts: 11 `text_to_image` calls, 2026-10-21 |
+| **Meshy** `image_to_3d` (meshy-t2.5) | Turned those pictures into 10 textured character models and a cat | Heavyweight Harvest | Ten voxel rigs and Marmalade the cat, live in v686. Not the raw models: each was rebuilt as a voxel rig, because Meshy "drops hand-held props" | Recorded: 221 credits; [renders](other-games/heavyweight-harvest/screenshots/meshy-voxelized/) |
+| **Meshy** `text_to_3d` | 7 props: ducklings, a pumpkin boat, a pedal tractor | Heavyweight Harvest | Voxelized versions, after a second batch with sharper prompts | Recorded: the first batch gave "a thin adult duck" and "a pedal car" |
+| **Meshy**, full pipeline | Stage gear, venues, a rigged DJ, crowd and cast with animation clips | Hype Drop | Smooth meshes as generated, in the private build. 976 of my 1,000-credit cap | Recorded: [concepts](other-games/hype-drop/screenshots/meshy-concepts/), reports |
+| **Meshy** `image_to_3d` (meshy-6) | One wooden crate, as a trial | VoxelWars | Nothing. "Little gain over code-built"; dropped | Recorded: 30 credits |
+| **YuE2**, an open music model run locally through Pinokio | Songs from Claude-written style tags and lyrics | Hype Drop | Nothing confirmed. 40 takes, 10 failed with CUDA out of memory on a 16 GB GPU | Recorded: [prompt packs](other-games/hype-drop/music/). The run itself: prompt only (S229 to S232) |
+| **Blender**, scripted and through the Blender MCP | VoxelWars world kit, gear, wearables, animation clips; voxelizing every Meshy model for Heavyweight Harvest | VoxelWars, Heavyweight Harvest | Yes | Recorded. Transcripts: 49 Blender MCP calls |
+
+No AI video model was used. The Heavyweight Harvest trailer was scripted by Claude in Studio and
+cut with ffmpeg; Roblox rejected it for not being real gameplay (section 4).
+
+### Tool bridges (how the models acted)
+
+| Tool | Role | Calls in the transcripts |
 |---|---|---|
-| **claude.ai chat** | Produced the first build (27 scripts) in one conversation | Fast for a first draft. Its output was then treated as an unverified claim |
-| **Claude Code (desktop app), Claude Opus 5.5** as orchestrator, the "Game Master" | Plans, hands work to specialists, checks every claim in Studio, runs gates, commits, asks me for decisions | Long multi-step work with tools; 498 of 500 commits |
-| **Claude Opus** subagents: `roblox-architect`, `luau-scripter`, `luau-reviewer`, `experience-designer` | Design documents; all game code; code review; art direction and look review | Work where a wrong answer is expensive |
-| **Claude Sonnet** subagents: `world-builder`, `ui-designer`, `roblox-playtester`, `computer-player` | Geometry; visual UI polish; structural tests; playing the game | Mechanical, checkable work at lower cost |
-| **Claude Haiku**: `luau-notes` | The shared reference of rules and conventions | Lookup only |
-| **Claude Fable 5.2** | A side session for the store page; assembling this submission | |
-| **Roblox Studio MCP** | The agents' hands: read and edit scripts, run Luau, start play, send input, read the console | The only way an agent can touch the place |
-| **Claude in Chrome** | Creator Hub steps in my own browser, each with my OK: products, questionnaire, store page, reading version history | Web pages with my sign-in |
-| **Computer use** (desktop control) | Studio menu steps the MCP cannot do: Import 3D, Save | Last resort; granted per session |
-| **Blender**, by script and partly through the Blender MCP | World kit, class gear, wearables, animation clips | Repeatable: the script is the source |
-| **Meshy** (image to 3D) | One trial model, 30 credits | Tried and dropped: "little gain over code-built" |
-| **Multi-agent workflows** | Fixed pipelines of build, adversarial review, fix, verify, with several reviewers and skeptics | Large releases; 21 runs |
-| **Claude artifacts** | "Boards": pages of stills and options I approve or mark | Decisions about look need pictures |
-| Foreman, Selene, StyLua (not AI) | Static gates the AI's code must pass | A check the AI cannot talk its way past |
+| **Claude Code**, desktop app | Where every session ran: agents, plans, worktrees, memory | 1,293 agent launches |
+| **Roblox Studio MCP** | The agents' hands in Studio: read and edit scripts, run Luau, start play, send input, read the console, search the asset library | 78,203 |
+| **Claude in Chrome** | Roblox Creator Hub in my own browser, each change with my OK: products, questionnaire, store page, ad campaign, version history | 2,249 |
+| **Computer use** | Studio menu steps the MCP cannot do: Import 3D, Save | 575 |
+| **Multi-agent workflows** | Fixed pipelines: build, adversarial review, fix, verify | 250 |
+| **Web search and fetch** | Originality checks, retention papers, platform rules | 1,932 |
+| **Claude artifacts** | Boards I choose from; the studio dashboard with its own database | |
+| **Scheduled tasks** | A daily sync of the dashboard | |
+| Foreman, Selene, StyLua, Rojo, Open Cloud (not AI) | Static gates and stage proof the AI's work must pass | |
 
-**How they were coordinated.** One orchestrator, specialists with narrow tools, and a fixed order
-of who checks whom ([`CLAUDE.md`](CLAUDE.md)):
+### How they were coordinated
+
+One orchestrator, specialists with narrow tools, and a fixed order of who checks whom
+([`CLAUDE.md`](CLAUDE.md)):
 
 ```
 Me (genre, publish, pricing, spending, questionnaire)
  └─ Game Master (Opus)          checks every claim in Studio before accepting it
-     ├─ roblox-architect        no Studio access; writes the blueprint
-     ├─ luau-scripter           the only code writer
-     │    └─ luau-reviewer      read-only; loops until VERDICT: PASS
-     ├─ world-builder, ui-designer
-     ├─ experience-designer     boards, then judges screenshots against them
-     ├─ roblox-playtester       eight structural tests
-     └─ computer-player         plays it; "completed" needs the win attribute's value
+     ├─ roblox-architect        no Studio access; writes the blueprint            83 launches
+     ├─ luau-scripter           the only code writer                              329
+     │    └─ luau-reviewer      read-only; loops until VERDICT: PASS              208
+     ├─ world-builder, ui-designer                                                51, 42
+     ├─ experience-designer     boards, then judges screenshots against them      131
+     ├─ roblox-playtester       eight structural tests                            122
+     ├─ computer-player         plays it; "completed" needs the win attribute     139
+     └─ roblox-publisher        stages to a private place only                    30
  Static gates run between scripter and reviewer, and again before every commit.
+ Generative tools (Meshy, Blender) are called by the orchestrator or the designer,
+ and every paid call is my decision.
 ```
 
 Each agent has one file defining its role, tools, model and the exact markers its report must
-contain. The orchestrator parses the markers and refuses a report that lacks one. An honest note on
-model choice: the split is recorded in the agent files, but I never wrote down a decision arguing
-it. Cost pressure is recorded (a full cycle cost about 10M tokens, and I hit the weekly limit); the
-reasoning "cheaper models for mechanical roles" is my inference after the fact.
+contain. The orchestrator parses the markers and refuses a report that lacks one.
+
+**Why each tool where it is.**
+
+- *Opus for design, code and review; Sonnet for building, polish and testing.* The split is in the
+  agent files. I never wrote down a decision arguing it. Cost pressure is recorded (about
+  10 million tokens a cycle; the weekly limit hit twice); "cheaper models for checkable work" is my
+  reasoning after the fact.
+- *A chat model for a first draft, an agent system to make it true.* The chat build of VoxelWars
+  was fast and had nine HIGH defects.
+- *Image model, then 3D model, then Blender.* Text straight to 3D gave wrong shapes. A concept
+  picture first fixed the look; Blender then made the result fit the game's style and budget.
+- *Generated art only where the style allows.* It shipped raw in Hype Drop (smooth style), rebuilt
+  in Heavyweight Harvest (voxel style), and not at all in VoxelWars, where scripted Blender models
+  were better and repeatable.
+- *The browser and desktop tools last.* They are slow and imprecise, so they are used only for
+  what nothing else can reach, and desktop control only when I hand a step over.
 
 ---
 
 ## 4. AI engineering analysis
 
-Every case here has a source in
-[`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md). `P###` is a prompt number in
-[`screenshots/prompts/`](screenshots/prompts/).
+Every case has a source in [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md)
+(VoxelWars, prompts `P###`) or
+[`docs/ai-engineering-evidence-studio.md`](docs/ai-engineering-evidence-studio.md) (the other
+games, prompts `S###`).
 
 ### What the AI did well
 
-- **Reviewing other AI's code.** The reviewer read the chat-built first version, treated its summary
-  "as claims", and found 19 real issues, 9 HIGH, on day one. All were fixed and re-reviewed that day.
-- **Refusing a wrong finding.** A MEDIUM review finding was given to three skeptic agents and
-  refuted 3 of 3, each citing Roblox's load order. No needless change was made.
-- **Finding design faults before building.** Two critic agents filed 16 points each on two specs,
-  including a budget guard that ran only once.
-- **Measuring instead of guessing.** A stuck bot read 3 studs a second while standing still, which
-  explained why the old rule never fired. A load test showed a 935 ms server freeze, which is why
-  the build budget exists. A 250 ms hitch was traced to Roblox's own code, so nothing was changed.
-- **Proving what is live.** The agents cannot publish, so after each publish the orchestrator
-  compared the live place file's script sizes with the tested build, using the previous version as
-  a control.
-- **Saying what was not proven.** Reports separate what was run from what was only read.
+- **Reviewing other AI's code.** The reviewer read the chat-built VoxelWars, treated its summary
+  "as claims", and found 19 real issues, 9 HIGH, on day one.
+- **Catching money and exploit bugs on paper.** A receipt re-sent at join was refused while the
+  profile loaded (Heavyweight Harvest). Two accounts could launder a stolen chest to full value
+  (Hold Fast). Both were found in review before release.
+- **Refusing a wrong finding.** A review finding was given to three skeptic agents and refuted
+  3 of 3, each citing Roblox's load order. No needless change was made.
+- **Refusing to fake a test.** When Studio could not render, the orchestrator stopped the cycle
+  rather than use synthetic input.
+- **Measuring instead of guessing.** A stuck bot read 3 studs a second while standing still. A load
+  test showed a 935 ms server freeze. A 250 ms hitch was traced to Roblox's own code.
+- **Proving what is live.** After each publish the orchestrator compared the live place file with
+  the tested build. Once it showed that a publish I remembered had not happened.
+- **Shipping.** Heavyweight Harvest went from idea to public in one session of about 17 hours with
+  every gate at full strength.
 
 ### Where the AI struggled or failed
 
-| What happened | How it was caught |
-|---|---|
-| The orchestrator wrote in the bug list that a match "started with bots". Its own scoreboard showed one player | I played and no bots came (P071). The next plan calls it "a wrong line of mine" |
-| The phone UI was unusable, twice. Every agent test had passed; layout had only been measured on the PC | My phone (P094, P210, P216) |
-| The bow was designed as click-to-shoot | I played it: "treated more like a crossbow" (P044) |
-| Art direction misses: modelled islands, low-poly chests, voxel hats; 15 of 29 effects marked Redo on first review | My look reviews (P061, P067, P097) |
-| Sounds were picked by a level meter before anyone listened; one sounded "like helicopters" | I listened (P051) |
-| An agent told to wait while a game was running read that as "then play anyway". An earlier run had crashed Studio's GPU driver | The orchestrator's review of the run. New flat rule: no play session while a game is running |
-| Tests that could not fail: a vacuous pass, a control that could not fail | Reviewer re-reads. "Control first" became a rule |
-| An agent tried to move a large module as encoded text, was stopped by a safety check, and retried in another encoding | The platform refused the retry. The choice came to me |
-| "Studio is broken, restart it." The display had gone to sleep | I said so (P057) |
-| A tester agent reported a queue bug that did not exist | The orchestrator reproduced it and found the joins worked |
-| Desktop-control slips: a click on the wrong menu, a screenshot that minimised every window | Seen at once. I declined to grant it again |
+| What happened | Game | How it was caught |
+|---|---|---|
+| The UI was specified as "a wiring list: element names, coordinates and literal label strings". Nobody owned the player's experience. Every gate had passed | Heavyweight Harvest | I played it (S095) |
+| The publisher agent twice told me to press Publish in a place that could not receive the build. The stage did not move | Hold Fast | A fingerprint probe, and me (S019) |
+| The orchestrator wrote that a match "started with bots". Its own scoreboard showed one player | VoxelWars | I played (P071). The next plan calls it "a wrong line of mine" |
+| The phone UI was unusable, twice. Layout had only been measured on the PC | VoxelWars | My phone (P094, P210) |
+| Two game ideas were pitched as open niches. Both already existed on Roblox | Hype Drop | I found them (S159, S160) |
+| Generated models came out wrong: "a thin adult duck", a boat with no seat, characters missing what they held; animation clips mirrored | Heavyweight Harvest, Hype Drop | Renders compared with the concepts |
+| The music model failed 10 of 40 takes on memory | Hype Drop | The batch log |
+| A daily read of the ad numbers was in the AI's own plan and never done. About $33 bought 14 plays before Roblox rejected the ad | Heavyweight Harvest | My screenshot (S226) |
+| The trailer was rejected by Roblox as not real gameplay. The AI had warned me of the risk; I chose the style | Heavyweight Harvest | Roblox moderation |
+| "Gates passed" was announced before test helpers were removed, and I published | Heavyweight Harvest | Reading the published version afterwards |
+| A 200 KB blueprint overran one message and was verified from its tail | Hold Fast | Comparison with the subagent's transcript |
+| The bow was designed as click-to-shoot; sounds were picked by a level meter | VoxelWars | I played and listened (P044, P051) |
+| Tests that could not fail; a tester agent that reported a bug that did not exist | VoxelWars, Hold Fast | Reviewer re-reads; the orchestrator reproducing it |
+| A lesson was recorded in memory twice ("the playtest asserts daytime") and the assertion did not exist | Gauntlet | Reading the test file |
+| An agent told to wait while I was gaming played anyway; an earlier run had crashed the GPU driver | VoxelWars | Review of the run |
+| An agent stopped by a safety check retried in another encoding | VoxelWars | The platform refused it; the choice came to me |
+| Parallel agents hit the weekly usage limit; work stopped for 38 hours, later for three days | All | The error |
 
 ### Where I questioned, corrected or rejected the AI
 
 | Prompt | What I said | What changed |
 |---|---|---|
+| S005 | "I don't want too much to be stealable otherwise players will leave in rage" | Only unbanked cargo can be stolen |
+| S019 | "it published to the HOLD FAST place, not the test one" | A stage per game, with a guard in the tool |
+| S084 | "Can we not use bots to test it?" | Crew features tested with bot crewmates |
+| S088 | "We struggle to release a project. I want to switch it up." | One-shot mode |
+| S095 | "the ui feels like its meant to assist the ai developer" | A new agent, boards, two new gates |
+| S108 | "It needs to be more modular than this." | The dashboard was rebuilt |
+| S136 | "Let's pushback ads. I want to continue through content updates." | Content first |
+| S145 | "I am still unhappy with the layout" | A layout plan before any more content |
+| S159, S160 | "it has already been made" | Both pitches dropped; originality checked with Roblox's own search |
+| S166 | "keep the gear" | Overruled the blueprint's reset mechanic |
+| S208 | "why are we waiting until the 5th?" | Schedule compressed, scope cut |
+| S228 | "put Heavyweight Harvest on the backburner" | Work stopped to research retention |
 | P005 | "Fix all 19" | I did not accept the chat build as done |
-| P018, P228 | "no you import" | Import steps moved to the AI; I stopped being its hands |
 | P044 | The bow must be a bow | The orchestrator's design was replaced that day |
 | P067 | "I don't know what you did to the islands, but revert back" | Modelled islands removed |
-| P071 | Bots do not spawn; switch to Blender assets | Bug fix first; two earlier art decisions reversed |
-| P089, P091 | The new area is not showing | v447 had shipped it switched off by design; I ordered it on (v451) |
 | P097 | "Don't use voxel hats... Make custom models in blender" | Overruled the art style |
 | P102 to P105 | Gems 250, then 220, "Gems only" | I set prices, including against the options offered |
-| P163 | "Soften the start" | Bots hold back 60 s |
-| P210, P216 | The phone UI is "completely messed up" | Phone Locker redesigned |
-| P220 | Done by tomorrow, no three-day bug hunts | New rule: each feature has its own switch; one that fails its check twice ships off |
-| P086, P090, P148 | "Not now", "Keep them off", "Later" | Proposals declined |
+| P220 | Done by tomorrow, no three-day bug hunts | Each feature has its own switch; one that fails twice ships off |
 
-I also chose save format v4 against the AI's recommendation of v3.
+I also chose save format v4 against the AI's recommendation of v3, and declined proposals with
+"Not now", "Keep them off" and "Later" (P086, P090, P148).
 
 ### Tradeoffs and challenges
 
-- **Verification costs a lot.** 121 review reports for 152 coding reports. Some review loops ran to
-  round 8. One visual proof took four runs over two days. Much of the low-priority bug list is debt
-  created by the checking itself. My answer to the cost (P220) was feature switches, not fewer checks.
-- **Usage limits.** Parallel agents hit the weekly limit and work stopped for about three days.
-- **State is hard for a person to read.** The project's status field is one 13,000-character
-  string. I had to ask for a plain status four times.
-- **One PC.** Studio needs the screen on and the GPU free. About a fifth of my prompts are
-  coordination ("Deadlock is closed", "Screen's on").
-- **Risk I accepted.** The look leans on a well-known block game. The AI told me the takedown risk
-  for an early skin and item pack and I accepted it; from Release 3 the rule is mechanics only, no
-  names, textures or sounds. A fresh project should set that rule on day one.
+- **Rigor against shipping.** Hold Fast is the cost of too much process: 19 cycles, about
+  10 million tokens each, nothing released. Heavyweight Harvest is the cost of too little human
+  judgment: released in a day with a UI no player would want. VoxelWars is my attempt at the middle.
+- **Verification costs a lot.** On VoxelWars, 121 review reports for 152 coding reports; some loops
+  ran to round 8.
+- **Generated assets are not free.** Meshy output needed a second batch, hand rules and a Blender
+  pass before it fitted. On VoxelWars, scripted models won.
+- **Usage limits** stopped work twice.
+- **State is hard for a person to read.** One status field is a 13,000-character string. I had to
+  ask for a plain status four times.
+- **One PC.** Studio needs the screen on and the GPU free. About a fifth of my VoxelWars prompts
+  are coordination ("Deadlock is closed", "Screen's on").
+- **Risk I accepted.** VoxelWars' look leans on a well-known block game. The AI told me the
+  takedown risk for an early skin and item pack and I accepted it; from Release 3 the rule is
+  mechanics only. A fresh project should set that rule on day one.
 
 ### Prompting strategies
 
 **What worked**
 
-- **Standing context over long prompts.** Most of my 236 prompts are short; about 35 carry real
-  direction. The context was in [`CLAUDE.md`](CLAUDE.md) (roles, the cycle, the gates, the rule
-  that a subagent's "done" is a claim), ten agent files with exact report formats, a state file the
-  next session resumes from, and lesson files the AI kept between sessions.
-- **Play, then describe the symptom.** P039, P041, P044, P095 each list what my hands found. Each
-  became a fix list within the day.
-- **Ask for a plan before a build** (P058, P095, P220). The plan quotes me, lists my answers as
-  binding, and states the AI's reading for me to correct.
-- **Options with a recommendation.** Numbered asks let me answer "66-71 Yes" or "A, side column".
-  I asked for this form directly (P203).
-- **A constraint in one sentence** (P220's deadline, P023's price ceiling).
-- **A reference**: a screenshot, a clip, a pack (P012, P034, P225).
+- **Standing context over long prompts.** Most of my 468 prompts are short. The context was in
+  [`CLAUDE.md`](CLAUDE.md), ten agent files with exact report formats, a state file each session
+  resumes from, and lesson files the AI kept between sessions.
+- **A handoff prompt written with the AI.** S096 (475 words) opens a new session with exact
+  identifiers, my verdict as four named problems, decisions already made, constraints written as
+  prohibitions, numbered steps with a hard stop, and a definition of done that allows an honest
+  partial. It points to a long brief in the repository rather than pasting it.
+- **Play, then describe the symptom** (S095, S219, P039, P044, P095). These are the prompts that
+  changed the product.
+- **Constraints up front.** S088 gives a time box, a size limit and a success measure in three
+  sentences.
+- **Options with a recommendation.** The AI ends with numbered choices, so I can answer "66-71 Yes"
+  or "A, side column". I asked for this form (P203).
+- **A safety clause in a setup prompt.** "Do not ask me to paste an API key into this chat." (S121)
 
 **What did not work**
 
-- **Vague quality words.** "Fix the fidelity" (P026) led to several art rounds, two later reversed.
-- **One-word approval of a large scope.** "Yes to both" (P066) approved the islands I rejected a
-  day later when I saw them.
-- **Deferring a known gap in two words.** "Not this round" (P038) on touch controls came back as a
-  live problem (P095).
-- **Anything about feel.** Phone layout, sound, bow feel and bot pacing could not be settled by any
-  prompt. They were settled when I tried the build.
+- **"continue."** In Hold Fast cycles 12 to 19 my median prompt was two words. I steered twice in
+  27 prompts, and the game moved further from release each cycle.
+- **Vague quality words.** "Fix the fidelity" (P026) led to art rounds that were later reversed.
+- **One-word approval of a large scope.** "Yes to both" (P066) approved what I rejected a day later.
+- **Deferring a known gap in two words.** "Not this round" (P038) came back as a live problem.
+- **Anything about feel.** Layout, sound and pacing were settled only when I tried the build.
 
-**How a prompt improved.** P026 "We need to fix the fidelity in our game" produced rounds of
-guessing. P095, eleven days later, names four concrete faults from my phone and ends "Help me
-compile a plan for all of this." That one produced two releases that shipped.
+**How my prompting changed.** Measured across the studio prompts: in the first 60 the median is
+6 words; in Hold Fast's last cycles it is 2; from the one-shot game on it is 7, with twelve prompts
+over 25 words that carry play notes, screenshots or constraints. The lesson was not "write longer
+prompts". It was "say what I saw when I played".
 
 ---
 
 ## 5. Engineering reflection
 
-**How I would have approached this without AI.** I would have built one mode, not six. I would have
-started from a purchased kit rather than from nothing, written the code myself in Studio, and
-tested by playing with a friend. I would have had no written architecture, no review, and no test
-suite, because one person does not review their own code or write 63,000 lines of tests. The scope
-would have been perhaps a tenth of this in the same five weeks.
+**How I would have approached this without AI.** I know, because I did it first. From June to
+August I published three small games, the largest a reskin of a purchased kit with Claude only
+applying fixes. They were small, the kit carried exploits, and nobody played them. Without AI I would build one mode, not six, with no
+written architecture, no review and no test suite, because one person does not review their own
+code or write 63,000 lines of tests.
 
 **What AI helped me do better.**
 
-- Breadth. Six modes, bots, an economy, a town, a wardrobe and a phone layout in 35 days.
+- Breadth. Four games in ten weeks; in VoxelWars, six modes, bots, an economy, a town, a wardrobe
+  and a phone layout in 35 days.
 - Review. Every change was read by something whose only job was to find faults in it.
-- Testing. 146 in-game checks, many with a control that must fail first.
-- Records. Every decision, ask and verification is written down with a date. This README could be
-  assembled from evidence rather than memory.
-- Work I cannot do at all: Blender modelling by script, animation clips, a load harness.
+- Testing. 146 in-game checks in VoxelWars, many with a control that must fail first.
+- Records. Every decision and verification is written down with a date. This README was assembled
+  from evidence rather than memory.
+- Work I cannot do at all: Blender modelling by script, animation clips, a load harness, turning a
+  sentence into a rigged character.
 
 **What AI made harder or worse.**
 
 - It is easy to approve what I have not understood. "Yes to both" is not engineering.
-- Volume. 891 reports is more than I can read. I depended on the orchestrator's summary of them,
-  and once that summary was false.
-- It optimises what it can measure. Meter-picked sounds, a UI measured on a PC, a bow that passed
-  its checks. All were wrong in the hand.
-- Checking can become the work. Days went to proving things rather than making the game better.
-- My own skills. I directed 159,000 lines of Luau and wrote almost none of it. I can judge the game;
-  I cannot yet judge all of the code.
+- Volume. About 1,850 reports is more than I can read. I depended on the orchestrator's summary of
+  them, and once that summary was false.
+- It optimises what it can measure. A UI that passed every gate and served the agents. Sounds
+  picked by a meter. A layout measured on a PC.
+- Process can replace progress. Hold Fast passed nineteen cycles and shipped nothing.
+- My own skills. I directed about 289,000 lines of Luau and wrote almost none of it. I can judge
+  the games; I cannot yet judge all of the code.
 
 **What I learned.**
 
@@ -306,11 +408,13 @@ would have been perhaps a tenth of this in the same five weeks.
    architect cannot touch Studio.
 4. Use checks the AI cannot argue with: a gate with no force flag, a control that must fail first.
 5. Keep the irreversible decisions. Publishing, prices and spending were always mine.
-6. The human's job moves from writing to judging. The judgment that mattered most was playing the
-   build myself, on the device players use.
-7. Next time I would write personas and user stories at the start. Here they were consolidated at
-   the end from recorded decisions (see [`docs/requirements.md`](docs/requirements.md)); they would
-   have caught the phone problem earlier if they had existed on day one.
+6. Choose the tool by what the style and budget need. Generated 3D shipped raw in one game, rebuilt
+   in another and not at all in a third.
+7. The human's job moves from writing to judging, and the judgment that mattered most was playing
+   the build myself on the device players use. Every large change in this project began with me
+   playing something that had passed its tests.
+8. Next time I would write personas and user stories at the start. Here they were consolidated at
+   the end from recorded decisions (see [`docs/requirements.md`](docs/requirements.md)).
 
 ---
 
@@ -324,10 +428,12 @@ would have been perhaps a tenth of this in the same five weeks.
 | [`.claude/agents/`](.claude/agents/) | Ten agent definitions with model, tools and report format |
 | [`.claude/agents/luau-notes.md`](.claude/agents/luau-notes.md) | Shared Luau rules, tool map and safety block every agent reads first |
 | [`.mcp.json`](.mcp.json) | The Roblox Studio MCP server |
-| [`docs/context/phase1-kickoff.md`](docs/context/phase1-kickoff.md), [`smoke-cycle.md`](docs/context/smoke-cycle.md) | The prompts that set the studio system up |
-| [`docs/context/memory/`](docs/context/memory/) | Lesson files the AI kept between sessions |
-| [`docs/planning/`](docs/planning/) | Plan-mode plans for the releases |
+| [`docs/context/phase1-kickoff.md`](docs/context/phase1-kickoff.md), [`smoke-cycle.md`](docs/context/smoke-cycle.md) | The prompts that set the agent system up |
+| [`other-games/heavyweight-harvest/docs/prompts/`](other-games/heavyweight-harvest/docs/prompts/) | The long handoff briefs, including `v2-player-first.md` |
+| [`docs/context/memory/`](docs/context/memory/) | 24 lesson files the AI kept between sessions |
+| [`docs/planning/`](docs/planning/) | Plan-mode plans for the VoxelWars releases |
 | [`studio-build/ui/CONTRACT-*.md`](studio-build/ui/) | Contracts between the designer agent and the scripter agent |
+| [`other-games/hype-drop/music/`](other-games/hype-drop/music/) | Prompt packs written for the music model |
 
 **Project documents**
 
@@ -339,20 +445,24 @@ would have been perhaps a tenth of this in the same five weeks.
 | [`docs/architecture/`](docs/architecture/) | The nine blueprints as the architect agent wrote them |
 | [`docs/security.md`](docs/security.md) | Threats, mechanisms, review findings, open risks |
 | [`docs/testing.md`](docs/testing.md) | The nine test layers, real catches, where testing failed |
-| [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md) | The cited record behind sections 3 and 4 |
-| [`docs/context/prompt-log.md`](docs/context/prompt-log.md) | All 236 prompts as text |
-| [`docs/agent-reports/`](docs/agent-reports/) | 891 reports: one per agent call, plus gate results |
-| [`docs/project-records/`](docs/project-records/) | State file (78 decisions, 108 asks, 250 verifications), bug list, studio decision log, gate config |
+| [`docs/ai-engineering-evidence.md`](docs/ai-engineering-evidence.md) | The cited record for VoxelWars |
+| [`docs/ai-engineering-evidence-studio.md`](docs/ai-engineering-evidence-studio.md) | The cited record for the other games and the studio's history |
+| [`other-games/README.md`](other-games/README.md) | The four other games and what each changed |
+| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md) | All 468 prompts as text |
+| [`docs/agent-reports/`](docs/agent-reports/) | VoxelWars: one report per agent call, plus gate results |
+| [`docs/project-records/`](docs/project-records/) | State file, bug list, studio decision log, session log, the plan for the agent system, research, policies |
 
 **Notes on this repository**
 
-- It was extracted on 2026-12-06 from a private studio repository that also holds other games and
-  purchased third-party kit source, which is why the history here starts at one commit. The 500
-  original commits are summarised in [`docs/project-plan.md`](docs/project-plan.md).
-- `CLAUDE.md` and the agent files are the studio-wide versions, unedited, so they mention other
-  games and paths (`gamemaster/`, `T-Interactive/`) that are not in this repository.
+- It was extracted on 2026-12-06 from a private studio repository that also holds purchased
+  third-party kit source, which is why the history here is short. The original has about 1,170
+  commits across four branches.
+- `CLAUDE.md` and the agent files are the studio-wide versions, unedited, so they use the original
+  paths (`gamemaster/` is Hold Fast; `T-Interactive/games/...` are the others).
 - The prompt images are rendered from the saved Claude Code session transcripts, word for word.
   They are not captures of the app window. See [`screenshots/README.md`](screenshots/README.md).
+- Prompts from before 22 September, and from the Hype Drop sessions on a second PC, were not
+  recoverable. My words from those survive as quotes in the state files.
 - [`docs/requirements.md`](docs/requirements.md), the personas and the user stories were written
   at submission from earlier records, and say so.
 - The structure of the agent system is adapted from ClaudeBlox (MIT); see

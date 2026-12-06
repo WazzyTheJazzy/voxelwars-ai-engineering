@@ -1,0 +1,347 @@
+{
+  "slug": "drop",
+  "name": "HYPE DROP",
+  "status": "playable",
+  "genre": "rhythm clicker / incremental (interface-driven, visually intense)",
+  "added": "2026-10-21",
+  "added_by": "Aiden (chat)",
+  "concept": "T-Interactive/games/drop/concept.md",
+  "architecture": "T-Interactive/games/drop/architecture.md",
+  "architecture_rev3": "T-Interactive/games/drop/reports/06-roblox-architect-rev3-production-plan.md",
+  "architecture_rev3_1": "T-Interactive/games/drop/reports/09-roblox-architect-rev3.1-fit.md",
+  "place": {
+    "place_name": "music game",
+    "universe_id": 10772403712,
+    "place_id": 106505494394351,
+    "published": "2026-10-22 ~13:28Z by Aiden (Publish to Roblox as a new experience); Private not yet verified",
+    "evidence": "Aiden confirmed in chat 2026-10-22 that the Studio window \"music game\" is HYPE DROP; Studio log 0.744.0.7441077_20261022T132426Z_Studio_43973_last.log 13:28:02Z: PublishToDifferentGame dstPlaceId=106505494394351, dstUniverse=10772403712"
+  },
+  "next": "Aiden: approve the 5 anthem lyrics (#35) and generate the Prologue and Club songs from the sheets; answer #30 (questionnaire) and #31 (YuE2 rights). Then cycle 6: the music intake tooling (intake.luau, analyze.mjs, music-rows.mjs, content-lint C4/C5) and Chapter 2 (the Festival, DJ FROST), plus the LOW story polish (buglist #33-#55: e.g. the Tour Log scroll #45/#54, the fan visors #47, the arena HUD flash #42). Meshy: 24 credits left under the cap.",
+  "last_action": "2026-10-27 15:00 EDT gate #36 resolved: Aiden saved the music game place with the cycle 5 cast build (Studio log 18:59:56Z; contents checked read-only). 2026-10-27 13:05 EDT cycle 5 (story cast actors) done in Studio: HOOPLA A and KNOX 1 imported as Assets.Rigs.Hoopla/Knox, 6 moves published (Hoopla_Talk 121400055266415, Hoopla_Gasp 126774037730998, Hoopla_Hype 134121348724829, Knox_Block 105144906381429, Knox_Talk 87832088869712, Knox_Yes 97484469602842), and wired in as story actors (run S7, 8 scripts): HOOPLA enters in P2 and hosts P3 and Chapter 1; the real KNOX stands looped with the cyan visor, then blocks, cheers YES and talks when freed. Quality gate met: review 5a PASS, mirror-gate PASS (36 scripts, 1,308,225 B), playtester run 4 PASS (8/8), computer-player run 4 Level completed yes (StoryCleared 2, Record_everybodysonthelist). Not saved yet (gate #36). 2026-10-27 10:15 EDT Meshy 7S-3D done and verified: HOOPLA A and KNOX 1 are rigged characters with 3 clips each (70 credits; ledger 976 / 1,000; balance 221 read by the GM); glbcheck PASS re-run by the GM; story board republished with the 3D renders. Not imported into Studio yet. 2026-10-27 09:35 EDT gate #34 resolved: Aiden picked HOOPLA A and KNOX 1 and approved the 3D for both; the Meshy 3D run (phase 7S-3D) started. 2026-10-27 09:20 EDT gate #33 resolved: Aiden saved the music game place with the story build (Studio log 13:19:38Z; contents checked read-only, 36 scripts equal to src-mirror). 2026-10-27 06:20 EDT overnight story build done in Studio (cycle 4, night 1; Aiden asleep). The Prologue of \"Bring Back the Drop\" plays end to end in Studio: Cold Open on first join, the title (STORY / LIVE ARENA / TOUR LOG), a solo story server on booth 4 with loop pressure (LoopHold), scenes P1-P3 with PIP on stage and the Dialogue box, the anthem with stand-in music, the clear (StoryCleared 1, Record_bringbackthedrop, Tour 1), the chapter menu, Tour Log replays and free play; LIVE ARENA still claims a booth and plays VOLT's boss with his entrance. Quality gate met: reviews 4a + 4b PASS, mirror-gate PASS (36 scripts, schema v2), playtester PASS (Test 7 re-run after the Low animator-cap fix), computer-player Level completed yes. Cycle 2 (Showtime) closed the same night: playtester PASS, computer-player yes. Also done: music prompt packs for all 5 chapters (sheets for Prologue and Club) with lyric review, Meshy 7S story cast concepts (33 credits) on a pick board. Nothing saved to Roblox, staged or published; the story build lives in the open Studio session (gate #33) and in git (src-mirror).",
+  "steps_completed": [
+    "0 setup (2026-10-22, second machine: README, foreman.json, selene/stylua copies, buglist, content/assets.json, tools/front.ps1 + capture.ps1 with -Title (BOM), empty src-mirror/releases/world/ui; gates.test 28/28 + mirror.test 24/24 PASS; mirror-gate refuses the empty mirror as expected)",
+    "pilot P1 (2026-10-22): 3 style reference sheets, 18 credits, waiting on Aiden's pick",
+    "pilot P2-P6 (2026-10-22): speakers Stack + Cone and crowd.FanRig_A with 2 clips pass glbcheck; 3 VOLT faces; 192 / 200 credits",
+    "pilot P7 (2026-10-22, Claude via computer use): 3 meshes imported, 2 fan clips published (118495303063109, 139693873646257) and proven to load",
+    "pilot P8 (2026-10-22): speakers template + GearPreview + FanRig_A socketed by world-builder, verified; 16 ids verified by typed PreloadAsync",
+    "pilot P9 (2026-10-22): measured play session (844x390, 24 and 6 rigs, 100/120/150 BPM); acceptance 1-4, 6, 7, 9 pass, 5 recorded, 8 partial; pilot closed at 192 / 200 credits",
+    "Phase 2 (2026-10-22): 14 gear, deck and headphone meshes generated (266 credits), imported via computer use, socketed by world-builder into 12 templates (world/p2-socket-*.luau), verified by the Game Master (66 ids typed PreloadAsync Success, in-Studio look captured); report 08",
+    "rev 3.1 (2026-10-22): the measured Phase 2 fit folded into the spec by the architect (report 09: C1, C4, C5, B3, screen GUI brief, camera acceptance); 108 as-built checks pass in Studio",
+    "rev 3.1 fixes (2026-10-22): F1 mirror-ball chain (world-builder) and F2 screen GUIs (experience-designer) built and verified in Studio; booth and screens captured at the game camera",
+    "Phase 3 (2026-10-23): FanRig B-D, FanPose A-D, rigged VOLT, 6 Meshy clips (5 published), 4 DJ clips, 8 crowd cards; all ids load; the clip mirroring found, fixed (<Name>_Fixed) and verified; publishing of the fix pending (report 10)",
+    "Phase 3 publishing (2026-10-23, Claude via computer use after Aiden's save and a Studio restart): 7 Meshy clips overwritten with their fixed versions (same ids), Rival_Groove and the 4 DJ clips published; every id fetched back equal to its local clip, the 8 Meshy ids play-tested by limb side (world/p3-play-check-published.luau); 5 new ids verified (114 in total); report 10",
+    "Phase 4 (2026-10-23): arena props and all 5 venues (12 Meshy meshes, 252 credits; 3 neon meshes in code; 4 Pillow images); glbcheck PASS; imported and socketed into Templates.Venues x5 and Templates.Arena (world/p4-socket-*.luau); 64 ids load; report 11",
+    "Phase 0 cycle 1 (2026-10-23 to 2026-10-26): code and world build; 30 scripts, Map 340/900 parts, UI; review PASS (3 rounds), mirror-gate PASS 0 findings, playtester PASS (run 2), computer-player Level completed yes; report 12",
+    "gate #21 (2026-10-26): Aiden saved the place with Phase 0; Studio log \"Saved new changes\" 12:43:02Z; contents checked read-only",
+    "cycle 2 Showtime closed (2026-10-27): review round 3 PASS, mirror-gate PASS, roblox-playtester PASS (reports/c2/roblox-playtester-2-showtime.md), computer-player Level completed yes (reports/c2/computer-player-2-showtime.md)",
+    "cycle 3 paper (2026-10-26): character plan for phases 7-9 (reports/c3/roblox-architect-characters.md)",
+    "cycle 4 story build night 1 (2026-10-27): story spec (reports/c4/roblox-architect-story.md); Meshy 7S 33 credits (4 cast concepts, 3 VOLT clips); music prompt packs for 5 chapters + lyric review; S5 foundation (schema v2 + MIGRATIONS[1], ModeService, StoryService, SetService Scene state, 3 remotes) and S6 client (StoryClient, StoryCast, Dialogue, LoopBar, Looped crowd mood); story props; reviews 4a/4b PASS; mirror-gate PASS 36 scripts; UI pass; roblox-playtester PASS after the Low animator-cap fix; computer-player Story Prologue + arena boss Level completed yes",
+    "gate #33 (2026-10-27): Aiden saved the place with the story build; Studio log \"Saved new changes\" 13:19:38Z; contents checked read-only",
+    "Meshy 7S-3D (2026-10-27): HOOPLA A and KNOX 1 built from Aiden's picks, 70 credits, no rerolls (ledger 976 / 1,000, balance 221): A-pose bodies, meshes (5,907 and 5,903 tris), rigs (1.7 m and 1.9 m, VOLT's 24 bones), clips Hoopla_Talk/Gasp/Hype and Knox_Block/Talk/Yes; glbcheck PASS on both rigs and all 6 clips (re-run by the GM); board republished. Studio import pending (Knox_Block and Knox_Yes need the legs fold); the 30 fps clip FBXs stay in raw/story/clips (git-ignored, this PC only)",
+    "cycle 5 story cast actors (2026-10-27): Meshy 7S-3D (70 cr), Studio import + 6 moves published (reports/c5/import-cast.md), architect addendum (reports/c5/roblox-architect-cast-actors.md), world-builder fit (facing 180, visor offset, deck marks z -29.5), S7 (8 scripts), review 5a PASS, mirror-gate PASS, playtester run 4 PASS, computer-player run 4 Level completed yes",
+    "gate #36 (2026-10-27): Aiden saved the place with the cycle 5 cast build; Studio log \"Saved new changes\" 18:59:56Z; contents checked read-only"
+  ],
+  "waiting_on_aiden": [
+    {
+      "id": 1,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"Clone it here and start HYPE DROP from games/drop/architecture.md revision 2\"): sooner, in parallel; the build started 2026-10-22 on the second machine while Giant Pumpkin continues on the first, instead of waiting for its Drop 5. RESOLVED 2026-10-21 by Aiden in chat (Blueprint now; theme DROP). When should the clicker start: after Giant Pumpkin's Drop 5, or sooner in parallel?",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 2,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-21 by Aiden in chat (HYPE DROP). Pick the title: the bare word DROP reads as a dropper/falling obby in Roblox search (The Dropper, DROPPER HELL, Realistic Phone Drop Test), so the architect recommends HYPE DROP, with Drop the Beat! or Build the Drop as alternatives.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 3,
+      "gate": "universe",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (confirmed the Studio window \"music game\" is HYPE DROP's experience): universe 10772403712 / place 106505494394351 (Studio log, publish at 13:28Z), Studio place name \"music game\". Private status NOT yet verified; the gate #4 settings (Max Players 8, R15 only, Studio API access) NOT yet verified, gate #4 stays open. When the game is scheduled, create its universe once in Studio (Baseplate > Publish to Roblox as a new experience, Private).",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 4,
+      "gate": "studio_ui",
+      "ask": "Experience Settings for the new universe: Places > Max Players 8; Avatar > R15 only; Security > Enable Studio Access to API Services. Read-only check 2026-10-22 (Studio MCP, Edit): Players.MaxPlayers reads 60, so Max Players 8 looks not set yet; R15 and Studio API access are not readable from Edit mode. The public games API hides the experience (title unavailable, isContentRestricted true), consistent with Private but not proof.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 5,
+      "gate": "pricing",
+      "ask": "Create and price 2 game passes (2x Cheers, VIP Booth cosmetic) and 2 developer products (Hype Shot, Crowd Push), then send the 4 ids; and decide whether an auto-tap pass exists at all (architect recommends no).",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 6,
+      "gate": "questionnaire",
+      "ask": "Answer the maturity questionnaire as Minimal: an all-ages DJ stage show with instrumental licensed music, no violence, blood, fear, romance, crude humour, alcohol or smoking; built-in chat only; no paid random items; no paid trading.",
+      "since": "2026-10-21"
+    },
+    {
+      "id": 7,
+      "gate": "spending",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"You have a total limit of 1000. After that we put meshy assets on hold\"): Meshy spending for HYPE DROP is capped at 1,000 credits in total; once reached, Meshy assets go on hold and the rest stays on voxel/Part stand-ins. Read as including the pilot's 192, so 808 credits remain for Phases 2-4 (the stricter reading; if Aiden meant 1,000 on top of the pilot, the cap rises to 1,000 remaining). Plan inside the cap: Phase 2 gear/deck/headphones about 350, Phase 3 characters about 165, then about 290 for Phase 4 picks (arena props first, then the first venues players reach). No second Pro month, no top-up. ASKED 2026-10-22 after the pilot (reports/07-meshy-pilot.md \"Phase 2-5\"): approve a cap of 1,500 more Meshy credits for Phases 2-5 (revised estimate about 1,450: Phase 2 about 560, Phase 3 about 190, Phase 4 about 600, reserve 100). Balance 1,005 covers Phase 2 and most of 3; Phases 4-5 need about 450-500 more (one more Pro month, $20, or a top-up). Alternative: approve Phase 2 only (cap 560) now. Pilot checks not fully passed: #5 no bloom at Threshold 1.6 (fallback: Neon parts carry the glow), #8 partial (re-capture G5 after the booth deck, arena and venues exist). PARTLY RESOLVED 2026-10-22 by Aiden in chat (\"Approved: Meshy Pro ($20) and the pilot, capped at 200 credits.\"): Meshy Pro ($20) and the pilot approved, capped at 200 credits. Phase 2-5 spending (about 1,400 more credits, a second Pro month) is NOT yet approved: it is asked again after the pilot's acceptance. Still open: whether this Meshy account is shared with Giant Pumpkin; Meshy's terms for preset animations. Approve Meshy for HYPE DROP: a Pro plan ($20, 1,000 credits) now for the pilot (cap 200 credits) and Phase 2 (about 515), then a second Pro month or Premium ($40) for Phases 3-5 (about 870); total cap 1,600 credits, about $40. Set MESHY_API_KEY as a user environment variable on the build machine (never in the repo), say whether this Meshy account is shared with Giant Pumpkin, and confirm Meshy's terms allow the preset animation clips in a commercial Roblox experience.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 8,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"VOLT face 2 (screen face)\"): DJ VOLT = face 2 screen face (art/meshy/concepts/volt-2.jpg, Meshy task 01a164aa-7758-739f-b388-4cdc469ba5a7). PARTLY RESOLVED 2026-10-22 by Aiden in chat (\"C\"): style reference = sheet C \"crisp chrome\" (art/meshy/style/style-ref.jpg, Meshy task 01a16499-79b3-7098-b8c5-66a5bf317340). Still open: 1 of 3 DJ VOLT faces (P6, generated 2026-10-22: 1 retro dome, 2 screen face, 3 headphone head; art/meshy/concepts/volt-1..3.jpg, board https://claude.ai/artifact/GMFDLk9Bw12iAF8apr8ci3). Two art picks in the pilot: 1 of 3 'Afterglow smooth' style reference sheets (it steers every asset) and 1 of 3 DJ VOLT faces; everything else follows the style bible, with your veto on each phase's contact sheet.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 9,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"I'll do the Ctrl+M imports myself. Universe 10772403712 is owned by my own account.\"): import path (b), Aiden runs the Ctrl+M imports himself; universe 10772403712 is owned by Aiden's own user account (not a group), so every mesh, image and animation must be uploaded by his user account. Choose the import path: (b, recommended) you run batched Ctrl+M 3D imports (Upload on) and Asset Manager image imports, about 6 sessions and 2.5 h in total; or (a) create an Open Cloud API key limited to Assets read/write for the experience's creator so Claude uploads static meshes and images (this needs a reviewed Foreman change first). Also tell us who owns universe 10772403712 (your user or a group): every upload and animation must come from that same creator.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 10,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-22 by Claude via computer use at Aiden's request (\"Run the import session in Studio and get the two animation ids\"): speakers.Stack, speakers.Cone and crowd.FanRig_A imported into \"music game\" (uploaded as Aiden); Crowd_Groove = 118495303063109 (6.17 s), Crowd_Cheer = 139693873646257 (1.87 s), both load and play on FanRig_A's Animator. Place not saved (imports live in the open Studio session; all ids recorded in meshes.json). 2026-10-22 Aiden asked Claude to run this session instead (\"You do the import session next and send the two animation ids\"). Blocked: this Claude session has no computer-use tools, and the Roblox_Studio MCP cannot import meshes, rigs or animations or publish animations (upload_image takes images only); Open Cloud uploads are outside the pilot limits. Either Aiden turns on Computer use in the Claude desktop app (Settings > This computer > Computer use) and Claude drives Import 3D and the Animation Editor, or Aiden runs the steps himself. READY 2026-10-22: the files are prepared and the exact steps are in reports/07-meshy-pilot.md \"P7\": import glb/speakers.Stack.glb, glb/speakers.Cone.glb and glb/crowd.FanRig_A.glb (Rig Type Custom) into \"music game\", import clips/Crowd_Groove.fbx and clips/Crowd_Cheer.fbx onto the fan in the Animation Editor, publish both as yourself, and send the 2 animation ids. Pilot session on the build machine (about 30 min): Ctrl+M import the speaker Stack and Cone GLBs and the crowd fan rig (Rig Type Custom), import the 2 fan clips onto the rig in the Animation Editor, Publish to Roblox as the experience owner, and send the 2 animation ids.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 11,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-23 by Claude via computer use after Aiden's \"saved\" and a Studio restart (under \"Start Phase 3 character production here\"): every Phase 3 clip is published: Crowd_Groove 118495303063109, Crowd_Cheer 139693873646257, Crowd_Dance 113694513312937, Crowd_FistPump 117994724084245, Crowd_Jump 78709597426690, Rival_Wave 74923014671643, Rival_Bow 95379079645577 (overwritten with the fixed clips, ids unchanged); new: Rival_Groove 128169389493795, DJ_Groove 70952347430168, DJ_ArmsUp 71846183578902, DJ_Point 140708412138666, DJ_Hush 122484338904505. Each id fetched back equal to its local clip and the eight Meshy clips play-tested by limb side (world/p3-play-check-published.luau). PARTLY DONE 2026-10-23 by Claude via computer use under Aiden's \"Start Phase 3 character production here\": 5 Meshy clips published (Crowd_Dance 113694513312937, Crowd_FistPump 117994724084245, Crowd_Jump 78709597426690, Rival_Wave 74923014671643, Rival_Bow 95379079645577); still to publish after the Studio restart: the 7 mirror fixes as overwrites (same ids), Rival_Groove_Fixed and the 4 DJ clips. Phase 3 animation publishing (about 45 min): publish 6 more Meshy library clips (crowd and DJ VOLT) and the 4 DJ clips Claude authors in ServerStorage.AnimSaves (DJ_Groove, DJ_ArmsUp, DJ_Point, DJ_Hush) as the experience owner, and send the 10 ids. Note 2026-10-22: the pilot showed Claude can run these Studio steps through computer use (P7), so this may need only Aiden's OK, not his time.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 12,
+      "gate": "studio_ui",
+      "ask": "Only if the MCP cannot set it: in the Properties panel set Lighting > Technology to Future (the PBR metal and emissive materials need it; weaker devices fall back automatically).",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 13,
+      "gate": "live_publish",
+      "ask": "Before HYPE DROP is ever made public: play the Private build on a 2 GB Android phone (Adreno 610 / Mali-G52 class) with Roblox Settings > Performance Stats on, through a Showcase booth view and a headline drop, and confirm at least 30 FPS in the booth view and 25 FPS in the wide shot.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 14,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (new Meshy key saved with set-meshy-key.ps1; Roblox_Studio added at local scope; a fresh session loads both): meshy_check_balance 1,197 through the MCP, list_roblox_studios shows \"music game (placeId: 106505494394351)\". PARTLY RESOLVED 2026-10-22 by Aiden in chat: (1) new Meshy key saved with set-meshy-key.ps1 and verified (balance 1,197); the running session's Meshy server must be reconnected to pick it up. (2) Roblox_Studio still not approved. Pilot blocked before any spend (2026-10-22): (1) the Meshy API rejects the key in the meshy-mcp-server entry of ~/.claude.json (401; the stored value is only 16 characters, so it looks truncated). Create a new key at meshy.ai/developers/keys, put the whole key in that entry (claude mcp remove + add with MESHY_API_KEY), and restart Claude Code. (2) The project MCP server Roblox_Studio (.mcp.json) is not approved for C:\\Users\\aiden\\LifeIsRoblox, so this session has no Studio tools; approve it when Claude Code asks at the next start (or /mcp in a claude terminal). Then restart the pilot session.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 15,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"saved\"): place saved with the pilot templates and the Phase 2 templates (Gear x10, GearPreview x10, Booth.DJDeck, Accessories.DJHeadphones) in it; the Animation Editor was closed (no RBX_MICROBONE_NODES). The save also caught the 14 raw Phase 2 imports and a P2_Inspect model still in Workspace while world-builder finished checking, so one more save after its cleanup is needed. Save the place: in the \"music game\" Studio window, close the Animation Editor first (its bone helpers RBX_MICROBONE_NODES sit in Workspace while it is open), then File > Save to Roblox. This keeps the pilot's imported meshes (in ServerStorage.Templates.Gear.speakers, ReplicatedStorage.Assets.GearPreview and Assets.Crowd.FanRig_A) and the P8 templates; nothing else in the place changed. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 16,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-22 by Aiden in chat (\"saved\"): the place is saved with the final Phase 2 templates (checked in Studio right after, read-only: Workspace holds only Baseplate, Camera, SpawnLocation and Terrain; Templates.Gear x11, GearPreview x11, Templates.Booth.DJDeck, Assets.Accessories.DJHeadphones and Assets.Crowd.FanRig_A present). Save the place once more: in the \"music game\" Studio window, File > Save to Roblox. Since your last save world-builder removed the 14 raw Phase 2 imports and its P2_Inspect/P2_Preview scenes from Workspace, so the templates are final (Templates.Gear x11 with speakers, GearPreview x11, Booth.DJDeck, Accessories.DJHeadphones) and Workspace holds only Terrain, Baseplate, SpawnLocation and Camera. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 17,
+      "gate": "genre",
+      "ask": "UPDATED 2026-10-23: the board now also shows the Phase 3 characters and the Phase 4 venues and arena (Studio renders); a reroll comes from the 145 credits left inside the 1,000 limit (about 21 for a textured piece). Phase 2 contact sheet (optional veto): the board https://claude.ai/artifact/GMFDLk9Bw12iAF8apr8ci3 shows the 14 gear pieces and the whole booth rendered in Studio. Say \"looks good\", or name a piece to redo (a reroll costs about 21 credits of the 542 left). Nothing else waits on it.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 18,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-23 by Aiden in chat (\"saved\", the save asked for in #19, which covers this one). Save the place once more (File > Save to Roblox in the \"music game\" window): the revision 3.1 template fixes (the longer mirror-ball chain and the 8 rebuilt screen layouts in the LED panel and jumbotron templates) exist only in the open Studio session. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-22"
+    },
+    {
+      "id": 19,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-23 by Aiden in chat (\"saved\"): after the save Claude restarted Studio (Window > Reset Layout), the place reopened with all Phase 3 work in it (checked through the MCP: Assets.Crowd 8 templates, Assets.Rigs.Volt, Templates.Gear 11, GearPreview 11, every clip in RBX_ANIMSAVES, Workspace.DJ_R15Rig) and the Clip Editor opened again; the clip fix is published (#11). Save the place now (File > Save to Roblox in the \"music game\" window); this also covers #18. It holds today's Phase 3 work that exists only in the open session: Assets.Crowd.FanRig_B-D and FanPose_A-D, Assets.Rigs.Volt, the fixed clips and the DJ clips in ServerStorage.RBX_ANIMSAVES, Workspace.DJ_R15Rig. After the save, Studio is restarted (Claude can do it) because its Clip Editor stopped opening, then Claude publishes the clip fix. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-23"
+    },
+    {
+      "id": 20,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-23 by Aiden in chat (\"saved\"): the place is saved with the Phase 4 templates (checked in Studio right after, read-only: Templates.Venues garage 3, club 4, festival 3, stadium 6, space 3 parts, each with its VenueId; Templates.Arena Barricade, SkyHead, WingTower, Lattice, CrowdStrip1, CrowdStrip2; MaterialVariant ClubDanceTiles; the earlier gear, booth, crowd and rig templates unchanged; RBX_ANIMSAVES with the DJ clips in the editor's entry; Workspace holds only Baseplate, Camera, DJ_R15Rig, SpawnLocation and Terrain). Save the place (File > Save to Roblox in the \"music game\" window). The Phase 4 templates (ServerStorage.Templates.Venues with the 5 venues, Templates.Arena) and the club floor's MaterialVariant exist only in the open Studio session; the save also keeps the RBX_ANIMSAVES tidy-up from the Phase 3 publishing. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-23"
+    },
+    {
+      "id": 21,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-26 by Aiden in chat (\"Saved: I pressed File > Save to Roblox in the music game window\"): Studio's log shows \"Saved new changes in \"music game\" to Roblox.\" at 12:43:02Z (StudioSavePlaceToCloud 1.7 s); checked in Studio right after, read-only: 30 scripts, 703,981 bytes (equal to src-mirror), Workspace.Map 340 parts, 8 booths, 12 Fx templates, 184 UI objects, the templates present, no AgentHelpers and no DevHooks. Save the place (File > Save to Roblox, or Ctrl+S, in the \"music game\" window). Phase 0 is in it: the 30 scripts, Workspace.Map with the arena and 8 booths, the lighting, sound and Fx templates, and the polished UI. The Team Create session has been autosaving versions (PlaceVersion 112 at the end of the cycle), but a save marks this as the version to keep. The play-test helpers are already removed. Saving is not publishing: the experience stays Private.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 22,
+      "gate": "studio_ui",
+      "ask": "Keep Studio rendering during play-tests. When the display sleeps (15 min idle on AC), Studio stops rendering and the play-test agents' input no longer reaches the game. The studio's display hold (decisions.md 2026-09-27: a time-boxed SetThreadExecutionState loop, no setting changed) was refused this cycle by Claude Code's auto-mode safety check. Either allow that hold for play-tests (a permission rule for it), or set Windows to keep the display on while plugged in during build days. Until then each play-test starts with a computer-use mouse move over Studio and must finish within about 15 minutes.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 23,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-26 by Aiden in chat (\"I saved the music game place (File > Save to Roblox).\"): Studio log 2026-10-26T19:34:00Z \"Saved new changes in \\\"music game\\\" to Roblox.\"; checked right after: 30 scripts 844,607 B (S3 Phase 2 commit), ShowGui, 18 Fx templates, 42 clips in RBX_ANIMSAVES. A mid-cycle safety save; the cycle-end save is a new ask. Original ask: Save the music game place (File > Save to Roblox) once the Showtime build is verified. Cycle 2's script, GUI, FX and animation-data changes live only in the open Team Create session until then. Saving is not publishing; the experience stays Private.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 24,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-26 by Aiden in chat (\"yes go with default\": B, hologram print; Balance.Showtime.VenueBuildStyle stays Print, calls 2-4 stay the Game Master's defaults). Optional board call 1 (https://claude.ai/artifact/62dERTEn7GLQJk8AmYYFDi): how the new venue builds itself. B, hologram print, is the default being built; say A (door and crane) and Balance.Showtime.VenueBuildStyle flips to Shutter. Calls 2-4 are the Game Master's defaults (ticker close-up, count-in in the ring, fan parties at 100,000 and 1,000,000).",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 25,
+      "gate": "spending",
+      "ask": "DEFERRED 2026-10-27 by Aiden in chat (Meshy: \"Story first\"): the 127 credits go to the story cast first; Phase 7 waits for a cap raise. Approve Meshy Phase 7 (THE PIT, reports/c3/roblox-architect-characters.md) inside the current 1,000-credit cap: 67 credits planned for 2 crowd archetypes (a white puffer jacket with a pom-pom beanie; a smaller fan in a star-hood onesie), 3 shared crowd clips and 2 signature moves; at most 99 if the clip fit test or the tint probe fails, plus a 28-credit reroll reserve, so 1,000 is never passed. Optional: veto either archetype on the contact sheet (silence means go). Runs after cycle 2 closes and the place is saved; the offline prep (concept prompt, clip GIF previews) can start at once.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 26,
+      "gate": "spending",
+      "ask": "Phase 8 (RIVAL CIRCUIT: DJ FROST, a fluffy yeti, and DJ PLUME, a drum major, rotating with VOLT; each with an entrance, groove, comic defeat, bow, victory dance, boss track and tap pattern) needs 114 credits including a 20% reserve (94 planned), in two blocks of 57. What Phase 7 leaves counts first: on the plan path FROST fits inside the cap and PLUME needs +54 (cap 1,054); in Phase 7s worst case +86 (cap 1,086). Choose: raise +54/+86, FROST only (0-29 more), or 0 (both ship as pixel-portrait rivals with their own boss tracks). Look picks (2 concepts each) and names come later as their own ask.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 27,
+      "gate": "spending",
+      "ask": "Phase 9 (SHOW CREW) needs 110 credits over the cap including reserves (91 planned): an MC host on the LED wall before headline drops (+57) and two backup dancers who join your drops from Bass Stacks LV 5 (+53); either alone, or 0 (the dancers ship as two classic fans in crew colours, no host). The Meshy account holds 324 credits (2026-10-27): the planned calls of all three phases (252) fit; only if every reserve were spent would it run up to 27 short, and a top-up is not approved.",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 28,
+      "gate": "pricing",
+      "ask": "Question only, no design change: should any character ever be sellable (for example a cosmetic pass that picks your crowd look or adds a dance crew)? The character plan keeps every character free and earned by play; answer no or design it later. Related, still open from #7: confirm Meshy terms allow its preset animation clips in a commercial Roblox experience (14 clips in use today; phases 7-9 would add about 20).",
+      "since": "2026-10-26"
+    },
+    {
+      "id": 29,
+      "gate": "spending",
+      "ask": "RESOLVED 2026-10-27 by Aiden in chat (\"Story first (Recommended)\"): about 122 of the 127 Meshy credits left under the 1,000 cap go to the story cast: MC HOOPLA (host block + Talk/Gasp, ~63), KNOX the Club bouncer (~50) and new VOLT moves (~9). Concept images first; the 3D mesh, rig and clips for HOOPLA and KNOX wait for Aiden to pick each look.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 30,
+      "gate": "questionnaire",
+      "ask": "Amend the maturity questionnaire answers (#6) for the story build: music now includes AI-generated sung story anthems (lyrics written by T-Interactive, reviewed for Minimal), and the story adds occasional mild fear (cartoon peril: crowds frozen by a villain robot DJ's loop, a mentor captured and freed; no violence, weapons, injury or horror). Confirm the Minimal answers still hold.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 31,
+      "gate": "live_publish",
+      "ask": "Before any public release: confirm YuE2 (and GROOVE) allow commercial use of generated music as an individual creator (YuE2 weights are CC BY-NC with a creator permission to monetize outputs), and keep a copy of the licence version used.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 32,
+      "gate": "studio_ui",
+      "ask": "Story mode uses reserved solo servers through TeleportService, which never works in Studio. Once the story build is verified: save, publish the Private place (Alt+P), and play STORY once in the Roblox app to prove the teleport, the save handover and a rejoin.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 33,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-27 by Aiden in chat (\"I saved the music game place (File > Save to Roblox).\"): Studio log 2026-10-27T13:19:38Z \"Saved new changes in \\\"music game\\\" to Roblox.\"; contents checked read-only after the save (36 game scripts, 1,273,643 B, equal to src-mirror at 0217f56; ModeService, StoryService, StoryClient, StoryCast, TitleGui and the 3 story remotes present; ServerStorage.AgentHelpers' 2 test modules were saved too and are removed before any stage). The story build passed every check overnight (reviews, mirror-gate, playtester, computer-player). Save the music game place (File > Save to Roblox) in the open Studio window: the 4 new story scripts, the changed scripts, TitleGui, the Dialogue, the LOOP bar, the 3 new remotes and the story props exist only in that session until then (every script is mirrored in git). Saving is not publishing; the experience stays Private.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 34,
+      "gate": "genre",
+      "ask": "RESOLVED 2026-10-27 by Aiden in chat (\"HOOPLA A, KNOX 1. Go ahead with the 3D for both.\"): looks HOOPLA A (human host) and KNOX 1 (shaved head, short beard); no name veto, so the story names and the Ch.2 capture change stand; the 3D spend (A-pose body, mesh, rig, 3 clips each; about 70 credits, ceiling 94 under the 1,000 cap) is approved. Optional veto (silence means go): the story names MC HOOPLA, PIP, KNOX, DJ FROST, DJ PLUME, the Forever Loop and Loop Towers passed a name search (MC HOOPLA is near Mario Party's MC Ballyhoo; FROST and PLUME together spell Palworld's Frostplume). One story change for originality: at the end of Chapter 2, HOOPLA is looped while out-shouting the loop on the mic so the crowd can escape, instead of jumping in front of a beam (too close to Trolls World Tour). Also pick HOOPLA's and KNOX's looks on the board (art/board-story).",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 35,
+      "gate": "genre",
+      "ask": "Approve the 5 sung anthem lyrics before generating takes: music/prompts/<chapter>.json (copy-paste sheets for the Prologue and the Club in music/prompts/prologue.sheet.md and club.sheet.md). luau-reviewer checked them for a young audience (reports/c4/luau-reviewer-lyrics.md; its fixes are applied, check-pack.mjs passes). The cast names are sung, so generate after the name veto (#34) has passed.",
+      "since": "2026-10-27"
+    },
+    {
+      "id": 36,
+      "gate": "studio_ui",
+      "ask": "RESOLVED 2026-10-27 by Aiden in chat (\"I saved the music game place (File > Save to Roblox).\"): Studio log 2026-10-27T18:59:56Z \"Saved new changes in \\\"music game\\\" to Roblox.\"; contents checked read-only after the save (36 game scripts, 1,308,225 B, equal to src-mirror; Assets.Rigs.Hoopla and Rigs.Knox present; RBX_ANIMSAVES Hoopla 8 and Knox 9 sequences). Save the music game place (File > Save to Roblox) after the cycle 5 cast-actor build: Assets.Rigs.Hoopla and Rigs.Knox, the RBX_ANIMSAVES Hoopla/Knox entries and the 8 changed scripts (36 scripts, 1,308,225 B, all mirrored in git) exist only in the open Studio session until then. The 6 moves are already published on your account. Saving is not publishing; the experience stays Private.",
+      "since": "2026-10-27"
+    }
+  ],
+  "hook": "Tap on the beat to hype your crowd until the beat DROPS and the arena erupts; every upgrade is new stage gear that joins the show.",
+  "kits_used": [],
+  "part_budget": 700,
+  "max_players": 8,
+  "board": {
+    "url": "https://claude.ai/artifact/MgUqyKzhQMikPuby8JBt5S",
+    "file": "T-Interactive/games/drop/art/board/index.html",
+    "spec": "T-Interactive/games/drop/experience-spec.md",
+    "directions": [
+      "A Afterglow (neon club, ring, hush)",
+      "B Mainstage (festival, lane, countdown)"
+    ],
+    "pick": "A Afterglow"
+  },
+  "open_design_choices": [],
+  "decisions": [
+    "2026-10-21 Aiden: title HYPE DROP",
+    "2026-10-21 Aiden: look A Afterglow (neon club after dark, beat ring, the hush, dark glass HUD)",
+    "2026-10-21 Aiden: booking a venue keeps your gear (overrules the blueprint reset)",
+    "2026-10-22 Aiden: start the build now from architecture.md revision 2, on the second machine in parallel with Giant Pumpkin (not after its Drop 5)",
+    "2026-10-22 Aiden: art is \"Smooth Meshy everywhere\" (gear, venues, arena, crowd and characters are smooth PBR Meshy meshes), over a hybrid with a rigid crowd and over voxelized Meshy; a HYPE DROP-only exception to the 2026-09-24 voxel rule; implemented by the architecture revision 3 delta (reports/06), the 16 voxel models become stand-ins and shape references",
+    "2026-10-22 Aiden: Meshy Pro ($20) and the pilot approved, capped at 200 credits; Phase 2-5 spending is asked again after the pilot's acceptance",
+    "2026-10-22 Aiden: import path (b), Aiden runs the Ctrl+M 3D imports and Asset Manager image imports himself (no Open Cloud key, no Foreman change)",
+    "2026-10-22 Aiden: universe 10772403712 is owned by Aiden's own user account (not a group); every mesh, image and animation is uploaded by that account",
+    "2026-10-22 Aiden: style reference sheet C \"crisp chrome\" (tight bevels, glossy violet-graphite panels, chrome truss and frames, magenta/cyan glow strips) steers every Meshy asset; thin truss and frame members are kept chunky in real meshes to stay inside the triangle caps",
+    "2026-10-22 Aiden: DJ VOLT face 2 \"screen face\" (rounded-square chrome head, dark glass screen face with pixel cyan shades and a magenta pixel grin, gold lightning-bolt quiff); Aiden asked Claude to run the P7 import session and publish the 2 fan clips",
+    "2026-10-22 Aiden: Meshy total limit 1,000 credits for HYPE DROP (\"You have a total limit of 1000. After that we put meshy assets on hold\"); read as including the pilot (808 left); after the cap, Meshy assets are on hold",
+    "2026-10-26 Aiden: \"Yes, reopen the music game place here and continue the Phase 0 cycle; the other session can be closed\" (after RCC-276 closed our session on 2026-10-23); and \"continue where we left off\" after the usage-limit pause",
+    "2026-10-27 Aiden: story \"Bring Back the Drop\" with a real villain (\"If the enemy is friendly that somewhat defeats the purpose\"): VOLT's Forever Loop, Loop Towers, PIP and HOOPLA looped, a countdown, VOLT defeated (no redemption), a Season 2 hook",
+    "2026-10-27 Aiden: a solo Story mode (reserved servers, same place) and the multiplayer arena; intro on first join, chapter scenes, a Tour Log; schema v2 approved with shared progression (store name stays HypeDropPlayer_v1)",
+    "2026-10-27 Aiden: music generated by Aiden with YuE2 from prompts we write (style tags + section-tagged lyrics); one sung anthem per chapter plus instrumentals",
+    "2026-10-27 Aiden: Meshy \"Story first\" (about 122 of the 127 credits left under the cap); concepts first, 3D only after his look picks",
+    "2026-10-27 Aiden: story cast looks HOOPLA A (human host) and KNOX 1 (shaved head, short beard); go ahead with the 3D for both (\"HOOPLA A, KNOX 1. Go ahead with the 3D for both.\"); no name veto"
+  ],
+  "architecture_revision": 2,
+  "last_cycle": {
+    "phase": "cycle 5 story cast actors (HOOPLA and KNOX as real rigs)",
+    "number": 5,
+    "started": "2026-10-27T13:40Z",
+    "finished": "2026-10-27T17:05Z",
+    "duration_min": 205,
+    "duration_note": "one daytime run with Aiden present (picks, the 3D go, the import go)",
+    "steps_completed": [
+      "1 load state",
+      "2 architecture (TYPE C addendum)",
+      "3 creation (Meshy 3D, Studio import + publish, world-builder fit, S7)",
+      "4 review 5a PASS",
+      "4b UI: skipped (no UI change)",
+      "5 mirror + mirror-gate PASS + playtester run 4 PASS",
+      "6 computer-player run 4: Level completed yes",
+      "7 record, commit, push",
+      "8 stage: skipped (place save pending, gate #36; nothing staged or published)"
+    ],
+    "agents_called": {
+      "general-purpose": "3 (Meshy runner, Studio import runner, mirror helper)",
+      "roblox-architect": 1,
+      "world-builder": 1,
+      "luau-scripter": "1 (S7, two phases)",
+      "luau-reviewer": 1,
+      "roblox-playtester": 1,
+      "computer-player": 1
+    },
+    "mcp_calls_estimate": "about 15 by the Game Master plus the agents' own (the import runner made about 390 tool calls, with computer use)",
+    "context_estimate": "estimate: Game Master about 0.4M tokens this cycle; agents about 4.6M in total (their own counters)",
+    "notes": "Published to Aiden's account: 2 meshes, 8 texture maps, 6 animations (approved). Saved by Aiden 18:59Z (gate #36); nothing staged or published. AgentHelpers still installed. GraphicsTexture on Low is now 83.6 MB (cap 160)."
+  },
+  "stats": {
+    "total_scripts": 36,
+    "script_bytes": 1308225,
+    "total_parts_map": 340,
+    "showcase_parts_server": 588,
+    "last_playtest": "PASS (reports/c5/roblox-playtester-4-cast.md, 2026-10-27, Tests 1-8)",
+    "last_play": "Level completed: yes (reports/c5/computer-player-4-cast.md, 2026-10-27: Prologue + Chapter 1 with HOOPLA and KNOX, StoryCleared 2)",
+    "last_gate_run": "PASS, 0 findings (reports/c5/gate.json, 2026-10-27T16:01Z, 36 scripts)",
+    "last_mirror": "2026-10-27, placeVersion 153, 36 scripts, 1,308,225 B",
+    "last_stage": null,
+    "low_graphics_texture_mb": 83.6
+  },
+  "story_spec": "T-Interactive/games/drop/reports/c4/roblox-architect-story.md",
+  "music": "T-Interactive/games/drop/music/README.md",
+  "story_board": {
+    "url": "https://claude.ai/artifact/UL1bh88CUxop79i31eDkrM",
+    "file": "T-Interactive/games/drop/art/board-story/index.html",
+    "pick": "HOOPLA A, KNOX 1 (Aiden, 2026-10-27)"
+  }
+}

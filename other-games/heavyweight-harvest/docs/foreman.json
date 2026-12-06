@@ -1,0 +1,10 @@
+{
+  "name": "giant-pumpkin script mirror",
+  "srcDir": "src-mirror",
+  "blockOn": [
+    "critical",
+    "high"
+  ],
+  "dataSchemaFile": "src-mirror/ServerScriptService/Services/PlayerSchema.luau",
+  "notes": "Read by `node T-Interactive/pipeline/foreman.mjs mirror-gate T-Interactive/games/giant-pumpkin`. Paths are relative to this folder. The one-shot game Giant Pumpkin (2026-10-10); never point this at gamemaster/."
+}
