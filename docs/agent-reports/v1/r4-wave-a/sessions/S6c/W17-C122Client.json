@@ -1,0 +1,3 @@
+Client chunk WorldProbe.Run:Invoke("Client", "C122Client", "town", 1) after t122End (which cleared WorldProbeTown and wrote the "town" mark), 0.5 s after:
+{"id":"C122Client","seen":1,"done":true,"passed":[""],"fails":[]}
+ev C122Client: H("clientEvidence", {id = "C122Client", json = <that JSON>}) -> {"ok":true,"id":"C122Client"} | UTC 2026-11-30T09:21:59Z

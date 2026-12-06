@@ -1,0 +1,510 @@
+{
+ "version": 1,
+ "family": "hats",
+ "cell": 512,
+ "cells": {
+  "W0A_Hat_PumpkinHat": {
+   "sheet": 1,
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  },
+  "W0A_Hat_Beanie": {
+   "sheet": 1,
+   "x": 512,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  },
+  "W0A_Hat_KnightHelm": {
+   "sheet": 1,
+   "x": 0,
+   "y": 512,
+   "w": 512,
+   "h": 512
+  },
+  "W0A_Hat_Crown": {
+   "sheet": 1,
+   "x": 512,
+   "y": 512,
+   "w": 512,
+   "h": 512
+  },
+  "W0A_Hat_FlameHalo": {
+   "sheet": 2,
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  }
+ },
+ "sheets": {
+  "1": {
+   "file": "wear_hats_1.png",
+   "pixelSha1": "618d172d4b568852c7f372e1e3b3dc29f05cba46",
+   "fileSha1": "8a4a258626b301ba8247137c5dcff41b2920a9de"
+  },
+  "2": {
+   "file": "wear_hats_2.png",
+   "pixelSha1": "748c437978c72081c0354b647ea2623fe0d90d3e",
+   "fileSha1": "886441e60d23361f5016030c148c24ecb6231f4e"
+  }
+ },
+ "frame": "Roblox axes in the frame of the part each piece rides on, origin at the seat (offset): +X the character's right, +Y up, -Z its front.",
+ "budget": {
+  "Hat": 1500,
+  "Cape": 1000,
+  "Outfit": 3800
+ },
+ "glowCap": {
+  "Common": 0.0,
+  "Uncommon": 0.0,
+  "Rare": 0.0,
+  "Epic": 0.04,
+  "Legendary": 0.08,
+  "Mythic": 0.12
+ },
+ "pieces": [
+  {
+   "key": "W0A_Hat_PumpkinHat",
+   "kind": "Hat",
+   "group": "W0A_Hat_PumpkinHat",
+   "slot": "Head",
+   "part": "Head",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.887,
+    1.272,
+    1.887
+   ],
+   "centre": [
+    0.0,
+    0.094,
+    0.0
+   ],
+   "tris": 739,
+   "target": 1300,
+   "rarity": "Common",
+   "hidesHair": true,
+   "voxel": "Head_PumpkinHat",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "a4d8b3bd44a5c7e3b78d91d256156972f7b73bff",
+   "pxPerStud": 80.8,
+   "name": "Pumpkin Hat",
+   "pool": "Wood",
+   "direction": "A",
+   "components": [
+    {
+     "name": "rind",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "stem",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "curled leaf",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ]
+  },
+  {
+   "key": "W0A_Hat_Beanie",
+   "kind": "Hat",
+   "group": "W0A_Hat_Beanie",
+   "slot": "Head",
+   "part": "Head",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.636,
+    1.0766,
+    1.636
+   ],
+   "centre": [
+    0.0,
+    0.0962,
+    0.0
+   ],
+   "tris": 642,
+   "target": 1300,
+   "rarity": "Common",
+   "hidesHair": true,
+   "voxel": "Head_Beanie",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 512,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "d49e2a2cac6a5b86436c2fbaf4726df678c35989",
+   "pxPerStud": 142.2,
+   "name": "Beanie",
+   "pool": "Wood",
+   "direction": "A",
+   "components": [
+    {
+     "name": "crown",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "turned cuff",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "pompom",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ]
+  },
+  {
+   "key": "W0A_Hat_KnightHelm",
+   "kind": "Hat",
+   "group": "W0A_Hat_KnightHelm",
+   "slot": "Head",
+   "part": "Head",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.7284,
+    1.6042,
+    1.7796
+   ],
+   "centre": [
+    0.0,
+    -0.6598,
+    -0.0256
+   ],
+   "tris": 949,
+   "target": 1400,
+   "rarity": "Rare",
+   "hidesHair": true,
+   "voxel": "Head_KnightHelm",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 0,
+    "y": 512,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "1d4dfa60bfa3150c8a770e521ac34af451efb918",
+   "pxPerStud": 89.5,
+   "name": "Knight Helm",
+   "pool": "Wood + Gem",
+   "direction": "A",
+   "components": [
+    {
+     "name": "bucket",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "crown plate",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "face plate",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "visor straps",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "bands",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "rivets",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "visor rivets",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ]
+  },
+  {
+   "key": "W0A_Hat_Crown",
+   "kind": "Hat",
+   "group": "W0A_Hat_Crown",
+   "slot": "Head",
+   "part": "Head",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.758,
+    0.6597,
+    1.758
+   ],
+   "centre": [
+    0.0,
+    0.0202,
+    0.0
+   ],
+   "tris": 1442,
+   "target": 1300,
+   "rarity": "Legendary",
+   "hidesHair": false,
+   "voxel": "Head_Crown",
+   "glowShare": 0.0177,
+   "sheet": 1,
+   "cell": {
+    "x": 512,
+    "y": 512,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "072d8fc3843a1005254c24918b3f16365c1cd2fb",
+   "pxPerStud": 128.8,
+   "name": "Crown",
+   "pool": "Gem",
+   "direction": "A",
+   "components": [
+    {
+     "name": "band",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "rims",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "points",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "finials",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "velvet cap",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "orb",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "bezels",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "gems",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": null,
+     "matchYield": false
+    }
+   ]
+  },
+  {
+   "key": "W0A_Hat_FlameHalo",
+   "kind": "Hat",
+   "group": "W0A_Hat_FlameHalo",
+   "slot": "Head",
+   "part": "Head",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.8372,
+    0.6367,
+    1.839
+   ],
+   "centre": [
+    0.0181,
+    0.3106,
+    -0.0131
+   ],
+   "tris": 902,
+   "target": 1300,
+   "rarity": "Mythic",
+   "hidesHair": false,
+   "voxel": "Head_FlameHalo",
+   "glowShare": 0.049,
+   "sheet": 2,
+   "cell": {
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "7f214c6b80f6f6dfa43e790c5a6ef6c906b88540",
+   "pxPerStud": 120.8,
+   "name": "Flame Halo",
+   "pool": "Gem",
+   "direction": "A",
+   "components": [
+    {
+     "name": "ring",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "flames",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "flame cores",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": "flicker: the Neon cores pulse in size (0.92-1.08) and brightness on a 1.6 s loop, each a little out of step",
+     "matchYield": false
+    }
+   ]
+  }
+ ],
+ "layouts": {
+  "W0A_Hat_PumpkinHat": {
+   "areaCard": 18.28,
+   "areaOther": 2.46,
+   "pxPerStud": 80.7836839556694,
+   "pxPerStudLow": 80.7836839556694,
+   "cardCharts": 27,
+   "charts": 39,
+   "swatches": 3,
+   "fill": 0.825,
+   "stacked": 0,
+   "hidden": 53
+  },
+  "W0A_Hat_Beanie": {
+   "areaCard": 8.27,
+   "areaOther": 0.85,
+   "pxPerStud": 142.23064228892326,
+   "pxPerStudLow": 116.37052550911905,
+   "cardCharts": 20,
+   "charts": 27,
+   "swatches": 1,
+   "fill": 0.84,
+   "stacked": 0,
+   "hidden": 43
+  },
+  "W0A_Hat_KnightHelm": {
+   "areaCard": 21.34,
+   "areaOther": 1.18,
+   "pxPerStud": 89.49877873063087,
+   "pxPerStudLow": 89.49877873063087,
+   "cardCharts": 20,
+   "charts": 25,
+   "swatches": 2,
+   "fill": 0.775,
+   "stacked": 140,
+   "hidden": 18
+  },
+  "W0A_Hat_Crown": {
+   "areaCard": 8.8,
+   "areaOther": 0.05,
+   "pxPerStud": 128.8313913345337,
+   "pxPerStudLow": 105.40750200098212,
+   "cardCharts": 51,
+   "charts": 56,
+   "swatches": 1,
+   "fill": 0.745,
+   "stacked": 0,
+   "hidden": 25
+  },
+  "W0A_Hat_FlameHalo": {
+   "areaCard": 7.82,
+   "areaOther": 0,
+   "pxPerStud": 120.75043112039566,
+   "pxPerStudLow": 98.79580728032373,
+   "cardCharts": 36,
+   "charts": 36,
+   "swatches": 3,
+   "fill": 0.726,
+   "stacked": 0,
+   "hidden": 28
+  }
+ }
+}

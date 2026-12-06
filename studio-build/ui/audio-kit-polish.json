@@ -1,0 +1,2496 @@
+{
+  "note": "VoxelWars polish sound kit (slice 4), experience-designer, 2026-11-04. NOBODY HAS HEARD ANY OF THIS: every pick is by its listing, or for engine sounds by the file name alone, so expect a swap round. Each id and alternate was checked in the VoxelWars Studio place in the Edit data model: a Sound was made, ContentProvider:PreloadAsync answered Success, IsLoaded read true and TimeLength is the 'seconds' here. Every Sound was destroyed and none remains. Controls: a made-up rbxasset path and rbxassetid://1 both answered Failure, so Success means something. An Edit load does not prove a live server or a phone. Uploaders are from MarketplaceService:GetProductInfo Creator.Name. Real TimeLength often runs shorter than the listing's Duration line.",
+  "fieldNotes": {
+    "volume": "Sound.Volume. Heard level is this times the group level.",
+    "speed": "Sound.PlaybackSpeed. Changes pitch too.",
+    "gap": "Least seconds between two plays of this row from one source. 0 means no limit.",
+    "space": "2D plays in SoundService; 3D plays from a part with RollOffMode InverseTapered, rollMin and rollMax in studs (a voxel is 3).",
+    "self2D": "Optional. true: the local player's own use plays 2D at this volume, other characters play 3D with this row's roll-off, so your own never gets lost.",
+    "jitter": "Optional. Random speed spread per play, 0.06 means plus or minus 6 percent, so repeats do not machine-gun.",
+    "stopAfter": "Optional. Fade out and stop this many seconds into the sound, in about 0.05 s: the file runs longer than the moment needs. A row with this cannot use PlayLocalSound, which leaves no handle.",
+    "loaded": "true means the Edit check above passed."
+  },
+  "groups": {
+    "Music": {
+      "level": 0.35,
+      "why": "Sits well under everything, and under talk. Heard level comes to about 0.13 to 0.16."
+    },
+    "Ambience": {
+      "level": 0.6,
+      "why": "Beds and placed loops. Under combat, over music up close."
+    },
+    "Sfx": {
+      "level": 1,
+      "why": "Combat 0.45 to 0.75 reads over steps 0.22 to 0.3."
+    },
+    "Ui": {
+      "level": 1,
+      "why": "Left at 1 so existing rows moved here keep today's loudness."
+    }
+  },
+  "music": {
+    "crossfadeSeconds": 2,
+    "restBetweenRepeatsSeconds": [
+      15,
+      30
+    ],
+    "restWhy": "These are library cues with endings, not loops, and no one can check the seam. Letting a cue end, then a short rest under the ambience, hides the seam and tires less than a hard repeat. If that is more work than it earns, Looped = true is the fallback.",
+    "duck": "Fade the Music group to half while the chest cutscene runs. Fade match music out over 0.5 s when Victory or Defeat plays.",
+    "hubBeds": "AmbWind and AmbCrickets fade with MusicHub and play only in the hub.",
+    "toggles": "Music toggle mutes the Music group only. Sound toggle mutes Ambience, Sfx and Ui. Session only.",
+    "preload": "Do not put Music or Amb rows through the blocking Sfx.Preload list; start them when needed."
+  },
+  "limits": {
+    "steps": "Skip other players' steps past rollMax. At most 8 3D step voices at once; drop the farthest.",
+    "mining": "BlockMine follows the swing, capped by its gap of 0.22 s.",
+    "placedLoops": "At most 6 AmbFire, AmbPortal and AmbGenerator loops playing at once; pause those past rollMax."
+  },
+  "families": {
+    "Wool": "wool",
+    "Bed": "wool",
+    "TNT": "wool",
+    "Clay": "stone",
+    "EndStone": "stone",
+    "Obsidian": "stone",
+    "Cobble": "stone",
+    "Stone": "stone",
+    "Brick": "stone",
+    "Quartz": "stone",
+    "Bedrock": "stone",
+    "Barrier": "stone",
+    "Wood": "wood",
+    "Planks": "wood",
+    "Log": "wood",
+    "Chest": "wood",
+    "Grass": "grass",
+    "Leaves": "grass",
+    "Dirt": "dirt",
+    "Gravel": "dirt",
+    "Sand": "sand",
+    "Snow": "sand",
+    "Glass": "glass"
+  },
+  "familiesByMaterial": {
+    "Grass": "grass",
+    "LeafyGrass": "grass",
+    "Ground": "dirt",
+    "Pebble": "dirt",
+    "Mud": "dirt",
+    "Sand": "sand",
+    "Snow": "sand",
+    "WoodPlanks": "wood",
+    "Wood": "wood",
+    "Fabric": "wool",
+    "Glass": "glass",
+    "Ice": "glass",
+    "Cobblestone": "stone",
+    "Slate": "stone",
+    "Marble": "stone",
+    "Brick": "stone",
+    "Limestone": "stone",
+    "Basalt": "stone",
+    "Concrete": "stone",
+    "SmoothPlastic": "stone",
+    "Plastic": "stone",
+    "Neon": "stone",
+    "ForceField": "stone"
+  },
+  "familyFallback": "stone",
+  "familyNotes": "Placed blocks are real Parts with Material from Blocks.luau, so Humanoid.FloorMaterial tells the family for steps. For place, break and mine use the block id from the Part's Block attribute. No block and no hub floor is metal, so metal has no family. Barrier is invisible and listed only so the table is complete. SmoothPlastic, Plastic and Neon are hub floors with no surface of their own, read as stone.",
+  "rows": [
+    {
+      "key": "MusicHub",
+      "id": "rbxassetid://1840449775",
+      "seconds": 159.74,
+      "volume": 0.45,
+      "speed": 1,
+      "group": "Music",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": true,
+      "gap": 0,
+      "what": "A Pastoral Setting, KPM Main Series. Title only: the store listing has no description, so mood and no vocals are unproven. A library cue with an ending, not made to loop.",
+      "uploader": "APMOfficial",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://1839388492",
+          "uploader": "APMOfficial",
+          "seconds": 96.75,
+          "what": "Acoustic Morning. Title only.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9045766377",
+          "uploader": "APMOfficial",
+          "seconds": 152.22,
+          "what": "Gymnopedie No. 1. Listing says solo piano, slow, so this is the one hub option whose listing proves no vocals. May read as sad.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://80175683173365",
+          "uploader": "DistrokidOfficial",
+          "seconds": 105.48,
+          "what": "Moonlit Forest Breeze. DISTROKIDOFFICIAL, MUSIC ONLY, AIDEN'S CHOICE. Title only, vocals unproven.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "MusicMatch",
+      "id": "rbxassetid://1842314686",
+      "seconds": 149.89,
+      "volume": 0.38,
+      "speed": 1,
+      "group": "Music",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": true,
+      "gap": 0,
+      "what": "Team Work (a), KPM 1000 LP Series. Listing: light easy-going theme, album about energy, action and achievement, genre Corporate. A cue with an ending, not made to loop.",
+      "uploader": "APMOfficial",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://1840939562",
+          "uploader": "APMOfficial",
+          "seconds": 207.07,
+          "what": "Journey Of Adventure (a). Title only. 207 s, the slowest to repeat.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://1840445372",
+          "uploader": "APMOfficial",
+          "seconds": 123.9,
+          "what": "Outward Bound (A). Title only.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://88606749349996",
+          "uploader": "DistrokidOfficial",
+          "seconds": 111.33,
+          "what": "Keep It Up. DISTROKIDOFFICIAL, MUSIC ONLY, AIDEN'S CHOICE. Title only, vocals unproven.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "AmbWind",
+      "id": "rbxassetid://9116258071",
+      "seconds": 75.77,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": true,
+      "gap": 0,
+      "what": "Hub bed. Leaves rustle, wind through trees, soft crackling, gusts swelling, some birds. Not tagged Loop in the listing: expect a seam.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9116258282",
+          "uploader": "ProSoundEffects",
+          "seconds": 87.38,
+          "what": "Same set, take 2, longer. Not tagged Loop.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114057104",
+          "uploader": "ProSoundEffects",
+          "seconds": 37.38,
+          "what": "Desert wind, light whistley gusts. Drier, less tree-like. Not tagged Loop.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "AmbCrickets",
+      "id": "rbxassetid://9112764891",
+      "seconds": 63.5,
+      "volume": 0.22,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": true,
+      "gap": 0,
+      "what": "Hub bed. Crickets, heavy activity, night, rural, forest. Tagged Loop in the listing. Kept low because the listing says heavy.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9112764558",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.01,
+          "what": "Crickets at night, constant chirping, tagged Loop, listing mentions a distant freeway.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125485532",
+          "uploader": "ProSoundEffects",
+          "seconds": 83.14,
+          "what": "Desert at dusk: crickets, birds, a dove. Not tagged Loop.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "AmbFire",
+      "id": "rbxassetid://9112780462",
+      "seconds": 42.75,
+      "volume": 0.8,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 36,
+      "loop": true,
+      "gap": 0,
+      "what": "Fireplace, crackly, constant burning flame. Tagged Loop. Place on each brazier or forge fire, not on every lantern.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9112780193",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.01,
+          "what": "Same set, take 1, tagged Loop.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9112780438",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.01,
+          "what": "Same set, take 2, tagged Loop.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "AmbPortal",
+      "id": "rbxassetid://9125636597",
+      "seconds": 27.02,
+      "volume": 0.7,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "3D",
+      "rollMin": 9,
+      "rollMax": 75,
+      "loop": true,
+      "gap": 0,
+      "what": "Stand-in: no portal listing exists. Magic glow, constant, pulsing warbled hum, ringing, long soft surges. Not tagged Loop.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9116392411",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.01,
+          "what": "Magic glow, swirling tones, ringing swells, resonant hum, keening. Not tagged Loop.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125515916",
+          "uploader": "ProSoundEffects",
+          "seconds": 45.73,
+          "what": "Eastern wind, resonant humming ambience, chimes, glowing hum, deep swells. Not tagged Loop.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "AmbGenerator",
+      "id": "rbxassetid://9116389876",
+      "seconds": 21.25,
+      "volume": 0.6,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 48,
+      "loop": true,
+      "gap": 0,
+      "what": "Stand-in: no game-generator listing exists. Magic glow, constant, deep ticking bassy hum, soft slow surging. Not tagged Loop. Bass may vanish on a phone speaker.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9112889082",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.01,
+          "what": "Transformer hum, steady buzz, the one option tagged Loop. Plainer and harsher.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9116389843",
+          "uploader": "ProSoundEffects",
+          "seconds": 18.02,
+          "what": "Same set as the pick, 18 s. Not tagged Loop.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "KeeperClink",
+      "id": "rbxassetid://9125361455",
+      "seconds": 0.59,
+      "volume": 0.5,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "3D",
+      "rollMin": 9,
+      "rollMax": 75,
+      "loop": false,
+      "gap": 0.25,
+      "what": "Anvil hit, ringing metal clink, blacksmith, sharp dinging impact (full name Blacksmith 12). One strike by its listing.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9125361323",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.67,
+          "what": "Same set (Blacksmith 10). One strike by its listing.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113133597",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Same set (Blacksmith 6).",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepGrass1",
+      "id": "rbxasset://sounds/grass.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound. No listing exists, so the file name is all we have.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9120062960",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.43,
+          "what": "Tip toe, slow footsteps foley or light foliage brush onto grass.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9120063512",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.57,
+          "what": "Same set, take 15.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepGrass2",
+      "id": "rbxasset://sounds/grass2.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound, second grass file. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9120063512",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.57,
+          "what": "Tip toe onto grass, take 15.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepGrass3",
+      "id": "rbxasset://sounds/grass3.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound, third grass file. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9120062960",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.43,
+          "what": "Tip toe onto grass, take 8.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepStone1",
+      "id": "rbxasset://sounds/stone.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound. No listing exists, so the file name is all we have.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9118249853",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.67,
+          "what": "Robot footstep on concrete, take 18. The closest licensed step on hard floor; may clank.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9118250616",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.66,
+          "what": "Same set, take 24.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepStone2",
+      "id": "rbxasset://sounds/stone2.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound, second stone file. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9118250616",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.66,
+          "what": "Robot footstep on concrete, take 24.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepStone3",
+      "id": "rbxasset://sounds/stone3.mp3",
+      "seconds": 0.6,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine sound, third stone file. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9118249853",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.67,
+          "what": "Robot footstep on concrete, take 18.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepWood1",
+      "id": "rbxassetid://9120880314",
+      "seconds": 0.69,
+      "volume": 0.3,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in: the library has no human step on wood. Wood grab, hand and body, muted thuds, soft but firm, some clothing scrape.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "stopAfter": 0.32,
+      "alts": [
+        {
+          "id": "rbxassetid://9125816969",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.54,
+          "what": "Robot footstep on wood, take 14. Literally a step on wood; may clank.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125817599",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.55,
+          "what": "Same set, take 24.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepWood2",
+      "id": "rbxassetid://9120880564",
+      "seconds": 0.67,
+      "volume": 0.3,
+      "speed": 1.2,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in, same set as StepWood1, take 19.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "stopAfter": 0.32,
+      "alts": [
+        {
+          "id": "rbxassetid://9125817599",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.55,
+          "what": "Robot footstep on wood, take 24.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepDirt1",
+      "id": "rbxassetid://9118598279",
+      "seconds": 0.38,
+      "volume": 0.26,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in: rock hit dirt, close deep thunking impact with crackling debris. A rock, not a foot, so it may sound heavy.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9118598469",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.43,
+          "what": "Same set, take 15.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114658169",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.61,
+          "what": "Gravel shovel and scrape, rocks crunch. More gravel, less thump.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepDirt2",
+      "id": "rbxassetid://9118598470",
+      "seconds": 0.35,
+      "volume": 0.26,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in, same set as StepDirt1, take 16.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9118598729",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.35,
+          "what": "Same set, take 20.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepWool1",
+      "id": "rbxassetid://9114523161",
+      "seconds": 0.45,
+      "volume": 0.3,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Foot stomp on a hard carpeted floor. Real foot on real carpet, but the listing says multiple, so it may hold more than one thud.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9114523345",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.45,
+          "what": "Same set, take 3.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114523358",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.47,
+          "what": "Same set, take 4.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepWool2",
+      "id": "rbxassetid://9114523351",
+      "seconds": 0.46,
+      "volume": 0.3,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Same set as StepWool1, take 2.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9114523345",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.45,
+          "what": "Same set, take 3.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepSand1",
+      "id": "rbxassetid://9118768256",
+      "seconds": 0.75,
+      "volume": 0.24,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in: sand impacts, loose, sharp hits. Also Snow.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "stopAfter": 0.35,
+      "alts": [
+        {
+          "id": "rbxassetid://9125965053",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.78,
+          "what": "Snow impact, stomping and jumping, semi-deep. Heavier.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114658169",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.61,
+          "what": "Gravel shovel and scrape.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepSand2",
+      "id": "rbxassetid://9118768193",
+      "seconds": 0.69,
+      "volume": 0.24,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Stand-in, same set as StepSand1, take 5.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "stopAfter": 0.35,
+      "alts": [
+        {
+          "id": "rbxassetid://9125965053",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.78,
+          "what": "Snow impact, stomping and jumping.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepGlass1",
+      "id": "rbxasset://sounds/ice.mp3",
+      "seconds": 0.6,
+      "volume": 0.22,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine ice file, used for glass. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9114597147",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Glass clinks, bar glasses.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "StepGlass2",
+      "id": "rbxasset://sounds/ice2.mp3",
+      "seconds": 0.6,
+      "volume": 0.22,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Engine ice file, second. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.06,
+      "alts": [
+        {
+          "id": "rbxassetid://9114597147",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Glass clinks, bar glasses.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "Jump",
+      "id": "rbxasset://sounds/action_jump.mp3",
+      "seconds": 0.34,
+      "volume": 0.22,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.2,
+      "what": "Engine jump sound, the one players already know. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxasset://sounds/action_get_up.mp3",
+          "uploader": "engine",
+          "seconds": 0.57,
+          "what": "Engine get-up sound.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113534108",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.69,
+          "what": "Body pats, cloth movement. A clothing rustle instead of a jump sound.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "LandSoft",
+      "id": "rbxasset://sounds/action_jump_land.mp3",
+      "seconds": 0.26,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.2,
+      "what": "Engine landing sound. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9113480917",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.38,
+          "what": "Body fall thud, take 1, played quieter.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114523161",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.45,
+          "what": "Foot stomp on carpet.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "LandHard",
+      "id": "rbxassetid://9113481839",
+      "seconds": 0.83,
+      "volume": 0.55,
+      "speed": 0.9,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.25,
+      "what": "Body fall on a wood floor, interior.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9113480917",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.38,
+          "what": "Body fall, impact, thud, slide. Shortest in the set.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113477522",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.95,
+          "what": "Body fall on a mat, foley.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "Hurt",
+      "id": "rbxasset://sounds/ouch.ogg",
+      "seconds": 0.33,
+      "volume": 0.5,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.35,
+      "what": "Engine voice sound. No listing, and the name is the only clue.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxasset://sounds/oof.ogg",
+          "uploader": "engine",
+          "seconds": 0.33,
+          "what": "Engine oof.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113520887",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.45,
+          "what": "Body hit only, no voice.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "Death",
+      "id": "rbxasset://sounds/uuhhh.mp3",
+      "seconds": 0.33,
+      "volume": 0.6,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 10,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0,
+      "what": "Engine oof, the id ui/audio-kit.json already named. Not yet a Meta.Audio row.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxasset://sounds/oof.ogg",
+          "uploader": "engine",
+          "seconds": 0.33,
+          "what": "The newer engine oof.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113481839",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.83,
+          "what": "Body fall on wood, no voice.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "SwingSword",
+      "id": "rbxassetid://9126013644",
+      "seconds": 0.46,
+      "volume": 0.45,
+      "speed": 1.05,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Swish, medium high end, sharp, swords, fast punches, take 13. Shortest of the takes checked.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9126013382",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.48,
+          "what": "Same set, take 11.",
+          "loaded": true
+        },
+        {
+          "id": "rbxasset://sounds/swordslash.wav",
+          "uploader": "engine",
+          "seconds": 0.65,
+          "what": "Engine sword slash, today's Kill sound.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "SwingFist",
+      "id": "rbxassetid://9120729007",
+      "seconds": 0.65,
+      "volume": 0.35,
+      "speed": 1.2,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 40,
+      "loop": false,
+      "gap": 0.15,
+      "what": "Whoosh, tennis racket, heavy punches, arm swings, midrange.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9120729339",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.72,
+          "what": "Same set, take 7.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9120728815",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.67,
+          "what": "Same set, take 1.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "HitSword",
+      "id": "rbxassetid://9113500009",
+      "seconds": 0.83,
+      "volume": 0.75,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Body hit with a metal handle, metal impact. Meaty, not bloody by its listing.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9113500863",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.54,
+          "what": "Body hit, metal pipe impact, take 8.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9119747120",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.68,
+          "what": "Sword impact, multiple metal hits: may hold more than one.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "HitFist",
+      "id": "rbxassetid://9113520887",
+      "seconds": 0.45,
+      "volume": 0.7,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Body hit, chin hit with a rubber glove.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9117969584",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.49,
+          "what": "Punch kit, whappy chin sock, beefy hit.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113534108",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.69,
+          "what": "Body pats, cloth hits. Softer.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "HitArmour",
+      "id": "rbxassetid://9119072660",
+      "seconds": 0.74,
+      "volume": 0.6,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Shield clang as hit by a metal sword, hubcap.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9119744718",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.4,
+          "what": "Sword draw and clang, sharp metallic clinking.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125426391",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.43,
+          "what": "Cast iron grate, metal on metal.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BowDraw",
+      "id": "rbxassetid://9125407249",
+      "seconds": 1.04,
+      "volume": 0.45,
+      "speed": 1.04,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.5,
+      "what": "Bow stretches, wood creaking, take 8. 1.04 s at speed 1, so it matches the 1 s pull.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9125407239",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.12,
+          "what": "Same set, take 7.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125405163",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Same set, take 1, shorter.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BowRelease",
+      "id": "rbxassetid://9126013382",
+      "seconds": 0.48,
+      "volume": 0.55,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.1,
+      "what": "Short sword swish instead.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "stopAfter": 0.7,
+      "alts": [
+        {
+          "id": "rbxassetid://9113166361",
+          "uploader": "ProSoundEffects",
+          "seconds": 2.74,
+          "what": "Same set, take 3.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113166206",
+          "uploader": "ProSoundEffects",
+          "seconds": 2.57,
+          "what": "Stand-in: no short bow twang exists. Arrow out, close launch, whooshing pass by, airy. Long, so cut it.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "ArrowHitBlock",
+      "id": "rbxassetid://9118598469",
+      "seconds": 0.43,
+      "volume": 0.55,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Rock hit dirt, deep thunk.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9116189678",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.78,
+          "what": "Same set, take 3.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9116189404",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.6,
+          "what": "Stand-in: every arrow hit in the library starts with its flight, so it would land late. Knife dropping to dirt, soft muted thunk, clank at the tail.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "ArrowHitPlayer",
+      "id": "rbxassetid://9113533810",
+      "seconds": 1.01,
+      "volume": 0.7,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Stand-in, for the same reason as ArrowHitBlock. Body pats, hits and grabs, cloth hits.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "jitter": 0.05,
+      "stopAfter": 0.5,
+      "alts": [
+        {
+          "id": "rbxassetid://9113518407",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.59,
+          "what": "Body hit a wooden wall, some cloth rustle.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113500863",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.54,
+          "what": "Body hit, metal pipe.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceGrass",
+      "id": "rbxassetid://9120062960",
+      "seconds": 0.43,
+      "volume": 0.45,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Tip toe, placement of an object onto grass, take 8.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9120063512",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.57,
+          "what": "Same set, take 15.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakGrass",
+      "id": "rbxassetid://9114515257",
+      "seconds": 1.27,
+      "volume": 0.6,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Foliage crunchy rustle. Bigger.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "stopAfter": 0.6,
+      "alts": [
+        {
+          "id": "rbxassetid://9114518386",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.31,
+          "what": "Same set, take 4.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114518233",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.93,
+          "what": "Foliage movement, light rustle, small branch.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineGrass",
+      "id": "rbxasset://sounds/grass3.mp3",
+      "seconds": 0.6,
+      "volume": 0.32,
+      "speed": 1.25,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Reuse: engine grass file, sped up, as the tick.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9120062960",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.43,
+          "what": "Tip toe onto grass, take 8.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceDirt",
+      "id": "rbxassetid://9118598469",
+      "seconds": 0.43,
+      "volume": 0.45,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Rock hit dirt, deep thunking impact, take 15.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9120950231",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.7,
+          "what": "Wood pole pounded on soft dirt.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9118616114",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.78,
+          "what": "Rock impact dirt, hard muted thud.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakDirt",
+      "id": "rbxassetid://9114083260",
+      "seconds": 0.9,
+      "volume": 0.6,
+      "speed": 1.05,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Same set, take 1.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9114083746",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.76,
+          "what": "Dirt dig, dirt thrown from a shovel, take 12.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114109952",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.26,
+          "what": "Dirt impacts, wood hits clay, debris.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineDirt",
+      "id": "rbxassetid://9118598729",
+      "seconds": 0.35,
+      "volume": 0.32,
+      "speed": 1.2,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Rock hit dirt, take 20.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9118598279",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.38,
+          "what": "Same set, take 14.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114657970",
+          "uploader": "ProSoundEffects",
+          "seconds": 1,
+          "what": "Gravel shovel and scrape, take 1.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceStone",
+      "id": "rbxassetid://9118616114",
+      "seconds": 0.78,
+      "volume": 0.45,
+      "speed": 1.15,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Rock impact dirt, hard muted thud.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9118617342",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.86,
+          "what": "Rock impact, large hit and scrape.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9118587494",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.39,
+          "what": "Rock drop on concrete, take 2.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakStone",
+      "id": "rbxassetid://9118588165",
+      "seconds": 1.15,
+      "volume": 0.6,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Rock drop on concrete, drops and breaks, take 10.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9119050772",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.17,
+          "what": "Shale break, crackling rock, multiple hits.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9125869797",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.08,
+          "what": "Rock drops, smashes, cinder block.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineStone",
+      "id": "rbxassetid://9114084427",
+      "seconds": 0.99,
+      "volume": 0.32,
+      "speed": 1.2,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Stand-in: no single pick on stone. Dirt digging with a pick, some metal ring on impact. Long, so cut it.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "stopAfter": 0.3,
+      "alts": [
+        {
+          "id": "rbxassetid://9119596406",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.11,
+          "what": "Statue chisel, hard hits, chip away.",
+          "loaded": true
+        },
+        {
+          "id": "rbxasset://sounds/stone3.mp3",
+          "uploader": "engine",
+          "seconds": 0.6,
+          "what": "Engine stone file, reused.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceWood",
+      "id": "rbxassetid://9126267413",
+      "seconds": 0.63,
+      "volume": 0.45,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Wood hit, giant wood beam, dull thuds and knocks. Same id as CrateShake, already verified.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9126266712",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.56,
+          "what": "Cast iron knock against wood, same id as CrateOpen.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9120950231",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.7,
+          "what": "Wood pole pounded on dirt.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakWood",
+      "id": "rbxassetid://9120962910",
+      "seconds": 0.83,
+      "volume": 0.6,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Wood snap, crack, splinter, take 2.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9120962912",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.11,
+          "what": "Same set, take 1.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9120965373",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.03,
+          "what": "Wood splinter, crack, break, take 2.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineWood",
+      "id": "rbxassetid://9120813044",
+      "seconds": 0.49,
+      "volume": 0.32,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Wood chops, exterior, sharp cracking strikes.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9120809592",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.5,
+          "what": "Wood chopping, exterior, single hit, take 27. Listing mentions distant birds and chimes.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9120811299",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.55,
+          "what": "Same set, take 14.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceWool",
+      "id": "rbxassetid://9113534108",
+      "seconds": 0.69,
+      "volume": 0.45,
+      "speed": 1.05,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Body pats, cloth hits, take 24. The closest soft cloth thud.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9113533810",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.01,
+          "what": "Same set, take 16.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114523345",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.45,
+          "what": "Foot stomp on carpet, take 3.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakWool",
+      "id": "rbxassetid://9113533383",
+      "seconds": 0.85,
+      "volume": 0.6,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Stand-in: no fabric tear that suits. Body pats, cloth hits, take 12.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9113533810",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.01,
+          "what": "Same set, take 16.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9117373366",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.87,
+          "what": "Pillow and blanket grabbed and pulled. Long.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineWool",
+      "id": "rbxassetid://9114523358",
+      "seconds": 0.47,
+      "volume": 0.32,
+      "speed": 1.3,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Foot stomp on carpet, take 4, sped up as a soft tick.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9114657218",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.93,
+          "what": "Grass shears, metal snip, long springy decay. A snip, since shears are wool's tool.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113533383",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.85,
+          "what": "Body pats, cloth hits.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceSand",
+      "id": "rbxassetid://9118768193",
+      "seconds": 0.69,
+      "volume": 0.45,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Sand impacts, loose, sharp hits, take 5. Also Snow.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9125965053",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.78,
+          "what": "Snow impact, stomping.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114658169",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.61,
+          "what": "Gravel shovel and scrape.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakSand",
+      "id": "rbxassetid://9118770616",
+      "seconds": 1.97,
+      "volume": 0.6,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Sand silt, soft falling with some clumps. Filed under Cartoon. Long, so cut it.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "stopAfter": 0.7,
+      "alts": [
+        {
+          "id": "rbxassetid://9118770617",
+          "uploader": "ProSoundEffects",
+          "seconds": 2.38,
+          "what": "Same set, take 2.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9118771226",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.21,
+          "what": "Sand slide, long skids, take 7.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineSand",
+      "id": "rbxassetid://9118768256",
+      "seconds": 0.75,
+      "volume": 0.32,
+      "speed": 1.25,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Reuse: sand impacts, take 4, sped up.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "stopAfter": 0.3,
+      "alts": [
+        {
+          "id": "rbxassetid://9118768193",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.69,
+          "what": "Same set, take 5.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockPlaceGlass",
+      "id": "rbxassetid://9114597147",
+      "seconds": 0.75,
+      "volume": 0.45,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 60,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Glass clinks, bar glasses. Listing mentions air conditioning in the room.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9116200093",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.13,
+          "what": "Knock on glass, studio window.",
+          "loaded": true
+        },
+        {
+          "id": "rbxasset://sounds/ice3.mp3",
+          "uploader": "engine",
+          "seconds": 0.6,
+          "what": "Engine ice file.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockBreakGlass",
+      "id": "rbxassetid://9114593501",
+      "seconds": 1.14,
+      "volume": 0.6,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 8,
+      "rollMax": 70,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Glass brick, glass shard.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxasset://sounds/glassbreak.wav",
+          "uploader": "engine",
+          "seconds": 1.58,
+          "what": "Engine glass break.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114591567",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.22,
+          "what": "Glass breaks, hits and bounces, debris shards.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "BlockMineGlass",
+      "id": "rbxasset://sounds/ice3.mp3",
+      "seconds": 0.6,
+      "volume": 0.32,
+      "speed": 1.3,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 6,
+      "rollMax": 50,
+      "loop": false,
+      "gap": 0.22,
+      "what": "Reuse: engine ice file, sped up.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9116200093",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.13,
+          "what": "Knock on glass.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "Eat",
+      "id": "rbxassetid://9113138343",
+      "seconds": 1.62,
+      "volume": 0.5,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 25,
+      "loop": false,
+      "gap": 1,
+      "what": "Apple chew, bite and chew. The cleanest of the eating sounds by its listing; the others list mouth smacks and saliva.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.04,
+      "alts": [
+        {
+          "id": "rbxassetid://9114225125",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.58,
+          "what": "Eating food, chewing, lips smacking. Listing is less pleasant.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9114224859",
+          "uploader": "ProSoundEffects",
+          "seconds": 5.39,
+          "what": "Eating chips, crunch, chewing. Long.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "EquipSword",
+      "id": "rbxasset://sounds/unsheath.wav",
+      "seconds": 0.73,
+      "volume": 0.35,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 25,
+      "loop": false,
+      "gap": 0.08,
+      "what": "Engine unsheath. No listing.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9119744718",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.4,
+          "what": "Sword draw and clang, sharp metallic clinking.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "EquipBlock",
+      "id": "rbxasset://sounds/snap.wav",
+      "seconds": 0.42,
+      "volume": 0.28,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 25,
+      "loop": false,
+      "gap": 0.08,
+      "what": "Engine snap, today's Equip row at a lower level.",
+      "uploader": "engine",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9120917438",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.49,
+          "what": "Temple block, soft knock.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "EquipTool",
+      "id": "rbxassetid://9125426391",
+      "seconds": 0.43,
+      "volume": 0.3,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 25,
+      "loop": false,
+      "gap": 0.08,
+      "what": "Cast iron grate, metal on metal, take 3. Short metal handling.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9113763590",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.87,
+          "what": "Chain rattle, glassy metal.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "EquipBow",
+      "id": "rbxassetid://9125405163",
+      "seconds": 0.75,
+      "volume": 0.3,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 25,
+      "loop": false,
+      "gap": 0.08,
+      "what": "Bow stretches, wood creaking, take 1.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9125406749",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.79,
+          "what": "Same set, distant, take 4.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "GeneratorPickup",
+      "id": "rbxassetid://9126076030",
+      "seconds": 0.88,
+      "volume": 0.4,
+      "speed": 1.1,
+      "group": "Sfx",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.08,
+      "what": "Synth sparkle tone, high pitch burst ping. Family with Buy and Reveal, which use the same sparkle bells.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "jitter": 0.05,
+      "alts": [
+        {
+          "id": "rbxassetid://9119669225",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.5,
+          "what": "Suction pop, hollow.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9113848518",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.87,
+          "what": "Large metal coin dropped to grass. Listing mentions distant traffic.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "UiHover",
+      "id": "rbxassetid://9119717523",
+      "seconds": 0.23,
+      "volume": 0.14,
+      "speed": 1.3,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.06,
+      "what": "Switch click, on or off, toggle button, take 2. Replaces the clickfast.wav placeholder.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9119717529",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.23,
+          "what": "Same set, take 1.",
+          "loaded": true
+        },
+        {
+          "id": "rbxasset://sounds/switch.wav",
+          "uploader": "engine",
+          "seconds": 0.24,
+          "what": "Engine switch.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "UiClick",
+      "id": "rbxassetid://9120917813",
+      "seconds": 0.5,
+      "volume": 0.4,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Soft impacts on temple blocks, soft resonant clunks. Warm wood, the same family as the kit's knocks.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9120917438",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.49,
+          "what": "Same set, take 1.",
+          "loaded": true
+        },
+        {
+          "id": "rbxasset://sounds/switch.wav",
+          "uploader": "engine",
+          "seconds": 0.24,
+          "what": "Engine switch.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "UiOpen",
+      "id": "rbxassetid://9120917813",
+      "seconds": 0.5,
+      "volume": 0.45,
+      "speed": 0.9,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.1,
+      "what": "Same temple block as UiClick, lower. 0.56 s at this speed, inside the kit's rule that a UI sound stays under 0.6 s.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9119976006",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Temple block, single soft strike. 0.75 s, so past the UI length rule.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9126266458",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.51,
+          "what": "Today's iron knock on wood.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "UiClose",
+      "id": "rbxassetid://9120917438",
+      "seconds": 0.49,
+      "volume": 0.35,
+      "speed": 0.85,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.1,
+      "what": "Temple block, take 1, lower and quieter than UiOpen. 0.58 s at this speed.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxassetid://9119976006",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.75,
+          "what": "Temple block, single soft strike, slowed. Past the UI length rule.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9126266458",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.51,
+          "what": "Today's iron knock on wood.",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "key": "UiTab",
+      "id": "rbxassetid://9120917438",
+      "seconds": 0.49,
+      "volume": 0.32,
+      "speed": 1.15,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Soft impacts on temple blocks, take 1, higher.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "alts": [
+        {
+          "id": "rbxasset://sounds/switch.wav",
+          "uploader": "engine",
+          "seconds": 0.24,
+          "what": "Today's engine switch.",
+          "loaded": true
+        },
+        {
+          "id": "rbxassetid://9119717529",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.23,
+          "what": "Switch click, take 1.",
+          "loaded": true
+        }
+      ]
+    }
+  ],
+  "existingRows": {
+    "UiOpen": {
+      "group": "Ui",
+      "fate": "Replaced on the Polish path; today's row stays for the switch-off path."
+    },
+    "UiClose": {
+      "group": "Ui",
+      "fate": "Replaced on the Polish path; today's row stays for the switch-off path."
+    },
+    "UiTab": {
+      "group": "Ui",
+      "fate": "Replaced on the Polish path; today's row stays for the switch-off path."
+    },
+    "UiHover": {
+      "group": "Ui",
+      "fate": "The placeholder at Config.luau:1091 is replaced."
+    },
+    "Equip": {
+      "group": "Ui",
+      "fate": "Keep: wearing a cosmetic or class in a panel."
+    },
+    "BuyGold": {
+      "group": "Ui",
+      "fate": "Keep: a purchase is a moment and already has its bell."
+    },
+    "BuyGems": {
+      "group": "Ui",
+      "fate": "Keep, as BuyGold."
+    },
+    "Deny": {
+      "group": "Ui",
+      "fate": "Keep."
+    },
+    "CoinTick": {
+      "group": "Ui",
+      "fate": "Keep."
+    },
+    "LevelUp": {
+      "group": "Ui",
+      "fate": "Keep."
+    },
+    "Play": {
+      "group": "Ui",
+      "fate": "Keep."
+    },
+    "MatchFound": {
+      "group": "Ui",
+      "fate": "Keep."
+    },
+    "CountTick": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "CountGo": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "Hit": {
+      "group": "Sfx",
+      "fate": "Stays for the switch-off path and the dummy pop. On the Polish path HitSword, HitFist and HitArmour fire instead, or a hit plays twice."
+    },
+    "Kill": {
+      "group": "Sfx",
+      "fate": "Keep. It follows the hit row, so check they do not blur in the swap round."
+    },
+    "BedBroken": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "Victory": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "Defeat": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "CrateShake": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "CrateOpen": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealCommon": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealUncommon": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealRare": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealEpic": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealLegendary": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "RevealMythic": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "ChestDrop": {
+      "group": "Sfx",
+      "fate": "Keep: the cutscene rows are timed to their moments."
+    },
+    "ChestRattle": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "LockPop": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "LidBurst": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "ItemRise": {
+      "group": "Sfx",
+      "fate": "Keep."
+    },
+    "ui/audio-kit.json HubBed": {
+      "group": "n/a",
+      "fate": "Never became a row. Leave it out: its listing is a morning park with birds, and dusk has AmbWind and AmbCrickets."
+    },
+    "ui/audio-kit.json ShopBell": {
+      "group": "n/a",
+      "fate": "Never became a row. Leave it out of this slice; a fair spot sound for Slice 5 if the stall feels empty."
+    }
+  },
+  "swaps": {
+    "date": "2026-11-05",
+    "by": "Game Master",
+    "why": "reports/v1/audio-measure.md: silent, late or far too loud on the meter. Each old pick now sits in the alternate slot it swapped with, so the sound board still offers it. Nobody has heard either yet.",
+    "rows": [
+      "BowRelease",
+      "BlockBreakGrass",
+      "BlockBreakDirt",
+      "LandHard",
+      "ArrowHitBlock",
+      "BlockPlaceStone"
+    ]
+  }
+}

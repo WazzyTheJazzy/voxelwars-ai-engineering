@@ -1,0 +1,44 @@
+=== REVIEW REPORT ===
+Cycle: VoxelWars PH-2 (live Release 2 v746 bug), phone Locker "PhoneSide" layout, step 4 review of the OFFLINE PREP (nothing applied yet)
+Studio: 43697cd7-1b65-4c63-a916-b959bd245ebe (place "VoxelWars", placeId 102398406188704)
+Report path: T-Interactive/games/voxelwars/reports/v1/luau-reviewer-ph2-a.md (filed by the Game Master from the reviewer's returned report; the transcript file was empty, so the text below is the hand-back as received)
+Architecture: T-Interactive/games/voxelwars/reports/v1/experience-designer-ph2-locker-board.md (EXPERIENCE SPEC sections 1-3, 8, 9, 11, 12) + reports/v1/luau-scripter-ph2-a-prep.md
+Task: review the prepared PhoneSide change in scratchpad\ph2-a (orig\ → new\, 7 ModuleScripts + ui/99) for desktop identity, publish-safe apply order, the three deviations, new code paths, live checks and kid safety
+Scope: MEDIUM — 8 files changed offline. Every changed hunk read in full (8 per-file diffs, 1550 lines, each re-generated from orig\/new\ and matched to the filed diff), all of new WardrobeLayout (268 lines), and the functions around each hunk in Wardrobe, WardrobeStage, WardrobeRules, WardrobeHarness, WardrobeProbe and ui/99. 16 integration points checked (callers of FreeRect, ShotRow, BoxFor, SolveShot, ValidateRows, Debug().sheet, Kept(), setSheet, WatchPhone, DevPlayLock and the K2 paths). Out of scope: unchanged lines of the 7 files (byte-equal to the reviewed mirror ea31de50), and visuals or layout taste.
+Completeness: every changed region read to its end. Unchanged regions equal the mirror (`git diff --no-index` counts match the filed diffs: Theme 182, Wardrobe 25, Harness 32, Layout 19, Probe 71, Rules 97, Stage 13, ui/99 437 changed lines). Studio matches orig\: 155 scripts, each of the 7 targets at its "before" byte count, no "PhoneSide" string in any of them, DevPlayLock nil, no VW_MobileCheckKit or VW_MobileCheck.
+Play session: none (get_studio_state: Edit only). Read only, in Edit.
+
+FOREMAN FINDINGS: 0 received: MIRROR GATE PASSED
+- Checked the evidence: gate-copy\S1..S7 each hold exactly the first n new\ files and orig\ for the rest (cmp, all 49 file positions). gate-copy-S1..S7-output.txt and gate-copy-SheetRollback-output.txt each read MIRROR GATE PASSED, blocking 0, remote-audit 28 handlers / 55 callers, schema-guard v4 b9bec3aff5c16421. The F1 control fires `[LOW ] F1 ...WardrobeLayout.luau`, so the gate is live. ui/99 is a repo chunk and is not gated.
+
+ISSUES: 0 (CRITICAL 0, HIGH 0, MEDIUM 0, LOW 0)
+
+DEVIATIONS FROM THE SPEC'S NUMBERS:
+- #1 CloseButton PhoneSide Position (1,-16,0,4) instead of (1,-16,0,10): ACCEPT. The spec's geometry fails its own R7 (Close at content y 10..54 sits 4 px above the chip row at content y 58, and Look's chips run under Close's x range). y 4 is the top R7 allows, equals today's live phone Close top (Collapsed row (1,-8,0,4)), gives 10 px to the chip row and 50 px to the pill, keeps 46x44 and the K2 name. StageControls (ZIndex 6) draws and takes input above WardrobeList (ZIndex 4). Cost: Close's top sits 6 px above the tab row; a look-pass matter, not a rule. Game Master: record (1,-16,0,4) in spec sections 1 and 3.
+- #2 CardGrid PhoneSide (0,4,0,100) / (1,-8,0,126) instead of (0,8,0,104) / (1,-16,0,118): ACCEPT. Confirmed in Studio: CardGrid UIPadding 4/4/4/4, ScrollBarThickness 4, VerticalScrollBarInset None; a Scale cell is measured inside the padding. In the 400 px column the inner area is 384 x 118 at column (8..392, 104..222); cells 0.5 x 384 - 3 = 189 by 56, exactly spec section 1 and the template width (WardrobeCard {0,189},{0,86}; ItemName X Scale 0.62). The spec's rows give 185 px cells and Bulwark Brigandine (117 > 114.7) would wrap and fail R5. The extra 4 px band is transparent and only touches ActionBar's top at y 226.
+- #3 WardrobeOffer.BackButton keeps its saved (8,8): ACCEPT. Section 3 has no BackButton row; section 1's (8,6) is a 2 px drawing difference. The saved 44x44 ends at y 52, 6 px above Chips at y 58. No R check reads it.
+
+KID SAFETY:
+- Paid grants only in ProcessReceipt at ServerScriptService.Server.Services.ReceiptService:82. No added line names a purchase, prompt, remote, FireServer, DataStore or ProcessReceipt. ProcessReceipt count 1. "PurchaseFinished" only on the server (PassService:225/294, re-checks ownership).
+- PolicyService gated at PolicyGate:37, untouched. The Locker still passes PaidRandomAllowed and PolicyKnown into WardrobeRules.ActionCase unchanged; the odds line still renders in ActionBar.ItemLine, now full width at 384 px.
+- Free text between players: none (the only TextBox is Studio's own MaterialPicker plugin GUI). PH-2 adds no instance.
+- Client-supplied amount/reward/position/outcome: none; no handler added or changed; Store_Buy and Locker_Equip untouched (remote-audit totals identical in all 8 gate states).
+
+VERIFIED CORRECT:
+- Security: no remote, handler, rate-limit or data path touched. WardrobeProbe is Studio-only (MetaUI:3051); WardrobeHarness lives in ServerStorage.VoxelTest. K2 names unchanged; ItemCard_ unchanged; no old Locker name introduced.
+- Data: no data, save, schema or ScreenGui change; schema-guard v4 b9bec3aff5c16421 in every state.
+- Desktop byte-identical in behaviour: Theme.diff removes only 5 comment lines and the one-line ItemNote entry (re-expanded with an identical Collapsed table); the only added `Side =` lines are the new HeaderFill/HeaderLine `{ Visible = true }` (saved Visible true; no script references HeaderFill). Shots: only Wide gains `PhoneSide = { Yaw = 20 }`; Boxes untouched. FreeRect for Side/Sheet unchanged; `Side` set only for PhoneSide. ShotRow is the identity unless free.Side. WardrobeLayout Apply keys unchanged for Side and Sheet. Newly kept properties (CellPadding, MatchLookToggle.State/.Label Position/Size/TextSize, toggle size) are written by no script at run time, so restoring them is a no-op on desktop.
+- Publish-safe APPLY PLAN: every prefix behaves as today (S1 Rules: old callers pass only Side/Sheet; S2 Layout: no PhoneSide tables on the old Theme; S3 Stage: ShotRow present from S1, identity; S4 Wardrobe: phoneLayout() returns "Sheet" for anything but "PhoneSide"; S5 Probe Studio-only; S6 Harness: PHONE_MODE "Sheet", fixtures as before; S7 Theme the only write naming PhoneSide). Unsafe orders named correctly. A publish mid-apply ships DevPlayLock inertly (no script reads it).
+- Rollback: rollback-sheet\Theme.luau differs from new\ only at `PhoneMode = "Sheet",`; its gate copy passes; behaviour is v746's sheet with the header stripe hidden (intended, not byte-identical to v746 on phones); the reverse full restore is the exact-v746 path and passes through S6..S0, all gate-proven.
+- New code paths: renderTray pill in PhoneSide and Sheet Expanded, tray Visible a kept property; match switch allowed in PhoneSide; setSheet guard makes Handle, Act("Handle"), Act("Stage") and the drag inert; stage tap needs Expanded, never set in PhoneSide; Debug().sheet nil in PhoneSide. WardrobeLayout Apply restores every kept value before applying a row set, so a PhoneSide/Side flip while open restores exactly; Leave restores all. WardrobeStage solve() and stepCamera's Focus are the only places a Shots row reaches BoxFor/SolveShot. ValidateRows covers the new rows; the new Theme yields 0 new problems.
+- Checks are live: each ui/99 control runs against the sheet or an undone row and controlFailed requires all of them (R1 sheet shares > 50; R2 59%; R3 124/125; R4 raw Wide row fits=false; R5 134 px cell; R6 header rows undone, both drawn; R7 Close at y -20; R8-R10 today's controls). The PhoneSide block refuses a Theme-before-code state. ui/99 creates only what its header says, and destroys its frames and kit. Harness keeps Phone772Sheet when PhoneMode ≠ "Sheet". C133PhoneSide checks Layout, Sheet nil, list height, Handle hidden, inert acts, touch off; its TouchOn control re-applies by a phone flip.
+- Conventions: `--!strict` line 1, LF only, no BOM, final LF, return last; StyLua and Selene clean; named constants; largest Source 126,709 bytes.
+- Performance: no new loops or connections; ShotRow clones one small table per frame only while the Wide row is framed on PhoneSide. Accepted.
+- Not confirmed statically, each a step after write 7: ui/99's predicted numbers (run new ui/99 in Edit; expect room: PASS, every control flagged, 155 scripts after); C133PhoneSide's camera-kept readings (C133 Phone and Shots in play; expect WardrobeMarks 13/13); the pill hiding on an empty tray and Close/pill reachability (a landscape look at 844x390 in play).
+
+WAITING ON AIDEN:
+- None. His design pick ("A, side column") is already in.
+
+FIX ORDER: n/a. Apply exactly as the prep's APPLY PLAN orders it (WardrobeRules, WardrobeLayout, WardrobeStage, Wardrobe, WardrobeProbe, WardrobeHarness, Theme last), then ui/99, the mirror and gate, and C133 in play.
+
+VERDICT: PASS

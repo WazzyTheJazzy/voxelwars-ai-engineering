@@ -1,0 +1,1704 @@
+{
+ "atlas": "atlas-v6.png",
+ "cell": 64,
+ "cols": 16,
+ "size": [
+  1024,
+  1024
+ ],
+ "version": 6,
+ "icons": {
+  "Gold": {
+   "atlas": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Gems": {
+   "atlas": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Xp": {
+   "atlas": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Goal": {
+   "atlas": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Classes": {
+   "atlas": {
+    "x": 256,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Locker": {
+   "atlas": {
+    "x": 320,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Upgrades": {
+   "atlas": {
+    "x": 384,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Index": {
+   "atlas": {
+    "x": 448,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Shop": {
+   "atlas": {
+    "x": 512,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Crates": {
+   "atlas": {
+    "x": 576,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Play": {
+   "atlas": {
+    "x": 640,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Lock": {
+   "atlas": {
+    "x": 704,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Glow": {
+   "atlas": {
+    "x": 768,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: particle sprite"
+  },
+  "Heart": {
+   "atlas": {
+    "x": 832,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Armor": {
+   "atlas": {
+    "x": 896,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Res_Iron": {
+   "atlas": {
+    "x": 960,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Res_Iron"
+  },
+  "Res_Gold": {
+   "atlas": {
+    "x": 0,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Res_Gold"
+  },
+  "Res_Emerald": {
+   "atlas": {
+    "x": 64,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Res_Emerald"
+  },
+  "Res_Diamond": {
+   "atlas": {
+    "x": 384,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Res_Diamond"
+  },
+  "Fx_Leaf": {
+   "atlas": {
+    "x": 128,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: particle sprite"
+  },
+  "Fx_Confetti": {
+   "atlas": {
+    "x": 192,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: particle sprite"
+  },
+  "Class_Brawler": {
+   "atlas": {
+    "x": 256,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Brawler, Skin_Default, chest band, class gear R2 (Gear_Brawler_Headband, Gear_Brawler_Sash, Gear_Brawler_WrapL)"
+  },
+  "Class_Builder": {
+   "atlas": {
+    "x": 320,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Builder, Skin_Default, chest band, class gear R2 (Gear_Builder_Cap, Gear_Builder_GloveL, Gear_Builder_ToolBelt)"
+  },
+  "Class_Miner": {
+   "atlas": {
+    "x": 384,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Miner, Skin_Default, chest band, class gear R2 (Gear_Miner_HardHat, Gear_Miner_Lantern, Gear_Miner_OreSack)"
+  },
+  "Class_Scout": {
+   "atlas": {
+    "x": 448,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Scout, Skin_Default, chest band, class gear R2 (Gear_Scout_CompassBracer, Gear_Scout_Goggles, Gear_Scout_Neckerchief)"
+  },
+  "Class_Knight": {
+   "atlas": {
+    "x": 512,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Knight_Card, Skin_Default, chest band, class gear R2 (Gear_Knight_Pauldron, Gear_Knight_Shield)"
+  },
+  "Class_Forager": {
+   "atlas": {
+    "x": 576,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Forager, Skin_Default, chest band, class gear R2 (Gear_Forager_Bandana, Gear_Forager_ForageBasket, Gear_Forager_LeafMantle)"
+  },
+  "Class_Medic": {
+   "atlas": {
+    "x": 640,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Medic, Skin_Default, chest band, class gear R2 (Gear_Medic_ArmBand, Gear_Medic_HeadMirror, Gear_Medic_MedBelt)"
+  },
+  "Class_Tank": {
+   "atlas": {
+    "x": 704,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: first frame of Class_Tank, Skin_Default, chest band, class gear R2 (Gear_Tank_GauntletL, Gear_Tank_PauldronL, Gear_Tank_PauldronR)"
+  },
+  "Item_Steak": {
+   "atlas": {
+    "x": 768,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Steak"
+  },
+  "Item_WoodSword": {
+   "atlas": {
+    "x": 832,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_WoodSword"
+  },
+  "Item_StoneSword": {
+   "atlas": {
+    "x": 896,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_StoneSword"
+  },
+  "Item_Wool": {
+   "atlas": {
+    "x": 960,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Wool"
+  },
+  "Item_Wood": {
+   "atlas": {
+    "x": 0,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Wood"
+  },
+  "Item_Shears": {
+   "atlas": {
+    "x": 64,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Shears"
+  },
+  "Item_WoodPickaxe": {
+   "atlas": {
+    "x": 128,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_WoodPickaxe"
+  },
+  "Item_Boots": {
+   "atlas": {
+    "x": 192,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Boots"
+  },
+  "Item_ChainArmor": {
+   "atlas": {
+    "x": 256,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_ChainArmor"
+  },
+  "Item_IronArmor": {
+   "atlas": {
+    "x": 320,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_IronArmor"
+  },
+  "Item_IronAxe": {
+   "atlas": {
+    "x": 384,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_IronAxe"
+  },
+  "Item_GoldenApple": {
+   "atlas": {
+    "x": 448,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_GoldenApple"
+  },
+  "Mode_BedWars": {
+   "atlas": {
+    "x": 512,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_BedWars"
+  },
+  "Mode_SkyWars": {
+   "atlas": {
+    "x": 576,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_SkyWars"
+  },
+  "Mode_Duels": {
+   "atlas": {
+    "x": 640,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_Duels"
+  },
+  "Mode_TNTRun": {
+   "atlas": {
+    "x": 704,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_TNTRun"
+  },
+  "Mode_Spleef": {
+   "atlas": {
+    "x": 768,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_Spleef"
+  },
+  "Mode_MurderMystery": {
+   "atlas": {
+    "x": 832,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Mode_MurderMystery"
+  },
+  "Upgrade_StartBlocks": {
+   "atlas": {
+    "x": 896,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_StartBlocks"
+  },
+  "Upgrade_StartIron": {
+   "atlas": {
+    "x": 960,
+    "y": 128,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_StartIron"
+  },
+  "Upgrade_SharpStart": {
+   "atlas": {
+    "x": 0,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_SharpStart"
+  },
+  "Upgrade_ToughSkin": {
+   "atlas": {
+    "x": 64,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_ToughSkin"
+  },
+  "Upgrade_ApplePouch": {
+   "atlas": {
+    "x": 128,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_ApplePouch"
+  },
+  "Upgrade_GoldRush": {
+   "atlas": {
+    "x": 192,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Upgrade_GoldRush"
+  },
+  "Slot_Head": {
+   "atlas": {
+    "x": 256,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_Head"
+  },
+  "Slot_NameColor": {
+   "atlas": {
+    "x": 320,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_NameColor"
+  },
+  "Slot_Title": {
+   "atlas": {
+    "x": 384,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_Title"
+  },
+  "Slot_Frame": {
+   "atlas": {
+    "x": 448,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_Frame"
+  },
+  "Slot_KillMessage": {
+   "atlas": {
+    "x": 512,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_KillMessage"
+  },
+  "Slot_DropTrail": {
+   "atlas": {
+    "x": 576,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_DropTrail"
+  },
+  "Slot_Cape": {
+   "atlas": {
+    "x": 640,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Slot_Cape"
+  },
+  "Crate_Wood": {
+   "atlas": {
+    "x": 704,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Crate_Gem": {
+   "atlas": {
+    "x": 768,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Pack_GemPouch": {
+   "atlas": {
+    "x": 832,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Pack_GemSack": {
+   "atlas": {
+    "x": 896,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Pack_GemChest": {
+   "atlas": {
+    "x": 960,
+    "y": 192,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Pack_GemVault": {
+   "atlas": {
+    "x": 0,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kept: glossy Theme row"
+  },
+  "Cos_Head_PumpkinHat": {
+   "atlas": {
+    "x": 64,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W0B_Hat_PumpkinHat.fbx + .png (front)"
+  },
+  "Cos_Head_Beanie": {
+   "atlas": {
+    "x": 128,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W0B_Hat_Beanie.fbx + .png (front)"
+  },
+  "Cos_Head_KnightHelm": {
+   "atlas": {
+    "x": 192,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W0B_Hat_KnightHelm.fbx + .png (front)"
+  },
+  "Cos_Head_Crown": {
+   "atlas": {
+    "x": 256,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W0B_Hat_Crown.fbx + .png (front)"
+  },
+  "Cos_Head_FlameHalo": {
+   "atlas": {
+    "x": 320,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W0B_Hat_FlameHalo.fbx + .png (front)"
+  },
+  "Cos_Name_Leaf": {
+   "atlas": {
+    "x": 384,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Name_Leaf"
+  },
+  "Cos_Name_Sky": {
+   "atlas": {
+    "x": 448,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Name_Sky"
+  },
+  "Cos_Name_Ruby": {
+   "atlas": {
+    "x": 512,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Name_Ruby"
+  },
+  "Cos_Name_Emerald": {
+   "atlas": {
+    "x": 576,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Name_Emerald"
+  },
+  "Cos_Name_Gold": {
+   "atlas": {
+    "x": 640,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Name_Gold"
+  },
+  "Cos_Title_Rookie": {
+   "atlas": {
+    "x": 704,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Rookie"
+  },
+  "Cos_Title_Bridger": {
+   "atlas": {
+    "x": 768,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Bridger"
+  },
+  "Cos_Title_BedBreaker": {
+   "atlas": {
+    "x": 832,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_BedBreaker"
+  },
+  "Cos_Title_Untouchable": {
+   "atlas": {
+    "x": 896,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Untouchable"
+  },
+  "Cos_Title_Legend": {
+   "atlas": {
+    "x": 960,
+    "y": 256,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Legend"
+  },
+  "Cos_Title_Mythic": {
+   "atlas": {
+    "x": 0,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Mythic"
+  },
+  "Cos_Title_Completionist": {
+   "atlas": {
+    "x": 64,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Completionist"
+  },
+  "Cos_Frame_Oak": {
+   "atlas": {
+    "x": 128,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Frame_Oak"
+  },
+  "Cos_Frame_Iron": {
+   "atlas": {
+    "x": 192,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Frame_Iron"
+  },
+  "Cos_Frame_Diamond": {
+   "atlas": {
+    "x": 256,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Frame_Diamond"
+  },
+  "Cos_Frame_Ember": {
+   "atlas": {
+    "x": 320,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Frame_Ember"
+  },
+  "Cos_Kill_Bonk": {
+   "atlas": {
+    "x": 384,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Kill_Bonk"
+  },
+  "Cos_Kill_Yeet": {
+   "atlas": {
+    "x": 448,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Kill_Yeet"
+  },
+  "Cos_Kill_Leaves": {
+   "atlas": {
+    "x": 512,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Kill_Leaves"
+  },
+  "Cos_Kill_Pie": {
+   "atlas": {
+    "x": 576,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Kill_Pie"
+  },
+  "Cos_Kill_Thunder": {
+   "atlas": {
+    "x": 640,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Kill_Thunder"
+  },
+  "Cos_Trail_Leaves": {
+   "atlas": {
+    "x": 704,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Trail_Leaves"
+  },
+  "Cos_Trail_Sparks": {
+   "atlas": {
+    "x": 768,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Trail_Sparks"
+  },
+  "Cos_Trail_Emerald": {
+   "atlas": {
+    "x": 832,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Trail_Emerald"
+  },
+  "Cos_Trail_Ember": {
+   "atlas": {
+    "x": 896,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Trail_Ember"
+  },
+  "Cos_Trail_Void": {
+   "atlas": {
+    "x": 960,
+    "y": 320,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Trail_Void"
+  },
+  "Cos_Cape_Red": {
+   "atlas": {
+    "x": 0,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Red.fbx + .png (back)"
+  },
+  "Cos_Cape_Autumn": {
+   "atlas": {
+    "x": 64,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Autumn.fbx + .png (back)"
+  },
+  "Cos_Cape_Knight": {
+   "atlas": {
+    "x": 128,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Knight.fbx + .png (back)"
+  },
+  "Cos_Cape_Emerald": {
+   "atlas": {
+    "x": 192,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Emerald.fbx + .png (back)"
+  },
+  "Cos_Cape_Phoenix": {
+   "atlas": {
+    "x": 256,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Phoenix.fbx + .png (back)"
+  },
+  "Cos_Cape_Starfall": {
+   "atlas": {
+    "x": 320,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Starfall.fbx + .png (back)"
+  },
+  "Cos_Skin_Default": {
+   "atlas": {
+    "x": 448,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Skin_Peach": {
+   "atlas": {
+    "x": 512,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Skin_Tan": {
+   "atlas": {
+    "x": 576,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Skin_Brown": {
+   "atlas": {
+    "x": 640,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Skin_Deep": {
+   "atlas": {
+    "x": 704,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Skin_Fair": {
+   "atlas": {
+    "x": 768,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: bust"
+  },
+  "Cos_Hair_Default": {
+   "atlas": {
+    "x": 832,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_ShortBlack": {
+   "atlas": {
+    "x": 896,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_Ginger": {
+   "atlas": {
+    "x": 960,
+    "y": 384,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_Blonde": {
+   "atlas": {
+    "x": 0,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_BuzzDark": {
+   "atlas": {
+    "x": 64,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_LongBrown": {
+   "atlas": {
+    "x": 128,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_CurlyBlack": {
+   "atlas": {
+    "x": 192,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Hair_Auburn": {
+   "atlas": {
+    "x": 256,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head"
+  },
+  "Cos_Eyes_Default": {
+   "atlas": {
+    "x": 320,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Cos_Eyes_Brown": {
+   "atlas": {
+    "x": 384,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Cos_Eyes_Green": {
+   "atlas": {
+    "x": 448,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Cos_Eyes_Grey": {
+   "atlas": {
+    "x": 512,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Cos_Eyes_Hazel": {
+   "atlas": {
+    "x": 576,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Cos_Eyes_Amber": {
+   "atlas": {
+    "x": 640,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "rig: head, closer on the eyes"
+  },
+  "Item_Clay": {
+   "atlas": {
+    "x": 704,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Clay"
+  },
+  "Item_Glass": {
+   "atlas": {
+    "x": 768,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Glass"
+  },
+  "Item_EndStone": {
+   "atlas": {
+    "x": 832,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_EndStone"
+  },
+  "Item_Obsidian": {
+   "atlas": {
+    "x": 896,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Obsidian"
+  },
+  "Item_Cobble": {
+   "atlas": {
+    "x": 960,
+    "y": 448,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Cobble"
+  },
+  "Item_IronSword": {
+   "atlas": {
+    "x": 0,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_IronSword"
+  },
+  "Item_DiamondSword": {
+   "atlas": {
+    "x": 64,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_DiamondSword"
+  },
+  "Item_IronPickaxe": {
+   "atlas": {
+    "x": 128,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_IronPickaxe"
+  },
+  "Item_DiamondPickaxe": {
+   "atlas": {
+    "x": 192,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_DiamondPickaxe"
+  },
+  "Item_DiamondShovel": {
+   "atlas": {
+    "x": 256,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_DiamondShovel"
+  },
+  "Item_DiamondArmor": {
+   "atlas": {
+    "x": 320,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_DiamondArmor"
+  },
+  "Item_Knife": {
+   "atlas": {
+    "x": 384,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Knife"
+  },
+  "Item_Gun": {
+   "atlas": {
+    "x": 448,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Item_Gun"
+  },
+  "Cos_Cape_Starter": {
+   "atlas": {
+    "x": 512,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Starter.fbx + .png (back)"
+  },
+  "Cos_Title_Starter": {
+   "atlas": {
+    "x": 576,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "model: Cos_Title_Starter"
+  },
+  "Item_Grass": {
+   "atlas": {
+    "x": 640,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Grass.png, top GrassTop.png"
+  },
+  "Item_Dirt": {
+   "atlas": {
+    "x": 704,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Dirt.png"
+  },
+  "Item_Stone": {
+   "atlas": {
+    "x": 768,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Stone.png"
+  },
+  "Item_Sand": {
+   "atlas": {
+    "x": 832,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Sand.png"
+  },
+  "Item_Gravel": {
+   "atlas": {
+    "x": 896,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Gravel.png"
+  },
+  "Item_Snow": {
+   "atlas": {
+    "x": 960,
+    "y": 512,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Snow.png"
+  },
+  "Item_Planks": {
+   "atlas": {
+    "x": 0,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Planks.png"
+  },
+  "Item_Brick": {
+   "atlas": {
+    "x": 64,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Brick.png"
+  },
+  "Item_Quartz": {
+   "atlas": {
+    "x": 128,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Quartz.png"
+  },
+  "Item_Leaves": {
+   "atlas": {
+    "x": 192,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Leaves.png"
+  },
+  "Item_Log": {
+   "atlas": {
+    "x": 256,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Log.png"
+  },
+  "Item_Bed": {
+   "atlas": {
+    "x": 320,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Bed.png"
+  },
+  "Item_Chest": {
+   "atlas": {
+    "x": 384,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Chest.png"
+  },
+  "Item_Bedrock": {
+   "atlas": {
+    "x": 448,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_Bedrock.png"
+  },
+  "Item_TNT": {
+   "atlas": {
+    "x": 512,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: textures/v2/512/VW_TNT.png, top TNTTop.png"
+  },
+  "Item_Barrier": {
+   "atlas": {
+    "x": 576,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "cube: plain ghost, no colour map"
+  },
+  "Cos_Head_PrismHalo": {
+   "atlas": {
+    "x": 640,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_PrismHalo.fbx + .png (front)"
+  },
+  "Cos_Head_AcornCap": {
+   "atlas": {
+    "x": 704,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_AcornCap.fbx + .png (front)"
+  },
+  "Cos_Head_StrawSunHat": {
+   "atlas": {
+    "x": 768,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_StrawSunHat.fbx + .png (front)"
+  },
+  "Cos_Head_Nightcap": {
+   "atlas": {
+    "x": 832,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_Nightcap.fbx + .png (front)"
+  },
+  "Cos_Head_BoleteCap": {
+   "atlas": {
+    "x": 896,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_BoleteCap.fbx + .png (front)"
+  },
+  "Cos_Head_TrapperHat": {
+   "atlas": {
+    "x": 960,
+    "y": 576,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_TrapperHat.fbx + .png (front)"
+  },
+  "Cos_Head_CaptainsTricorn": {
+   "atlas": {
+    "x": 0,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_CaptainsTricorn.fbx + .png (front)"
+  },
+  "Cos_Head_StargazerHat": {
+   "atlas": {
+    "x": 64,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_StargazerHat.fbx + .png (front)"
+  },
+  "Cos_Head_AntlerCrown": {
+   "atlas": {
+    "x": 128,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_AntlerCrown.fbx + .png (front)"
+  },
+  "Cos_Head_EmberLanternCrown": {
+   "atlas": {
+    "x": 192,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_EmberLanternCrown.fbx + .png (front)"
+  },
+  "Cos_Head_ChampionHat": {
+   "atlas": {
+    "x": 256,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/hats/items/W1_Hat_ChampionHat.fbx + .png (front)"
+  },
+  "Cos_Cape_PlaidCloak": {
+   "atlas": {
+    "x": 320,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_PlaidCloak.fbx + .png (back)"
+  },
+  "Cos_Cape_Thunder": {
+   "atlas": {
+    "x": 384,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Thunder.fbx + .png (back)"
+  },
+  "Cos_Cape_Void": {
+   "atlas": {
+    "x": 448,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W0_Cape_Void.fbx + .png (back)"
+  },
+  "Cos_Cape_Patchwork": {
+   "atlas": {
+    "x": 512,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W1_Cape_Patchwork.fbx + .png (back)"
+  },
+  "Cos_Cape_Banner": {
+   "atlas": {
+    "x": 576,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W1_Cape_Banner.fbx + .png (back)"
+  },
+  "Cos_Cape_Frost": {
+   "atlas": {
+    "x": 640,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W1_Cape_Frost.fbx + .png (back)"
+  },
+  "Cos_Cape_Champion": {
+   "atlas": {
+    "x": 704,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/capes/items/W1_Cape_Champion.fbx + .png (back)"
+  },
+  "Cos_Outfit_Brawler_ScrappersGi": {
+   "atlas": {
+    "x": 768,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Brawler_ScrappersGi.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Builder_SiteOveralls": {
+   "atlas": {
+    "x": 832,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Builder_SiteOveralls.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Miner_LamplightCoveralls": {
+   "atlas": {
+    "x": 896,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Miner_LamplightCoveralls.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Scout_TrailRanger": {
+   "atlas": {
+    "x": 960,
+    "y": 640,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Scout_TrailRanger.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Knight_SquiresGambeson": {
+   "atlas": {
+    "x": 0,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Knight_SquiresGambeson.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Forager_HedgerowSmock": {
+   "atlas": {
+    "x": 64,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Forager_HedgerowSmock.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Medic_FieldMedic": {
+   "atlas": {
+    "x": 128,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Medic_FieldMedic.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Outfit_Tank_BulwarkBrigandine": {
+   "atlas": {
+    "x": 192,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit: art/kit/wear/outfits/items/W1_Outfit_Tank_BulwarkBrigandine.fbx + .png (on the rig in rest pose, Skin_Default, head to feet)"
+  },
+  "Cos_Title_Scrapper": {
+   "atlas": {
+    "x": 256,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Brawler colour #c9462c, its glyph in #ffd24a (gold contrast 3.31)"
+  },
+  "Cos_Title_SiteBoss": {
+   "atlas": {
+    "x": 320,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Builder colour #e8b13a, its glyph in #584316 (gold contrast 1.35)"
+  },
+  "Cos_Title_Lamplighter": {
+   "atlas": {
+    "x": 384,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Miner colour #7d7d86, its glyph in #ffd24a (gold contrast 2.83)"
+  },
+  "Cos_Title_Trailblazer": {
+   "atlas": {
+    "x": 448,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Scout colour #5ab0f0, its glyph in #22435b (gold contrast 1.64)"
+  },
+  "Cos_Title_Squire": {
+   "atlas": {
+    "x": 512,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Knight colour #d8d8d8, its glyph in #525252 (gold contrast 1.01)"
+  },
+  "Cos_Title_Hedgewalker": {
+   "atlas": {
+    "x": 576,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Forager colour #5e7a2e, its glyph in #ffd24a (gold contrast 3.39)"
+  },
+  "Cos_Title_Lifeline": {
+   "atlas": {
+    "x": 640,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Medic colour #f2f2f2, its glyph in #5c5c5c (gold contrast 1.29)"
+  },
+  "Cos_Title_Bulwark": {
+   "atlas": {
+    "x": 704,
+    "y": 704,
+    "w": 64,
+    "h": 64
+   },
+   "source": "kit title: the Starter ribbon (make_voxels.banner) in the Tank colour #5e5e66, its glyph in #ffd24a (gold contrast 4.46)"
+  }
+ }
+}

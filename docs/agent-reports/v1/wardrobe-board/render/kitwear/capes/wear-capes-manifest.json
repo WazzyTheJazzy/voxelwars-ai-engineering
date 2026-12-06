@@ -1,0 +1,994 @@
+{
+ "version": 1,
+ "family": "capes",
+ "cell": 512,
+ "cells": {
+  "W0_Cape_Red": {
+   "sheet": 1,
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  },
+  "W0_Cape_Autumn": {
+   "sheet": 1,
+   "x": 512,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  },
+  "W0_Cape_Knight": {
+   "sheet": 1,
+   "x": 0,
+   "y": 512,
+   "w": 512,
+   "h": 512
+  },
+  "W0_Cape_Emerald": {
+   "sheet": 1,
+   "x": 512,
+   "y": 512,
+   "w": 512,
+   "h": 512
+  },
+  "W0_Cape_Phoenix": {
+   "sheet": 2,
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  },
+  "W0_Cape_Starfall": {
+   "sheet": 2,
+   "x": 512,
+   "y": 0,
+   "w": 512,
+   "h": 512
+  }
+ },
+ "sheets": {
+  "1": {
+   "file": "wear_capes_1.png",
+   "pixelSha1": "8a62ab8552575c56ca7ea3ed5c071fa4d1f82899",
+   "fileSha1": "cc3cc8f86bf08f6f716be821d7eb868ea349aa0c"
+  },
+  "2": {
+   "file": "wear_capes_2.png",
+   "pixelSha1": "405efb2257336eb4cddd884915d354b5ea569c94",
+   "fileSha1": "f270cc4a217250e5737b9f65f60523eb66e6d5fd"
+  }
+ },
+ "frame": "Roblox axes in the frame of the part each piece rides on, origin at the seat (offset): +X the character's right, +Y up, -Z its front.",
+ "budget": {
+  "Hat": 1500,
+  "Cape": 1000,
+  "Outfit": 3800
+ },
+ "glowCap": {
+  "Common": 0.0,
+  "Uncommon": 0.0,
+  "Rare": 0.0,
+  "Epic": 0.04,
+  "Legendary": 0.08,
+  "Mythic": 0.12
+ },
+ "pieces": [
+  {
+   "key": "W0_Cape_Red",
+   "kind": "Cape",
+   "group": "W0_Cape_Red",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.0563,
+    3.0281,
+    0.5476
+   ],
+   "centre": [
+    0.0,
+    -1.489,
+    0.1688
+   ],
+   "tris": 512,
+   "target": 900,
+   "rarity": "Common",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Red",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "b8847740d7149bb39f06ebac2de71d411d75c6f5",
+   "pxPerStud": 112.2,
+   "name": "Red Cape",
+   "pool": "Wood",
+   "direction": "both",
+   "components": [
+    {
+     "name": "cloth",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "cord",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "clasps",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W0_Cape_Autumn",
+   "kind": "Cape",
+   "group": "W0_Cape_Autumn",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.0563,
+    3.0231,
+    0.5476
+   ],
+   "centre": [
+    0.0,
+    -1.4915,
+    0.1688
+   ],
+   "tris": 496,
+   "target": 900,
+   "rarity": "Uncommon",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Autumn",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 512,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "3bcd6a185d064e57d0cf94546c7232658633c26f",
+   "pxPerStud": 111.1,
+   "name": "Autumn Cape",
+   "pool": "Wood + Gem",
+   "direction": "both",
+   "components": [
+    {
+     "name": "cloth",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "toggles",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "leaf patches",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W0_Cape_Knight",
+   "kind": "Cape",
+   "group": "W0_Cape_Knight",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.0563,
+    3.0266,
+    0.5411
+   ],
+   "centre": [
+    0.0,
+    -1.4898,
+    0.172
+   ],
+   "tris": 606,
+   "target": 900,
+   "rarity": "Rare",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Knight",
+   "glowShare": 0.0,
+   "sheet": 1,
+   "cell": {
+    "x": 0,
+    "y": 512,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "51f966127bb91a37fbfcbdd1c2a121a9c26ddbae",
+   "pxPerStud": 110.5,
+   "name": "Knight Cape",
+   "pool": "Wood + Gem",
+   "direction": "both",
+   "components": [
+    {
+     "name": "cloth",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "gorget",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "rivets",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "chevron",
+     "role": "DETAIL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W0_Cape_Emerald",
+   "kind": "Cape",
+   "group": "W0_Cape_Emerald",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.0563,
+    3.0391,
+    0.5476
+   ],
+   "centre": [
+    0.0,
+    -1.4835,
+    0.1688
+   ],
+   "tris": 512,
+   "target": 900,
+   "rarity": "Epic",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Emerald",
+   "glowShare": 0.0021,
+   "sheet": 1,
+   "cell": {
+    "x": 512,
+    "y": 512,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "e1c6115721915207b24ab0e44ebc3d26a1c9abe7",
+   "pxPerStud": 112.2,
+   "name": "Emerald Cape",
+   "pool": "Gem",
+   "direction": "both",
+   "components": [
+    {
+     "name": "cloth",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "clasps",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "setting",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar gem",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": null,
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W0_Cape_Phoenix",
+   "kind": "Cape",
+   "group": "W0_Cape_Phoenix",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.05,
+    3.0765,
+    0.5452
+   ],
+   "centre": [
+    0.0,
+    -1.5182,
+    0.1676
+   ],
+   "tris": 588,
+   "target": 900,
+   "rarity": "Legendary",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Phoenix",
+   "glowShare": 0.0036,
+   "sheet": 2,
+   "cell": {
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "fad962062d207247d857edbf9d873a9fce8e1cb8",
+   "pxPerStud": 71.3,
+   "name": "Phoenix Cape",
+   "pool": "Gem",
+   "direction": "both",
+   "components": [
+    {
+     "name": "backing",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "feathers",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "ember tips",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "clasps",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W0_Cape_Starfall",
+   "kind": "Cape",
+   "group": "W0_Cape_Starfall",
+   "slot": "Back",
+   "part": "Torso",
+   "offset": [
+    0.0,
+    1.125,
+    0.47
+   ],
+   "size": [
+    2.0563,
+    3.0231,
+    0.5476
+   ],
+   "centre": [
+    0.0,
+    -1.4915,
+    0.1688
+   ],
+   "tris": 572,
+   "target": 900,
+   "rarity": "Mythic",
+   "hidesHair": false,
+   "voxel": "CapeMesh_Starfall",
+   "glowShare": 0.0169,
+   "sheet": 2,
+   "cell": {
+    "x": 512,
+    "y": 0,
+    "w": 512,
+    "h": 512
+   },
+   "digest": "46ece00a8a86e40166c724b54f17f5dbca0b0680",
+   "pxPerStud": 111.7,
+   "name": "Starfall Cape",
+   "pool": "Gem",
+   "direction": "both",
+   "components": [
+    {
+     "name": "cloth",
+     "role": "SHELL",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "collar",
+     "role": "TRIM",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "clasps",
+     "role": "FASTENING",
+     "glow": false,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "stars",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": null,
+     "matchYield": false
+    },
+    {
+     "name": "shooting star",
+     "role": "DETAIL",
+     "glow": true,
+     "anim": "shimmer: the Neon trail's brightness runs down it (a 1.2 s loop, as if the star were still falling)",
+     "matchYield": false
+    }
+   ],
+   "drape": [
+    {
+     "row": 0,
+     "pivot": [
+      0.0,
+      1.125,
+      0.49
+     ],
+     "length": 0.6009,
+     "width": [
+      1.62,
+      1.706
+     ]
+    },
+    {
+     "row": 1,
+     "pivot": [
+      0.0,
+      0.525,
+      0.5236
+     ],
+     "length": 0.6025,
+     "width": [
+      1.706,
+      1.792
+     ]
+    },
+    {
+     "row": 2,
+     "pivot": [
+      0.0,
+      -0.075,
+      0.5787
+     ],
+     "length": 0.6038,
+     "width": [
+      1.792,
+      1.878
+     ]
+    },
+    {
+     "row": 3,
+     "pivot": [
+      0.0,
+      -0.675,
+      0.6465
+     ],
+     "length": 0.605,
+     "width": [
+      1.878,
+      1.964
+     ]
+    },
+    {
+     "row": 4,
+     "pivot": [
+      0.0,
+      -1.275,
+      0.7241
+     ],
+     "length": 0.6061,
+     "width": [
+      1.964,
+      2.05
+     ]
+    }
+   ]
+  }
+ ],
+ "layouts": {
+  "W0_Cape_Red": {
+   "areaCard": 12.17,
+   "areaOther": 2.46,
+   "pxPerStud": 112.23084658384323,
+   "pxPerStudLow": 91.82523811405356,
+   "cardCharts": 18,
+   "charts": 22,
+   "swatches": 3,
+   "fill": 0.817,
+   "stacked": 0,
+   "hidden": 59
+  },
+  "W0_Cape_Autumn": {
+   "areaCard": 12.36,
+   "areaOther": 2.48,
+   "pxPerStud": 111.05324774980545,
+   "pxPerStudLow": 90.86174815893173,
+   "cardCharts": 20,
+   "charts": 29,
+   "swatches": 4,
+   "fill": 0.816,
+   "stacked": 0,
+   "hidden": 57
+  },
+  "W0_Cape_Knight": {
+   "areaCard": 12.63,
+   "areaOther": 2.46,
+   "pxPerStud": 110.53436324000359,
+   "pxPerStudLow": 90.43720628727567,
+   "cardCharts": 22,
+   "charts": 26,
+   "swatches": 3,
+   "fill": 0.816,
+   "stacked": 28,
+   "hidden": 61
+  },
+  "W0_Cape_Emerald": {
+   "areaCard": 11.95,
+   "areaOther": 2.46,
+   "pxPerStud": 112.23084658384323,
+   "pxPerStudLow": 91.82523811405356,
+   "cardCharts": 14,
+   "charts": 18,
+   "swatches": 3,
+   "fill": 0.8,
+   "stacked": 0,
+   "hidden": 55
+  },
+  "W0_Cape_Phoenix": {
+   "areaCard": 21.97,
+   "areaOther": 4.46,
+   "pxPerStud": 71.33937656879425,
+   "pxPerStudLow": 71.33937656879425,
+   "cardCharts": 33,
+   "charts": 50,
+   "swatches": 7,
+   "fill": 0.728,
+   "stacked": 0,
+   "hidden": 43
+  },
+  "W0_Cape_Starfall": {
+   "areaCard": 12.06,
+   "areaOther": 2.48,
+   "pxPerStud": 111.69451251626015,
+   "pxPerStudLow": 91.38641933148558,
+   "cardCharts": 35,
+   "charts": 43,
+   "swatches": 4,
+   "fill": 0.81,
+   "stacked": 0,
+   "hidden": 58
+  }
+ }
+}

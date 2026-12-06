@@ -1,0 +1,37 @@
+{
+ "note": "VoxelWars sound kit for Balance.Audio / Meta.Audio (experience-designer build 1, 2026-10-29). Every id was checked in the VoxelWars Studio place (Edit) with ContentProvider:PreloadAsync = Success and Sound.IsLoaded with the TimeLength shown. rbxassetid ids are Roblox-licensed library uploads (ProSoundEffects, APM Music) and are listed in content/assets.json verified; rbxasset://sounds/* are engine sounds shipped with the client. Volume and PlaybackSpeed are suggestions for the scripter; keep one family: knocks, soft bells, plucks, clicks. No ticking under any purchase.",
+ "keys": {
+  "UiOpen":          { "id": "rbxassetid://9126266458", "seconds": 0.51, "volume": 0.5, "speed": 1.0,  "what": "iron knock on wood (panel settle)" },
+  "UiClose":         { "id": "rbxassetid://9126266458", "seconds": 0.51, "volume": 0.4, "speed": 0.85, "what": "same knock, lower (panel leave)" },
+  "UiTab":           { "id": "rbxasset://sounds/switch.wav", "seconds": 0.24, "volume": 0.4, "speed": 1.0, "what": "soft switch click" },
+  "Equip":           { "id": "rbxasset://sounds/snap.wav", "seconds": 0.42, "volume": 0.5, "speed": 1.0, "what": "snap (wear / equip class)" },
+  "BuyGold":         { "id": "rbxassetid://9126073001", "seconds": 1.16, "volume": 0.5, "speed": 1.0,  "what": "sparkle bell ding (purchase is a moment)" },
+  "BuyGems":         { "id": "rbxassetid://9126073001", "seconds": 1.16, "volume": 0.5, "speed": 1.12, "what": "same ding, brighter" },
+  "Deny":            { "id": "rbxasset://sounds/button.wav", "seconds": 0.58, "volume": 0.35, "speed": 0.8, "what": "dull button (not enough gold, locked)" },
+  "CoinTick":        { "id": "rbxasset://sounds/clickfast.wav", "seconds": 0.29, "volume": 0.3, "speed": 1.2, "what": "tick while a number counts up, max 8 a second" },
+  "LevelUp":         { "id": "rbxassetid://9126073318", "seconds": 1.60, "volume": 0.6, "speed": 1.0,  "what": "rising sparkle bell" },
+  "Play":            { "id": "rbxasset://sounds/electronicpingshort.wav", "seconds": 0.72, "volume": 0.4, "speed": 1.0, "what": "ping on PLAY / queue join" },
+  "MatchFound":      { "id": "rbxasset://sounds/victory.wav", "seconds": 1.31, "volume": 0.45, "speed": 1.0, "what": "short bright jingle" },
+  "CountTick":       { "id": "rbxassetid://9113399918", "seconds": 0.56, "volume": 0.4, "speed": 1.0,  "what": "simple beep, once per 3-2-1" },
+  "CountGo":         { "id": "rbxasset://sounds/electronicpingshort.wav", "seconds": 0.72, "volume": 0.5, "speed": 1.25, "what": "higher ping on GO" },
+  "Hit":             { "id": "rbxasset://sounds/hit.wav", "seconds": 0.84, "volume": 0.45, "speed": 1.0, "what": "melee hit (also the training-dummy pop)" },
+  "Kill":            { "id": "rbxasset://sounds/swordslash.wav", "seconds": 0.65, "volume": 0.45, "speed": 1.1, "what": "swish on a takedown, with the +XP pop" },
+  "Death":           { "id": "rbxasset://sounds/uuhhh.mp3", "seconds": 0.33, "volume": 0.5, "speed": 1.0, "what": "classic engine oof" },
+  "BedBroken":       { "id": "rbxassetid://9120885006", "seconds": 0.79, "volume": 0.6, "speed": 0.9,  "what": "heavy wood-beam thud" },
+  "CrateShake":      { "id": "rbxassetid://9126267413", "seconds": 0.63, "volume": 0.5, "speed": 1.0,  "what": "wood knock, once per wobble (3 wobbles slowing)" },
+  "CrateOpen":       { "id": "rbxassetid://9126266712", "seconds": 0.56, "volume": 0.6, "speed": 1.1,  "what": "knock as the lid bursts" },
+  "RevealRare":      { "id": "rbxassetid://9126073001", "seconds": 1.16, "volume": 0.55, "speed": 1.0, "what": "bell ding" },
+  "RevealEpic":      { "id": "rbxassetid://9126073318", "seconds": 1.60, "volume": 0.6, "speed": 1.0,  "what": "longer sparkle bell" },
+  "RevealLegendary": { "id": "rbxassetid://9126073011", "seconds": 2.50, "volume": 0.65, "speed": 1.0, "what": "full sparkle run" },
+  "RevealMythic":    { "id": "rbxassetid://9126073011", "seconds": 2.50, "volume": 0.7, "speed": 1.15, "what": "same run, brighter" },
+  "Victory":         { "id": "rbxassetid://9040142241", "seconds": 4.08, "volume": 0.5, "speed": 1.0,  "what": "upbeat brass link (APM, Always Welcome)" },
+  "Defeat":          { "id": "rbxassetid://1840076509", "seconds": 2.25, "volume": 0.4, "speed": 1.0,  "what": "light cheeky organ sting (APM), soft" },
+  "HubBed":          { "id": "rbxassetid://9112749254", "seconds": 36.01, "volume": 0.25, "speed": 1.0, "what": "ambient bed: park birds, looped (SoundService, Looped = true)" },
+  "ShopBell":        { "id": "rbxassetid://9114556826", "seconds": 1.82, "volume": 0.3, "speed": 1.0,  "what": "spot: shop bell when a player walks up (RollOffMaxDistance 30)" }
+ },
+ "pending": {
+  "CrateHum": "no verified candidate yet; leave the key out of Balance.Audio until one is picked (spot ambience on the crate stage, optional)",
+  "RevealRelic": "Relic is not a v1 rarity; no key needed"
+ },
+ "renamed": { "BuyEmerald": "BuyGems (premium currency is Gems)" }
+}

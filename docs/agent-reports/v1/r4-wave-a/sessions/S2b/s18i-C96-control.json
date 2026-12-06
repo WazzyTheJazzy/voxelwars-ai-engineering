@@ -1,0 +1,6 @@
+GAMECHECK 02:28:43Z: FOREGROUND 'Claude' (claude); Studio not in front
+UiBreak HoverNoWatch true; UiRows -> UiFacts LockerPanel open, leaving false
+mouse [moveTo LocalPlayer.PlayerGui.HubPanels.LockerPanel.Body.SeenByOthers, wait 200, moveTo ...ItemGrid.ItemCard_Skin_Default, wait 300]; keyboard [keyPress Q, wait 400]
+one chunk UiRow "closedOn" + C96Client (not posted as evidence):
+{"fails":["no hover on the card","no lift: 0","not lifted","no glow nil","hover with a press is not the two together","after the press, not back to the hover","still hovering after the mouse left","after the mouse left, not scale 1","the glow stayed","a close left the hover on","a close left a card lifted","a rebuild left the hover on","a tab change left the hover on","a hover on touch","a hover on the HUD under the scrim","two ticks inside the gap"],"done":true,"closedOn":"{\"watching\":true,\"glow\":0.93,\"label\":\"closedOn\",\"id\":\"UiRow\",\"ticks\":8,\"icons\":0,\"hovering\":1,\"lifted\":{\"ItemCard_Skin_Default\":1.021910548210144},\"card\":\"ItemCard_Skin_Default\",\"lift\":{\"hover\":1.021910605025705,\"beat\":false,\"scale\":1.021910548210144,\"pulsing\":false,\"rest\":1,\"pressed\":false}}"}
+=> control fails with "a close left the hover on" (closedOn hovering 1, watching true): the control acts

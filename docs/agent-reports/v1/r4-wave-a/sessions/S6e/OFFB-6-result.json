@@ -1,0 +1,2 @@
+{"ranSeconds":120,"seconds":240,"id":"C121Bots","done":true,"walked":677,"left":0,"placed":["Waypoint_17","Waypoint_25"],"stuckNotMap":["Waypoint_25","Waypoint_06","Waypoint_17","Waypoint_07","Waypoint_06","Waypoint_24","Waypoint_17","Waypoint_07","Waypoint_06"],"doorCrossers":2,"bots":2,"fails":["9 stuck in the town, which wants none"],"counts":{"stuck":9,"nowhere":0,"resync":0,"walk":23},"roomEntries":2,"logged":32}
+(read 2026-11-30T08:48:44Z, samplerErr nil)

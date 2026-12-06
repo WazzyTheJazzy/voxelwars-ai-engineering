@@ -1,0 +1,3 @@
+edit-baseline.luau (REPO T-Interactive/games/voxelwars/tools/checks/edit-baseline.luau, sent unchanged, Edit, 07:36Z):
+{"checkLayout":{"ok":true,"stats":{"zones":16,"hides":2,"drops":31,"adds":49,"moves":57},"problems":[]},"hidden":14,"controlsFails":[]}
+After: WorldBaseline 43602 chars, C114Edit 3668 chars, _ScripterVerify false, lock r4wa4-apply 1795568982 (to be cleared after the session: WorldBaseline and C114Edit only)

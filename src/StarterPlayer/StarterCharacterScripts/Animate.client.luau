@@ -1,0 +1,3 @@
+--!strict
+-- Animate (stub): keeps the engine from inserting its default R6 Animate script.
+-- Every rig is animated by Controllers.AnimationPlayer from Shared.AnimationData.

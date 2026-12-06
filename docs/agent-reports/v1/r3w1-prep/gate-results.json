@@ -1,0 +1,1384 @@
+{
+ "S0": {
+  "state": "S0",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S0",
+  "scripts": 155,
+  "digest": 2423447168,
+  "replaced": 0,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 155,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 155 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":155}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":155}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S1": {
+  "state": "S1",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S1",
+  "scripts": 155,
+  "digest": 3823219292,
+  "replaced": 1,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 155,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 155 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":155}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":155}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S2": {
+  "state": "S2",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S2",
+  "scripts": 156,
+  "digest": 3441190943,
+  "replaced": 2,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 156,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.2,
+  "verdict": "MIRROR GATE PASSED — 156 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":156}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":156}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S3": {
+  "state": "S3",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S3",
+  "scripts": 157,
+  "digest": 2838146902,
+  "replaced": 3,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 157,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 157 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":157}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":157}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S4": {
+  "state": "S4",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S4",
+  "scripts": 158,
+  "digest": 144115180,
+  "replaced": 4,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 158,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.9,
+  "verdict": "MIRROR GATE PASSED — 158 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":158}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":158}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S5": {
+  "state": "S5",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S5",
+  "scripts": 159,
+  "digest": 2692567234,
+  "replaced": 5,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S6": {
+  "state": "S6",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S6",
+  "scripts": 159,
+  "digest": 1300533436,
+  "replaced": 6,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.4,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S7": {
+  "state": "S7",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S7",
+  "scripts": 159,
+  "digest": 2433339470,
+  "replaced": 7,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.7,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S8": {
+  "state": "S8",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S8",
+  "scripts": 159,
+  "digest": 4170430362,
+  "replaced": 8,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.3,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S9": {
+  "state": "S9",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S9",
+  "scripts": 159,
+  "digest": 1350399104,
+  "replaced": 9,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.2,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S10": {
+  "state": "S10",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S10",
+  "scripts": 159,
+  "digest": 3670489955,
+  "replaced": 10,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.6,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S11": {
+  "state": "S11",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S11",
+  "scripts": 159,
+  "digest": 1002115071,
+  "replaced": 11,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S12": {
+  "state": "S12",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S12",
+  "scripts": 159,
+  "digest": 808593066,
+  "replaced": 12,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.5,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S13": {
+  "state": "S13",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S13",
+  "scripts": 159,
+  "digest": 1758804683,
+  "replaced": 13,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S14": {
+  "state": "S14",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S14",
+  "scripts": 159,
+  "digest": 3422354862,
+  "replaced": 14,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.7,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S15": {
+  "state": "S15",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S15",
+  "scripts": 159,
+  "digest": 3494548401,
+  "replaced": 15,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.9,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S16": {
+  "state": "S16",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S16",
+  "scripts": 159,
+  "digest": 2804962745,
+  "replaced": 16,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S17": {
+  "state": "S17",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S17",
+  "scripts": 159,
+  "digest": 1271421400,
+  "replaced": 17,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.4,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S18": {
+  "state": "S18",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S18",
+  "scripts": 159,
+  "digest": 1506002480,
+  "replaced": 18,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.1,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "S19": {
+  "state": "S19",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\S19",
+  "scripts": 159,
+  "digest": 1979041250,
+  "replaced": 18,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.5,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "R14": {
+  "state": "R14",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\R14",
+  "scripts": 159,
+  "digest": 3337216742,
+  "replaced": 4,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.1,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "R15": {
+  "state": "R15",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\R15",
+  "scripts": 158,
+  "digest": 2708647184,
+  "replaced": 3,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 158,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6.2,
+  "verdict": "MIRROR GATE PASSED — 158 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":158}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":158}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "R16": {
+  "state": "R16",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\R16",
+  "scripts": 157,
+  "digest": 2431876218,
+  "replaced": 2,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 157,
+  "stray": [],
+  "exit": 0,
+  "seconds": 6,
+  "verdict": "MIRROR GATE PASSED — 157 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":157}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":157}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "R17": {
+  "state": "R17",
+  "expect": "pass",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\R17",
+  "scripts": 156,
+  "digest": 2429429315,
+  "replaced": 1,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 156,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.5,
+  "verdict": "MIRROR GATE PASSED — 156 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: clean",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":156}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":156}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [],
+  "asExpected": true
+ },
+ "CTL-F1": {
+  "state": "CTL-F1",
+  "expect": "pass-with-F1",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\CTL-F1",
+  "scripts": 159,
+  "digest": 2075787039,
+  "replaced": 18,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 0,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE PASSED — 159 mirrored script(s), place \"VoxelWars\" mirrored 2026-11-23T01:45:43.093Z.",
+  "totals": "totals: low=1",
+  "blocking": "blocking (critical/high): 0",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"findings\":0}"
+   },
+   "stylua": {
+    "findings": 1,
+    "stats": "{\"exit\":1,\"dirty\":1}"
+   }
+  },
+  "findingLines": [
+   "[LOW ] F1  src-mirror\\ServerScriptService\\Server\\Services\\FallService.luau"
+  ],
+  "asExpected": true
+ },
+ "CTL-L1": {
+  "state": "CTL-L1",
+  "expect": "fail-L1",
+  "copy": "C:\\Users\\aiden\\AppData\\Local\\Temp\\claude\\d484e2d0261e8c84\\4ea8ef1c-fa61-4962-8ab1-cd1b133fce43\\scratchpad\\r3w1\\gate\\CTL-L1",
+  "scripts": 159,
+  "digest": 3165172310,
+  "replaced": 18,
+  "rowsDifferingFromFiles": 0,
+  "luauOnDisk": 159,
+  "stray": [],
+  "exit": 2,
+  "seconds": 5.8,
+  "verdict": "MIRROR GATE FAILED — 1 blocking finding(s) across 159 mirrored script(s).",
+  "totals": "totals: high=1",
+  "blocking": "blocking (critical/high): 1",
+  "schema": {
+   "findings": 0,
+   "version": 4,
+   "hash": "b9bec3aff5c16421",
+   "previous": {
+    "version": 4,
+    "hash": "b9bec3aff5c16421"
+   }
+  },
+  "gates": {
+   "remote-audit": {
+    "findings": 0,
+    "stats": "{\"handlers\":28,\"callers\":55,\"purchaseRegions\":0,\"unresolvedHandlers\":1,\"unresolvedCallers\":1,\"namedHandlerFns\":14,\"testRootSkipped\":1}"
+   },
+   "exploit-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "content-lint": {
+    "findings": 0,
+    "stats": "{\"files\":159}"
+   },
+   "schema-guard": {
+    "findings": 0,
+    "stats": "{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"previous\":{\"version\":4,\"hash\":\"b9bec3aff5c16421\",\"at\":\"2026-11-22T16:36:51.244Z\",\"stageVersion\":746,\"stagedCommit\":\"af96219c7fbb247a5e4ac5e8b1fc9e4de9253e55\",\"commit\":\"891d9341249ca63c3abbc00e4a9db397571f5e5f\",\"schemaFile\":\"src-mirror/ServerScriptService/Server/Services/StatsService.luau\"}}"
+   },
+   "selene": {
+    "findings": 1,
+    "stats": "{\"exit\":1,\"findings\":1}"
+   },
+   "stylua": {
+    "findings": 0,
+    "stats": "{\"exit\":0,\"dirty\":0}"
+   }
+  },
+  "findingLines": [
+   "[HIGH] L1  src-mirror\\ServerScriptService\\Server\\Services\\FallService.luau:332"
+  ],
+  "asExpected": true
+ }
+}

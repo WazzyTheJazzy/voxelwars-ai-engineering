@@ -1,0 +1,114 @@
+{
+ "version": 1,
+ "pxPerStud": 34,
+ "frames": {
+  "Trail_Bubbles": {
+   "file": "f2-Trail_Bubbles.jpg",
+   "bytes": 28376,
+   "particles": [
+    0,
+    3
+   ]
+  },
+  "Trail_Snow": {
+   "file": "f2-Trail_Snow.jpg",
+   "bytes": 28423,
+   "particles": [
+    0,
+    3
+   ]
+  },
+  "Trail_Petals": {
+   "file": "f2-Trail_Petals.jpg",
+   "bytes": 28920,
+   "particles": [
+    0,
+    3
+   ]
+  },
+  "Trail_Storm": {
+   "file": "f2-Trail_Storm.jpg",
+   "bytes": 30168,
+   "particles": [
+    0,
+    3
+   ]
+  },
+  "Kill_Pumpkin": {
+   "file": "f2-Kill_Pumpkin.jpg",
+   "bytes": 19113,
+   "particles": [
+    17,
+    17,
+    12
+   ]
+  },
+  "Kill_Star-before": {
+   "file": "f2-Kill_Star-before.jpg",
+   "bytes": 26949,
+   "particles": [
+    18,
+    18,
+    13
+   ]
+  },
+  "Kill_Star-after": {
+   "file": "f2-Kill_Star-after.jpg",
+   "bytes": 26662,
+   "particles": [
+    14,
+    18,
+    16
+   ]
+  },
+  "Mythic_FlameHalo": {
+   "file": "f2-Mythic_FlameHalo.jpg",
+   "bytes": 35263,
+   "particles": [
+    9,
+    10,
+    10
+   ]
+  },
+  "Mythic_Starfall": {
+   "file": "f2-Mythic_Starfall.jpg",
+   "bytes": 37021,
+   "particles": [
+    10,
+    10,
+    10
+   ]
+  },
+  "Mythic_Void": {
+   "file": "f2-Mythic_Void.jpg",
+   "bytes": 35759,
+   "particles": [
+    11,
+    10,
+    10
+   ]
+  },
+  "Legendary_Crown": {
+   "file": "f2-Legendary_Crown.jpg",
+   "bytes": 33400,
+   "particles": [
+    4,
+    5,
+    5
+   ]
+  },
+  "Legendary_EmberLantern": {
+   "file": "f2-Legendary_EmberLantern.jpg",
+   "bytes": 33901,
+   "particles": [
+    4,
+    4,
+    4
+   ]
+  },
+  "textures": {
+   "file": "f2-textures.jpg",
+   "bytes": 197467
+  }
+ }
+}

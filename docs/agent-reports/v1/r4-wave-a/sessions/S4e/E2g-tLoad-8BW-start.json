@@ -1,0 +1,2 @@
+{"ok":true,"running":true,"control":false,"matches":1,"seconds":30,"participants":8}
+(H("tLoad", {background = true, mix = {{mode = "BedWars", matches = 1, size = 8}}, seconds = 30, refill = false}), sent right after E2f, answered between 05:16:27Z (mp-arm armedUtcMs) and 05:16:47Z (poll 1 sent); not clocked)

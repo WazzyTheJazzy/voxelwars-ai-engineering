@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-23T01:45:50.744Z",
+  "mirror": {
+    "at": "2026-11-23T01:45:43.093Z",
+    "place": {
+      "placeVersion": 746,
+      "placeId": 102398406188704,
+      "name": "VoxelWars",
+      "gameId": 10773531246
+    },
+    "count": 155,
+    "total": 155,
+    "complete": true
+  },
+  "files": 155,
+  "counts": {},
+  "blocking": 0,
+  "findings": []
+}

@@ -1,0 +1,32 @@
+{
+  "what": "Cameras solved in Studio (Edit, read-only) by Shared.WardrobeRules.SolveShot on the live Theme.Wardrobe rows, viewport 844x390 (Aiden's iPhone), content 772x332 at (36,58). Model space (Roblox): Origin = floor-top centre, camera side -Z. Free rects are viewport px {x, y, w, h}. Solved 2026-11-22 for the PH-2 board.",
+  "viewport": [844, 390],
+  "free": {
+    "today_c": [96, 66, 650, 196],
+    "today_e": [44, 66, 702, 106],
+    "a": [44, 66, 348, 264],
+    "b": [108, 66, 284, 316]
+  },
+  "cams": {
+    "today_c": {
+      "Back": {"pos": [-7.243, 6.726, -16.15], "look": [0.398, -0.208, 0.894], "fov": 56, "fits": true}
+    },
+    "today_e": {
+      "Back": {"pos": [-8.565, 6.147, -16.358], "look": [0.398, -0.208, 0.894], "fov": 50, "fits": true}
+    },
+    "a": {
+      "Back": {"pos": [-13.318, 7.896, -10.962], "look": [0.398, -0.208, 0.894], "fov": 50, "fits": true},
+      "Trail": {"pos": [-15, 12.441, -9.002], "look": [0.352, -0.5, 0.791], "fov": 60, "fits": true},
+      "Frame": {"pos": [-9.486, 5.601, -6.002], "look": [-0.339, -0.139, 0.931], "fov": 50, "fits": true},
+      "Head": {"pos": [-9.656, 7.929, -7.015], "look": [0.527, -0.105, 0.843], "fov": 42, "fits": true},
+      "Full": {"pos": [-14.48, 7.917, -9.569], "look": [0.489, -0.208, 0.847], "fov": 50, "fits": true}
+    },
+    "b": {
+      "Back": {"pos": [-10.134, 8.14, -9.413], "look": [0.398, -0.208, 0.894], "fov": 50, "fits": true},
+      "Trail": {"pos": [-15, 15.701, -11.099], "look": [0.352, -0.5, 0.791], "fov": 60, "fits": false},
+      "Frame": {"pos": [-8.986, 6.378, -7.106], "look": [-0.339, -0.139, 0.931], "fov": 50, "fits": true},
+      "Head": {"pos": [-7.921, 8.275, -6.436], "look": [0.527, -0.105, 0.843], "fov": 42, "fits": true},
+      "Full": {"pos": [-11.688, 8.346, -8.772], "look": [0.489, -0.208, 0.847], "fov": 50, "fits": true}
+    }
+  }
+}

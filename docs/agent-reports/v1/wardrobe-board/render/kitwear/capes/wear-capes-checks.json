@@ -1,0 +1,291 @@
+{
+ "family": "capes",
+ "16_clean": {
+  "pieces": {
+   "W0_Cape_Red": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0031,
+    "boxExcessXYZ": [
+     -0.1218,
+     0.0031,
+     -0.215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0_Cape_Autumn": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0031,
+    "boxExcessXYZ": [
+     -0.1218,
+     0.0031,
+     -0.215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0_Cape_Knight": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0031,
+    "boxExcessXYZ": [
+     -0.1218,
+     0.0031,
+     -0.2215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0_Cape_Emerald": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0031,
+    "boxExcessXYZ": [
+     -0.1218,
+     0.0031,
+     -0.215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0_Cape_Phoenix": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0565,
+    "boxExcessXYZ": [
+     -0.125,
+     0.0565,
+     -0.215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0_Cape_Starfall": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": 0.0031,
+    "boxExcessXYZ": [
+     -0.1218,
+     0.0031,
+     -0.215
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   }
+  },
+  "pass": true,
+  "constants": {
+   "touch": 0.01,
+   "minThick": 0.008,
+   "outlineTol": 0.02,
+   "boxTol": 0.12,
+   "coverIn": 0.004,
+   "openingBand": 0.012
+  }
+ },
+ "budget": {
+  "items": {
+   "W0_Cape_Red": {
+    "tris": 512,
+    "cap": 1000,
+    "pass": true
+   },
+   "W0_Cape_Autumn": {
+    "tris": 496,
+    "cap": 1000,
+    "pass": true
+   },
+   "W0_Cape_Knight": {
+    "tris": 606,
+    "cap": 1000,
+    "pass": true
+   },
+   "W0_Cape_Emerald": {
+    "tris": 512,
+    "cap": 1000,
+    "pass": true
+   },
+   "W0_Cape_Phoenix": {
+    "tris": 588,
+    "cap": 1000,
+    "pass": true
+   },
+   "W0_Cape_Starfall": {
+    "tris": 572,
+    "cap": 1000,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "glow": {
+  "items": {
+   "W0_Cape_Red": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0_Cape_Autumn": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0_Cape_Knight": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0_Cape_Emerald": {
+    "share": 0.0021,
+    "cap": 0.04,
+    "pass": true
+   },
+   "W0_Cape_Phoenix": {
+    "share": 0.0036,
+    "cap": 0.08,
+    "pass": true
+   },
+   "W0_Cape_Starfall": {
+    "share": 0.0169,
+    "cap": 0.12,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "texels": {
+  "pieces": {
+   "W0_Cape_Red": {
+    "minCard": 112.2,
+    "minOther": 91.8,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0_Cape_Autumn": {
+    "minCard": 111.1,
+    "minOther": 90.9,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0_Cape_Knight": {
+    "minCard": 110.5,
+    "minOther": 90.4,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0_Cape_Emerald": {
+    "minCard": 112.2,
+    "minOther": 91.8,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0_Cape_Phoenix": {
+    "minCard": 71.3,
+    "minOther": 71.3,
+    "trisUnderCardTarget": 156,
+    "trisUnderOtherTarget": 347,
+    "meetsTarget": false,
+    "pass": false
+   },
+   "W0_Cape_Starfall": {
+    "minCard": 111.7,
+    "minOther": 91.4,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   }
+  },
+  "pass": false
+ },
+ "weld": {
+  "pieces": {
+   "W0_Cape_Red": {
+    "bentShare": 0.039,
+    "named": {},
+    "pass": true
+   },
+   "W0_Cape_Autumn": {
+    "bentShare": 0.0378,
+    "named": {},
+    "pass": true
+   },
+   "W0_Cape_Knight": {
+    "bentShare": 0.04,
+    "named": {},
+    "pass": true
+   },
+   "W0_Cape_Emerald": {
+    "bentShare": 0.0388,
+    "named": {},
+    "pass": true
+   },
+   "W0_Cape_Phoenix": {
+    "bentShare": 0.0224,
+    "named": {},
+    "pass": true
+   },
+   "W0_Cape_Starfall": {
+    "bentShare": 0.0386,
+    "named": {},
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "stills": [],
+ "seconds": 28.6,
+ "summary": {
+  "16_clean": "PASS",
+  "budget": "PASS",
+  "glow": "PASS",
+  "texels": "FAIL",
+  "weld": "PASS"
+ }
+}

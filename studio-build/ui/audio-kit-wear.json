@@ -1,0 +1,729 @@
+{
+  "note": "VoxelWars wardrobe feel sound kit (R2-S10-FEEL build step A2), experience-designer, 2026-11-15. NOBODY HAS HEARD ANY OF THIS: every pick is by its Creator Store listing, so expect a swap round at Ask F3. 12 rows: the 4 FEEL keys (WearCloth, WearMetal, WearRare, CapeFlap) and the 8 dressing-room keys the 2a room was built with (WardrobeOpen, WardrobeClose, TryOn, Wear, TakeOff, TurnTick, Swish, RoomTone), each with a pick and 2 alternates, 36 distinct ids. Every id is a free ProSoundEffects upload in the Creator Store's licensed sound library (Creator.Name from MarketplaceService:GetProductInfo; IsForSale false and no PriceInRobux, so nothing needs a licence purchase); nothing was uploaded. Each id was checked in the VoxelWars Studio place in the Edit data model: a Sound parented to SoundService at Volume 0, ContentProvider:PreloadAsync answered Success, IsLoaded read true and TimeLength is the 'seconds' here; every Sound was destroyed and none remains. Controls: rbxassetid://1 and a made-up rbxasset://sounds/ path both answered Failure while parented. Unparented, PreloadAsync answered Success for every id, the two controls included, and nothing loaded, so only the parented reading counts. An Edit load does not prove a live server, a phone, the onset or the loudness: AudioProbe's MeasureStart reads those in the F1 session (C153 Rows).",
+  "fieldNotes": {
+    "volume": "Sound.Volume, the architecture's starting level (roblox-architect-wardrobe-feel.md, Config table). Heard level is this times the group level. Set at Ask F3.",
+    "speed": "Sound.PlaybackSpeed. Changes pitch too.",
+    "gap": "Least seconds between two plays of this row from one source. The architecture gives CapeFlap 1, WearCloth and WearMetal 0.05, WearRare 0.1 and TurnTick 0.25; the other carried rows use 0.05 as the polish UI rows do.",
+    "space": "2D plays in SoundService; 3D plays from a part with RollOffMode InverseTapered, rollMin and rollMax in studs.",
+    "self2D": "Optional. true: the local player's own use plays 2D at this volume, other characters play 3D with this row's roll-off.",
+    "jitter": "Optional. Random speed spread per play. CapeFlap's 0.05 is the architecture's; TurnTick's 0.04 is mine, so repeated ticks do not machine-gun; drop it if unwanted.",
+    "stopAfter": "Fade out and stop this many seconds into the sound. Every one-shot file here runs longer than its moment, so every one-shot row has one, from the architecture's Config table.",
+    "targetSeconds": "The length W0 (w0-spec.md section 8) or the 2a board (section 12) asks for. null for the loop.",
+    "heardSeconds": "min(seconds / speed, stopAfter), the length C153 Rows judges. Loops are exempt.",
+    "heardRatio": "heardSeconds / targetSeconds. C153 Rows wants 0.5 to 1.6; every pick and alternate here is inside it.",
+    "short": "One line for Shared.AudioAlternates Notes (Short).",
+    "storePage": "The Creator Store page Aiden opens to listen (Ask F3).",
+    "loaded": "true means the Edit check above passed.",
+    "f3": "Optional. FEEL fix round 1's reading of this row (experience-designer-feel-f3.md, AudioProbe MeasureStart, three passes) and why it changed or kept its pick."
+  },
+  "audioAlternates": {
+    "section": {
+      "Name": "Wardrobe",
+      "Rows": [
+        "WearCloth",
+        "WearMetal",
+        "WearRare",
+        "CapeFlap",
+        "WardrobeOpen",
+        "WardrobeClose",
+        "TryOn",
+        "Wear",
+        "TakeOff",
+        "TurnTick",
+        "Swish",
+        "RoomTone"
+      ]
+    },
+    "rows": {
+      "WearCloth": {
+        "Short": "Cloth movement: sliding, rubbing, light smacks, rustling (take 1).",
+        "Seconds": 0.705,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9113823112",
+            "Seconds": 0.87
+          },
+          {
+            "Id": "rbxassetid://9113824230",
+            "Seconds": 0.939
+          }
+        ]
+      },
+      "WearMetal": {
+        "Short": "Keys on a small ring, grabbed: light metal clinks.",
+        "Seconds": 0.495,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9116163913",
+            "Seconds": 0.942
+          },
+          {
+            "Id": "rbxassetid://9113156159",
+            "Seconds": 0.965
+          }
+        ]
+      },
+      "WearRare": {
+        "Short": "Synth sparkle tone, bell tone burst: one ding with an echoey ring (Burst 4).",
+        "Seconds": 0.872,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9116394545",
+            "Seconds": 1.431
+          },
+          {
+            "Id": "rbxassetid://9114301515",
+            "Seconds": 2.444
+          }
+        ]
+      },
+      "CapeFlap": {
+        "Short": "Cloth flap: whump, heavy rustle, muffled. One flap.",
+        "Seconds": 0.594,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9113819586",
+            "Seconds": 0.537
+          },
+          {
+            "Id": "rbxassetid://9113820124",
+            "Seconds": 0.613
+          }
+        ]
+      },
+      "WardrobeOpen": {
+        "Short": "Wooden cabinet doors, open and close (take 6).",
+        "Seconds": 0.814,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9113656789",
+            "Seconds": 0.854
+          },
+          {
+            "Id": "rbxassetid://9113821992",
+            "Seconds": 0.781
+          }
+        ]
+      },
+      "WardrobeClose": {
+        "Short": "Soft wood hits inside a cabinet, short hand slide, pat.",
+        "Seconds": 0.84,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9120890516",
+            "Seconds": 0.958
+          },
+          {
+            "Id": "rbxassetid://9120890896",
+            "Seconds": 0.845
+          }
+        ]
+      },
+      "TryOn": {
+        "Short": "Clothing on a rack: moving, hanging, handling (take 1).",
+        "Seconds": 0.849,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9113821935",
+            "Seconds": 0.882
+          },
+          {
+            "Id": "rbxassetid://9113823418",
+            "Seconds": 1.093
+          }
+        ]
+      },
+      "Wear": {
+        "Short": "Synth sparkle bell, high ding with a ring (take 3).",
+        "Seconds": 1.12,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9126073026",
+            "Seconds": 1.163
+          },
+          {
+            "Id": "rbxassetid://9114557074",
+            "Seconds": 1.371
+          }
+        ]
+      },
+      "TakeOff": {
+        "Short": "Cloth flap 20 (CapeFlap's set): a soft cloth whump, close to a pull.",
+        "Seconds": 0.613,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9113823745",
+            "Seconds": 0.918
+          },
+          {
+            "Id": "rbxassetid://9113822269",
+            "Seconds": 0.915
+          },
+          {
+            "Id": "rbxassetid://9113823265",
+            "Seconds": 1.529
+          }
+        ]
+      },
+      "TurnTick": {
+        "Short": "Soft impact on a temple block, a resonant wood clunk (take 2).",
+        "Seconds": 0.5,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9120917604",
+            "Seconds": 0.499
+          },
+          {
+            "Id": "rbxassetid://9120917794",
+            "Seconds": 0.478
+          }
+        ]
+      },
+      "Swish": {
+        "Short": "Soft paddle swish (take 14), the shortest of the set.",
+        "Seconds": 0.488,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9119702970",
+            "Seconds": 0.767
+          },
+          {
+            "Id": "rbxassetid://9126014226",
+            "Seconds": 0.672
+          }
+        ]
+      },
+      "RoomTone": {
+        "Short": "Fireplace, crackly, constant burning flame (take 3), tagged Loop.",
+        "Seconds": 36.011,
+        "Alts": [
+          {
+            "Id": "rbxassetid://9112780193",
+            "Seconds": 36.011
+          },
+          {
+            "Id": "rbxassetid://9112858540",
+            "Seconds": 46.01
+          }
+        ]
+      }
+    },
+    "how": "luau-scripter's A4 copies this into Shared.AudioAlternates as one more Sections entry and the 12 Rows notes, the shape { Short, Seconds, Alts = { { Id, Seconds } } } the module already uses."
+  },
+  "gating": "The 4 FEEL rows go into Config.Audio.Rows only if theme.KitArt.Enabled; the 8 carried room rows only if theme.Wardrobe.Enabled (architecture Config section). This file writes no Config.",
+  "gaps": {
+    "WearRare": "No listing gives a warm two-note chime under a second. The pick is the only two-tone chime listing; it is a synth elevator bell, 2.4 s, cut at 0.6.",
+    "WardrobeOpen": "No wardrobe listing. Cabinet doors (wood) hold the open and the close in one file; no cloth swish is in it.",
+    "TakeOff": "No cloth pull listing. A short cloth movement stands in.",
+    "RoomTone": "No muffled town without voices. Fireplace crackle only."
+  },
+  "rows": [
+    {
+      "key": "WearCloth",
+      "id": "rbxassetid://9113822732",
+      "seconds": 0.705,
+      "volume": 0.4,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Cloth Movement 1. Listing: cloth movement, sliding, rubbing, thudding, light smacks, rustling. The shortest take of the set; StopAfter 0.35 keeps the first rustle.",
+      "short": "Cloth movement: sliding, rubbing, light smacks, rustling (take 1).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.35,
+      "targetSeconds": 0.3,
+      "heardSeconds": 0.35,
+      "heardRatio": 1.17,
+      "storePage": "https://create.roblox.com/store/asset/9113822732",
+      "storeName": "Cloth Movement 1 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9113823112",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.87,
+          "what": "Cloth Movement 6, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113823112"
+        },
+        {
+          "id": "rbxassetid://9113824230",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.939,
+          "what": "Cloth Movement 24, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113824230"
+        }
+      ]
+    },
+    {
+      "key": "WearMetal",
+      "id": "rbxassetid://9125616884",
+      "seconds": 0.495,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Keys Handling Small Ring With Metal Clinks Grab 3. Listing: keys handling, small ring with metal clinks, grab, movement. The shortest light clink found; it may read as keys rather than a crown.",
+      "short": "Keys on a small ring, grabbed: light metal clinks.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.3,
+      "targetSeconds": 0.25,
+      "heardSeconds": 0.3,
+      "heardRatio": 1.2,
+      "storePage": "https://create.roblox.com/store/asset/9125616884",
+      "storeName": "Keys Handling Small Ring With Metal Clinks G (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9116163913",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.942,
+          "what": "Key Dings Metal Clinking 14. Listing: key dings, jingle, metal clinking, possible use wind chimes. A brighter single ding.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9116163913"
+        },
+        {
+          "id": "rbxassetid://9113156159",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.965,
+          "what": "Armor Metal 1. Listing: armor handling, metal, becomes more hollow. The most armour-like, heavier.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113156159"
+        }
+      ]
+    },
+    {
+      "key": "WearRare",
+      "id": "rbxassetid://9126071452",
+      "seconds": 0.872,
+      "volume": 0.3,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.1,
+      "what": "Synth Sparkle Tone High Pitch Bell Tone Burst 4. Listing: synth sparkle tone, bell tone burst, ding, echoey ring. One note, the same family as RevealRare and BuyGold.",
+      "short": "Synth sparkle tone, bell tone burst: one ding with an echoey ring (Burst 4).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.6,
+      "targetSeconds": 0.5,
+      "heardSeconds": 0.6,
+      "heardRatio": 1.2,
+      "storePage": "https://create.roblox.com/store/asset/9126071452",
+      "storeName": "Synth Sparkle Tone High Pitch Bell Tone Burst 4 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9116394545",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.431,
+          "what": "Magic Glows Soft Clusters Of Chiming Hits 1. Listing: magic glow, soft cluster of chiming hits, ringing, shimmering, twinkling. More than two notes, softer and more magical.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9116394545"
+        },
+        {
+          "id": "rbxassetid://9114301515",
+          "uploader": "ProSoundEffects",
+          "seconds": 2.444,
+          "what": "Elevator Bell Synth Chimes 2. Listing: elevator bell, synth chimes, group of tones, up and down. The only listing that describes a two-tone chime. Unheard: whether both tones land inside StopAfter 0.6, and whether it reads as an elevator. If only one tone lands, StopAfter 0.8 is still inside C153's window (0.25 to 0.8 s).",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9114301515"
+        }
+      ],
+      "f3": "Fix round 1 (experience-designer-feel-f3.md): the old pick's onset was 0.18-0.20 s; this one reads 0.044-0.065 s onset and peak x Volume 36.1-38.2 at 0.3. One bell, not W0's two-note chime (F3 #9, Aiden's ears at F3)."
+    },
+    {
+      "key": "CapeFlap",
+      "id": "rbxassetid://9113819689",
+      "seconds": 0.594,
+      "volume": 0.25,
+      "speed": 1,
+      "group": "Sfx",
+      "space": "3D",
+      "rollMin": 4,
+      "rollMax": 30,
+      "loop": false,
+      "gap": 1,
+      "what": "Cloth Flap 12. Listing: cloth flap, whump, heavy rustle, muffled. One flap by its listing; never looped.",
+      "short": "Cloth flap: whump, heavy rustle, muffled. One flap.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "self2D": true,
+      "jitter": 0.05,
+      "stopAfter": 0.35,
+      "targetSeconds": 0.3,
+      "heardSeconds": 0.35,
+      "heardRatio": 1.17,
+      "storePage": "https://create.roblox.com/store/asset/9113819689",
+      "storeName": "Cloth Flap 12 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9113819586",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.537,
+          "what": "Cloth Flap 11, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113819586"
+        },
+        {
+          "id": "rbxassetid://9113820124",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.613,
+          "what": "Cloth Flap 20, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113820124"
+        }
+      ]
+    },
+    {
+      "key": "WardrobeOpen",
+      "id": "rbxassetid://9113656909",
+      "seconds": 0.814,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Cabinet Doors 6. Listing: cabinet doors, open and close, wood. One file holds both moves; StopAfter 0.6 keeps the opening, and the close may still land inside it. No cloth swish is in the file; alternate 2 is the cloth-and-hanger option.",
+      "short": "Wooden cabinet doors, open and close (take 6).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.6,
+      "targetSeconds": 0.6,
+      "heardSeconds": 0.6,
+      "heardRatio": 1.0,
+      "storePage": "https://create.roblox.com/store/asset/9113656909",
+      "storeName": "Cabinet Doors 6 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9113656789",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.854,
+          "what": "Cabinet Doors 3, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113656789"
+        },
+        {
+          "id": "rbxassetid://9113821992",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.781,
+          "what": "Clothing On Rack 4. Listing: clothing on a rack, moving items around, hanging, handling. Hangers and cloth, no door.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113821992"
+        }
+      ]
+    },
+    {
+      "key": "WardrobeClose",
+      "id": "rbxassetid://9120890881",
+      "seconds": 0.84,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Wood Hits Interior Cabinet Soft Hits 5. Listing: wood hits, interior cabinet, soft hits with short hand slide, pat, drawer. A soft wooden thump; no door latch or creak.",
+      "short": "Soft wood hits inside a cabinet, short hand slide, pat.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.35,
+      "targetSeconds": 0.3,
+      "heardSeconds": 0.35,
+      "heardRatio": 1.17,
+      "storePage": "https://create.roblox.com/store/asset/9120890881",
+      "storeName": "Wood Hits Interior Cabinet Soft Hits 5 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9120890516",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.958,
+          "what": "Wood Hits Interior Cabinet Soft Hits 3, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9120890516"
+        },
+        {
+          "id": "rbxassetid://9120890896",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.845,
+          "what": "Wood Hits Interior Cabinet Soft Hits 6, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9120890896"
+        }
+      ]
+    },
+    {
+      "key": "TryOn",
+      "id": "rbxassetid://9113821869",
+      "seconds": 0.849,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Clothing On Rack 1. Listing: clothing on rack, moving items around, hanging, handling. A cloth-and-hanger handle; it plays for the non-kit cards (skin, hair, name, title, trail, effects). Hangers may tick.",
+      "short": "Clothing on a rack: moving, hanging, handling (take 1).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.4,
+      "targetSeconds": 0.4,
+      "heardSeconds": 0.4,
+      "heardRatio": 1.0,
+      "storePage": "https://create.roblox.com/store/asset/9113821869",
+      "storeName": "Clothing On Rack 1 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9113821935",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.882,
+          "what": "Clothing On Rack 3, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113821935"
+        },
+        {
+          "id": "rbxassetid://9113823418",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.093,
+          "what": "Cloth Movement 13. Listing: cloth movement, sliding, rubbing, thudding, light smacks, rustling. Cloth only, no hangers.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113823418"
+        }
+      ]
+    },
+    {
+      "key": "Wear",
+      "id": "rbxassetid://9126073064",
+      "seconds": 1.12,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Synth Sparkle Tone High Pitch Bell Tone Ding 3. Listing: synth sparkle tone, high pitch bell tone, ding, ring, UI. The family of BuyGold, RevealRare and LevelUp; this take is not used elsewhere. Plays on top of Equip's snap.",
+      "short": "Synth sparkle bell, high ding with a ring (take 3).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.6,
+      "targetSeconds": 0.5,
+      "heardSeconds": 0.6,
+      "heardRatio": 1.2,
+      "storePage": "https://create.roblox.com/store/asset/9126073064",
+      "storeName": "Synth Sparkle Tone High Pitch Bell Tone Ding (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9126073026",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.163,
+          "what": "Synth Sparkle Tone High Pitch Bell Tone Ding 1, same family.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9126073026"
+        },
+        {
+          "id": "rbxassetid://9114557074",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.371,
+          "what": "Gas Pump Bell CU Metallic Dinging Muted 4. Listing: gas pump bell, close metallic dinging, muted, sharp ticking ring. A real small bell, drier and less sweet.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9114557074"
+        }
+      ],
+      "f3": "Fix round 1 (experience-designer-feel-f3.md): no measured bell starts within 0.08 s (pick 0.133-0.154 s). Kept at 0.35. C153 Rows exempts Wear from the onset rule, because it plays layered behind Equip, which answers the press in the same frame; its loudness (23.9-25.2) is still judged."
+    },
+    {
+      "key": "TakeOff",
+      "id": "rbxassetid://9113820124",
+      "seconds": 0.613,
+      "volume": 0.2,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Cloth Flap 20 (SFX), CapeFlap's set. Listing: cloth flap, whump, heavy rustle, muffled. A soft cloth whump, close to a pull; its signal ends at 0.27-0.29 s, inside StopAfter.",
+      "short": "Cloth flap 20 (CapeFlap's set): a soft cloth whump, close to a pull.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.3,
+      "targetSeconds": 0.25,
+      "heardSeconds": 0.3,
+      "heardRatio": 1.2,
+      "storePage": "https://create.roblox.com/store/asset/9113820124",
+      "storeName": "Cloth Flap 20 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9113823745",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.918,
+          "what": "Cloth Movement 15. Listing: cloth movement, sliding, rubbing, thudding, light smacks, rustling. No listing says pull; this is the closest short cloth move.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113823745"
+        },
+        {
+          "id": "rbxassetid://9113822269",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.915,
+          "what": "Clothing Stuff Into Duffel Bag 3. Listing: pick up a shirt, stuff it into a duffel bag, with buckle movement. A buckle may clink.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113822269"
+        },
+        {
+          "id": "rbxassetid://9113823265",
+          "uploader": "ProSoundEffects",
+          "seconds": 1.529,
+          "what": "Cloth Movement 10, the WearCloth set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9113823265"
+        }
+      ],
+      "f3": "Fix round 1 (experience-designer-feel-f3.md): the old pick read onset 0.177 s and peak x Volume 7.1-7.9; this one reads onset 0.043 s and peak 248.3, so 0.2 gives 49.7 (0.35 would read 86.9, 1.6 times the loudest room row)."
+    },
+    {
+      "key": "TurnTick",
+      "id": "rbxassetid://9120917609",
+      "seconds": 0.5,
+      "volume": 0.35,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.25,
+      "what": "Wood Impacts Soft Impacts On Temple Blocks 2. Listing: soft impacts on temple blocks, soft resonant clunks, higher pitch at tail. Cut at 0.1 s it is a soft wood tick. Take 1 (9120917438) is already the Polish UiTab and UiClose pick, so this row uses other takes.",
+      "short": "Soft impact on a temple block, a resonant wood clunk (take 2).",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "jitter": 0.04,
+      "stopAfter": 0.1,
+      "targetSeconds": 0.1,
+      "heardSeconds": 0.1,
+      "heardRatio": 1.0,
+      "storePage": "https://create.roblox.com/store/asset/9120917609",
+      "storeName": "Wood Impacts Soft Impacts On Temple Blocks 2 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9120917604",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.499,
+          "what": "Wood Impacts Soft Impacts On Temple Blocks 3, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9120917604"
+        },
+        {
+          "id": "rbxassetid://9120917794",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.478,
+          "what": "Wood Impacts Soft Impacts On Temple Blocks 5, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9120917794"
+        }
+      ]
+    },
+    {
+      "key": "Swish",
+      "id": "rbxassetid://9119703221",
+      "seconds": 0.488,
+      "volume": 0.4,
+      "speed": 1,
+      "group": "Ui",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": false,
+      "gap": 0.05,
+      "what": "Swish Paddle Swish Soft Various Versions 14. Listing: swish, paddle swish, soft, various versions. A short air swish; softer than the SwingSword swish set.",
+      "short": "Soft paddle swish (take 14), the shortest of the set.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "stopAfter": 0.35,
+      "targetSeconds": 0.3,
+      "heardSeconds": 0.35,
+      "heardRatio": 1.17,
+      "storePage": "https://create.roblox.com/store/asset/9119703221",
+      "storeName": "Swish Paddle Swish Soft Various Versions 14 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9119702970",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.767,
+          "what": "Swish Paddle Swish Soft Various Versions 8, same set.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9119702970"
+        },
+        {
+          "id": "rbxassetid://9126014226",
+          "uploader": "ProSoundEffects",
+          "seconds": 0.672,
+          "what": "Swish Paddle Swish Very Soft Various Versions 3. Listing: very soft.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9126014226"
+        }
+      ],
+      "f3": "Fix round 1 (experience-designer-feel-f3.md): onset 0.043 s; peak 26.4-27.4, so 0.4 gives 10.56-10.95 (it needs 0.379 or more)."
+    },
+    {
+      "key": "RoomTone",
+      "id": "rbxassetid://9112780212",
+      "seconds": 36.011,
+      "volume": 0.15,
+      "speed": 1,
+      "group": "Ambience",
+      "space": "2D",
+      "rollMin": null,
+      "rollMax": null,
+      "loop": true,
+      "gap": 0,
+      "what": "Fireplace Constant Burning Flame 3. Listing: fireplace, crackly, constant burning flame, loop. Crackle only: the only town or village beds in the library carry voices (chatter, a baby crying), so the muffled town is left out. The hub's AmbFire uses takes 4, 1 and 2 of this set, so the room sounds like the same fires.",
+      "short": "Fireplace, crackly, constant burning flame (take 3), tagged Loop.",
+      "uploader": "ProSoundEffects",
+      "loaded": true,
+      "targetSeconds": null,
+      "heardSeconds": null,
+      "storePage": "https://create.roblox.com/store/asset/9112780212",
+      "storeName": "Fireplace Constant Burning Flame 3 (SFX)",
+      "alts": [
+        {
+          "id": "rbxassetid://9112780193",
+          "uploader": "ProSoundEffects",
+          "seconds": 36.011,
+          "what": "Fireplace Constant Burning Flame 1, same set, tagged Loop. Already listed in assets.json as an AmbFire alternate.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9112780193"
+        },
+        {
+          "id": "rbxassetid://9112858540",
+          "uploader": "ProSoundEffects",
+          "seconds": 46.01,
+          "what": "Rain Through Nearly Closed Window 1. Listing: rain, interior, through a nearly closed window, distant, constant, loop. A different mood; the hub never rains.",
+          "loaded": true,
+          "storePage": "https://create.roblox.com/store/asset/9112858540"
+        }
+      ],
+      "f3": "Fix round 1: a loop row is judged on Loop and length only (loaded, TimeLength above 0), not on onset or loudness. F1 proved Looped, TimeLength 36.01 and the wrap."
+    }
+  ],
+  "fixRound1": "2026-11-15, Game Master decision (FEEL fix round 1, from experience-designer-feel-f3.md): WearRare -> 9126071452 (Volume 0.3), TakeOff -> 9113820124 at Volume 0.2 (its old pick 9113823745 moved to its alternates), Swish Volume 0.4; Wear keeps 9126073064 and is exempt from C153 Rows' onset rule (loudness still judged); RoomTone and any loop row is judged on Loop and length only. Every id here was already in content/assets.json verified (A2). Nobody has heard these swaps yet: Aiden's ears at Ask F3."
+}

@@ -1,0 +1,1 @@
+{"ok":true,"row":{"source":"queue","launchedAfter":10.9,"backInHub":true,"botCount":3,"activeAfter":0,"case":"default","realCount":1,"queueBotsMax":3,"matchId":3,"activeBefore":0,"found":true,"hubBots":0,"strayClosed":false,"inMatch":true,"judged":true,"queued":"BedWars","transport":"QueueService.Join(player, \"BedWars\") on the server"}}

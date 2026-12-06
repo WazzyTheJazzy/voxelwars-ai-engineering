@@ -1,0 +1,73 @@
+{
+  "at": "2026-11-07T18:56:03.607Z",
+  "mirror": {
+    "at": "2026-11-07T18:55:59.342Z",
+    "place": {
+      "placeVersion": 255,
+      "placeId": 102398406188704,
+      "name": "VoxelWars",
+      "gameId": 10773531246
+    },
+    "count": 126,
+    "total": 126,
+    "complete": true
+  },
+  "files": 126,
+  "counts": {
+    "high": 1,
+    "low": 4
+  },
+  "blocking": 1,
+  "findings": [
+    {
+      "id": "L1",
+      "severity": "high",
+      "gate": "selene",
+      "file": "src-mirror\\ServerScriptService\\Server\\Services\\ArenaDecor.luau",
+      "line": 719,
+      "title": "[if_same_then_else] this has the same block as a previous if",
+      "detail": "Selene error (if_same_then_else).",
+      "remedy": "Fix before shipping — Selene errors are real defects."
+    },
+    {
+      "id": "L2",
+      "severity": "low",
+      "gate": "selene",
+      "file": "src-mirror\\ServerStorage\\VoxelTest\\ArenaHarness.luau",
+      "line": 161,
+      "title": "[unused_variable] evidence is assigned a value, but never used",
+      "detail": "Selene warning (unused_variable).",
+      "remedy": "Advisory; clean up when touching the file."
+    },
+    {
+      "id": "F1",
+      "severity": "low",
+      "gate": "stylua",
+      "file": "src-mirror\\ServerScriptService\\Server\\Services\\ArenaDecor.luau",
+      "line": 0,
+      "title": "File is not stylua-formatted",
+      "detail": "Formatting drift. Non-blocking, but it makes diffs noisy.",
+      "remedy": "Run: node foreman.mjs fmt <game>"
+    },
+    {
+      "id": "F1",
+      "severity": "low",
+      "gate": "stylua",
+      "file": "src-mirror\\ServerStorage\\VoxelTest\\ArenaHarness.luau",
+      "line": 0,
+      "title": "File is not stylua-formatted",
+      "detail": "Formatting drift. Non-blocking, but it makes diffs noisy.",
+      "remedy": "Run: node foreman.mjs fmt <game>"
+    },
+    {
+      "id": "F1",
+      "severity": "low",
+      "gate": "stylua",
+      "file": "src-mirror\\ReplicatedStorage\\Shared\\MetaConfig.luau",
+      "line": 0,
+      "title": "File is not stylua-formatted",
+      "detail": "Formatting drift. Non-blocking, but it makes diffs noisy.",
+      "remedy": "Run: node foreman.mjs fmt <game>"
+    }
+  ]
+}

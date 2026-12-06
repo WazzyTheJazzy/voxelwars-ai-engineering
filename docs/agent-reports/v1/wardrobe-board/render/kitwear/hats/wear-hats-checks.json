@@ -1,0 +1,268 @@
+{
+ "family": "hats",
+ "16_clean": {
+  "pieces": {
+   "W0A_Hat_PumpkinHat": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": -0.0565,
+    "boxExcessXYZ": [
+     -0.0565,
+     -0.158,
+     -0.0565
+    ],
+    "cover": {
+     "samples": 304,
+     "exempt": 0,
+     "uncovered": 0,
+     "worst": -0.09,
+     "at": []
+    },
+    "faults": [],
+    "pass": true
+   },
+   "W0A_Hat_Beanie": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": -0.132,
+    "boxExcessXYZ": [
+     -0.132,
+     -0.2079,
+     -0.132
+    ],
+    "cover": {
+     "samples": 304,
+     "exempt": 0,
+     "uncovered": 0,
+     "worst": -0.021,
+     "at": []
+    },
+    "faults": [],
+    "pass": true
+   },
+   "W0A_Hat_KnightHelm": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": -0.0327,
+    "boxExcessXYZ": [
+     -0.1108,
+     -0.0327,
+     -0.0858
+    ],
+    "cover": {
+     "samples": 304,
+     "exempt": 0,
+     "uncovered": 0,
+     "worst": -0.0404,
+     "at": []
+    },
+    "faults": [],
+    "pass": true
+   },
+   "W0A_Hat_Crown": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": -0.096,
+    "boxExcessXYZ": [
+     -0.096,
+     -0.1403,
+     -0.096
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   },
+   "W0A_Hat_FlameHalo": {
+    "islands": [],
+    "singleSided": [],
+    "thin": [],
+    "flipped": 0,
+    "degenerate": 0,
+    "invertedShading": 0,
+    "outline": {},
+    "boxExcess": -0.0633,
+    "boxExcessXYZ": [
+     -0.0633,
+     -0.0723,
+     -0.0674
+    ],
+    "cover": null,
+    "faults": [],
+    "pass": true
+   }
+  },
+  "pass": true,
+  "constants": {
+   "touch": 0.01,
+   "minThick": 0.008,
+   "outlineTol": 0.02,
+   "boxTol": 0.12,
+   "coverIn": 0.004,
+   "openingBand": 0.012
+  }
+ },
+ "budget": {
+  "items": {
+   "W0A_Hat_PumpkinHat": {
+    "tris": 739,
+    "cap": 1500,
+    "pass": true
+   },
+   "W0A_Hat_Beanie": {
+    "tris": 642,
+    "cap": 1500,
+    "pass": true
+   },
+   "W0A_Hat_KnightHelm": {
+    "tris": 949,
+    "cap": 1500,
+    "pass": true
+   },
+   "W0A_Hat_Crown": {
+    "tris": 1442,
+    "cap": 1500,
+    "pass": true
+   },
+   "W0A_Hat_FlameHalo": {
+    "tris": 902,
+    "cap": 1500,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "glow": {
+  "items": {
+   "W0A_Hat_PumpkinHat": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0A_Hat_Beanie": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0A_Hat_KnightHelm": {
+    "share": 0.0,
+    "cap": 0.0,
+    "pass": true
+   },
+   "W0A_Hat_Crown": {
+    "share": 0.0177,
+    "cap": 0.08,
+    "pass": true
+   },
+   "W0A_Hat_FlameHalo": {
+    "share": 0.049,
+    "cap": 0.12,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "texels": {
+  "pieces": {
+   "W0A_Hat_PumpkinHat": {
+    "minCard": 80.8,
+    "minOther": 80.8,
+    "trisUnderCardTarget": 263,
+    "trisUnderOtherTarget": 313,
+    "meetsTarget": false,
+    "pass": true
+   },
+   "W0A_Hat_Beanie": {
+    "minCard": 142.2,
+    "minOther": 116.4,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0A_Hat_KnightHelm": {
+    "minCard": 89.5,
+    "minOther": 89.5,
+    "trisUnderCardTarget": 411,
+    "trisUnderOtherTarget": 433,
+    "meetsTarget": false,
+    "pass": true
+   },
+   "W0A_Hat_Crown": {
+    "minCard": 128.8,
+    "minOther": 105.4,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   },
+   "W0A_Hat_FlameHalo": {
+    "minCard": 120.8,
+    "minOther": 120.7,
+    "trisUnderCardTarget": 0,
+    "trisUnderOtherTarget": 0,
+    "meetsTarget": true,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "weld": {
+  "pieces": {
+   "W0A_Hat_PumpkinHat": {
+    "bentShare": 0.0,
+    "named": {},
+    "pass": true
+   },
+   "W0A_Hat_Beanie": {
+    "bentShare": 0.0,
+    "named": {},
+    "pass": true
+   },
+   "W0A_Hat_KnightHelm": {
+    "bentShare": 0.0,
+    "named": {},
+    "pass": true
+   },
+   "W0A_Hat_Crown": {
+    "bentShare": 0.0,
+    "named": {},
+    "pass": true
+   },
+   "W0A_Hat_FlameHalo": {
+    "bentShare": 0.0,
+    "named": {},
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "stills": [],
+ "seconds": 25.4,
+ "summary": {
+  "16_clean": "PASS",
+  "budget": "PASS",
+  "glow": "PASS",
+  "texels": "PASS",
+  "weld": "PASS"
+ }
+}

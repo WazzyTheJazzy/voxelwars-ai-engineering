@@ -1,0 +1,1512 @@
+{
+  "format": "t-interactive-mirror/1",
+  "at": "2026-12-01T07:58:55.099Z",
+  "place": {
+    "placeVersion": 796,
+    "placeId": 102398406188704,
+    "name": "VoxelWars",
+    "gameId": 10773531246
+  },
+  "complete": true,
+  "count": 166,
+  "total": 166,
+  "missing": [],
+  "unreadable": [],
+  "problems": [],
+  "files": {
+    "ReplicatedStorage/Shared/AnimationData.luau": {
+      "path": "ReplicatedStorage.Shared.AnimationData",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 15654,
+      "bytes": 391814,
+      "hash": 1710091370
+    },
+    "ReplicatedStorage/Shared/AnimationDataCard.luau": {
+      "path": "ReplicatedStorage.Shared.AnimationDataCard",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 404,
+      "bytes": 10872,
+      "hash": 2277362437
+    },
+    "ReplicatedStorage/Shared/AudioAlternates.luau": {
+      "path": "ReplicatedStorage.Shared.AudioAlternates",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 736,
+      "bytes": 20624,
+      "hash": 2118973194
+    },
+    "ReplicatedStorage/Shared/BlockCube.luau": {
+      "path": "ReplicatedStorage.Shared.BlockCube",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 103,
+      "bytes": 3482,
+      "hash": 3231430160
+    },
+    "ReplicatedStorage/Shared/Blocks.luau": {
+      "path": "ReplicatedStorage.Shared.Blocks",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 214,
+      "bytes": 5165,
+      "hash": 1854141270
+    },
+    "ReplicatedStorage/Shared/BowFlight.luau": {
+      "path": "ReplicatedStorage.Shared.BowFlight",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 41,
+      "bytes": 1383,
+      "hash": 2590976851
+    },
+    "ReplicatedStorage/Shared/CharacterRig.luau": {
+      "path": "ReplicatedStorage.Shared.CharacterRig",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 221,
+      "bytes": 7491,
+      "hash": 2406697673
+    },
+    "ReplicatedStorage/Shared/ClassGear.luau": {
+      "path": "ReplicatedStorage.Shared.ClassGear",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 471,
+      "bytes": 14362,
+      "hash": 1642392329
+    },
+    "ReplicatedStorage/Shared/ClassKits.luau": {
+      "path": "ReplicatedStorage.Shared.ClassKits",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 117,
+      "bytes": 4540,
+      "hash": 1569207499
+    },
+    "ReplicatedStorage/Shared/Config.luau": {
+      "path": "ReplicatedStorage.Shared.Config",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3374,
+      "bytes": 111843,
+      "hash": 938796655
+    },
+    "ReplicatedStorage/Shared/CosFx.luau": {
+      "path": "ReplicatedStorage.Shared.CosFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1261,
+      "bytes": 44041,
+      "hash": 64495891
+    },
+    "ReplicatedStorage/Shared/Grid.luau": {
+      "path": "ReplicatedStorage.Shared.Grid",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 47,
+      "bytes": 1193,
+      "hash": 1724232410
+    },
+    "ReplicatedStorage/Shared/IconRects.luau": {
+      "path": "ReplicatedStorage.Shared.IconRects",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 301,
+      "bytes": 11743,
+      "hash": 1679581285
+    },
+    "ReplicatedStorage/Shared/Items.luau": {
+      "path": "ReplicatedStorage.Shared.Items",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 171,
+      "bytes": 3858,
+      "hash": 3909962038
+    },
+    "ReplicatedStorage/Shared/KitAssets.luau": {
+      "path": "ReplicatedStorage.Shared.KitAssets",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 301,
+      "bytes": 9848,
+      "hash": 3841979406
+    },
+    "ReplicatedStorage/Shared/KnockbackHold.luau": {
+      "path": "ReplicatedStorage.Shared.KnockbackHold",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 147,
+      "bytes": 5396,
+      "hash": 1403995804
+    },
+    "ReplicatedStorage/Shared/LootRules.luau": {
+      "path": "ReplicatedStorage.Shared.LootRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 458,
+      "bytes": 15686,
+      "hash": 1416893466
+    },
+    "ReplicatedStorage/Shared/MetaConfig.luau": {
+      "path": "ReplicatedStorage.Shared.MetaConfig",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3717,
+      "bytes": 130174,
+      "hash": 4263993804
+    },
+    "ReplicatedStorage/Shared/NameTag.luau": {
+      "path": "ReplicatedStorage.Shared.NameTag",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 134,
+      "bytes": 4079,
+      "hash": 3983323972
+    },
+    "ReplicatedStorage/Shared/Net.luau": {
+      "path": "ReplicatedStorage.Shared.Net",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 162,
+      "bytes": 6496,
+      "hash": 243439435
+    },
+    "ReplicatedStorage/Shared/Progression.luau": {
+      "path": "ReplicatedStorage.Shared.Progression",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 76,
+      "bytes": 2221,
+      "hash": 3640646522
+    },
+    "ReplicatedStorage/Shared/PropClipData.luau": {
+      "path": "ReplicatedStorage.Shared.PropClipData",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2018,
+      "bytes": 52115,
+      "hash": 2187933085
+    },
+    "ReplicatedStorage/Shared/SkinLayout.luau": {
+      "path": "ReplicatedStorage.Shared.SkinLayout",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 174,
+      "bytes": 6489,
+      "hash": 3551374074
+    },
+    "ReplicatedStorage/Shared/Theme.luau": {
+      "path": "ReplicatedStorage.Shared.Theme",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2580,
+      "bytes": 100858,
+      "hash": 1909152341
+    },
+    "ReplicatedStorage/Shared/ViewModelClips.luau": {
+      "path": "ReplicatedStorage.Shared.ViewModelClips",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 426,
+      "bytes": 12302,
+      "hash": 3268369792
+    },
+    "ReplicatedStorage/Shared/VoxelCell.luau": {
+      "path": "ReplicatedStorage.Shared.VoxelCell",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 47,
+      "bytes": 1940,
+      "hash": 1411515999
+    },
+    "ReplicatedStorage/Shared/WardrobeRules.luau": {
+      "path": "ReplicatedStorage.Shared.WardrobeRules",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1160,
+      "bytes": 42351,
+      "hash": 3805484722
+    },
+    "ReplicatedStorage/Shared/Wear.luau": {
+      "path": "ReplicatedStorage.Shared.Wear",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 788,
+      "bytes": 27860,
+      "hash": 3240711369
+    },
+    "ServerScriptService/Server/Bots/Bot.luau": {
+      "path": "ServerScriptService.Server.Bots.Bot",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 135,
+      "bytes": 3686,
+      "hash": 2916948947
+    },
+    "ServerScriptService/Server/Bots/BotNav.luau": {
+      "path": "ServerScriptService.Server.Bots.BotNav",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 449,
+      "bytes": 14666,
+      "hash": 2205971747
+    },
+    "ServerScriptService/Server/Bots/Brains/BedWars.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.BedWars",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 372,
+      "bytes": 12206,
+      "hash": 1662790330
+    },
+    "ServerScriptService/Server/Bots/Brains/Common.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.Common",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 212,
+      "bytes": 6290,
+      "hash": 4217268061
+    },
+    "ServerScriptService/Server/Bots/Brains/Hub.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.Hub",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 276,
+      "bytes": 10482,
+      "hash": 593255837
+    },
+    "ServerScriptService/Server/Bots/Brains/MurderMystery.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.MurderMystery",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 208,
+      "bytes": 6123,
+      "hash": 277734396
+    },
+    "ServerScriptService/Server/Bots/Brains/SkyWars.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.SkyWars",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 123,
+      "bytes": 3745,
+      "hash": 2208319035
+    },
+    "ServerScriptService/Server/Bots/Brains/Spleef.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.Spleef",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 109,
+      "bytes": 3481,
+      "hash": 2958768344
+    },
+    "ServerScriptService/Server/Bots/Brains/TNTRun.luau": {
+      "path": "ServerScriptService.Server.Bots.Brains.TNTRun",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 84,
+      "bytes": 2156,
+      "hash": 2008179681
+    },
+    "ServerScriptService/Server/Bots/Commands.luau": {
+      "path": "ServerScriptService.Server.Bots.Commands",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 323,
+      "bytes": 9634,
+      "hash": 3955297926
+    },
+    "ServerScriptService/Server/Bots/HubWalks.luau": {
+      "path": "ServerScriptService.Server.Bots.HubWalks",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 328,
+      "bytes": 11259,
+      "hash": 2484756200
+    },
+    "ServerScriptService/Server/Kit.luau": {
+      "path": "ServerScriptService.Server.Kit",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 204,
+      "bytes": 5811,
+      "hash": 3165560259
+    },
+    "ServerScriptService/Server/Main.server.luau": {
+      "path": "ServerScriptService.Server.Main",
+      "className": "Script",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 279,
+      "bytes": 10487,
+      "hash": 291293004
+    },
+    "ServerScriptService/Server/MapRows.luau": {
+      "path": "ServerScriptService.Server.MapRows",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 632,
+      "bytes": 24042,
+      "hash": 1520449130
+    },
+    "ServerScriptService/Server/Modes/BedWars.luau": {
+      "path": "ServerScriptService.Server.Modes.BedWars",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 924,
+      "bytes": 30825,
+      "hash": 68579738
+    },
+    "ServerScriptService/Server/Modes/Duels.luau": {
+      "path": "ServerScriptService.Server.Modes.Duels",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 134,
+      "bytes": 4035,
+      "hash": 4130611758
+    },
+    "ServerScriptService/Server/Modes/MurderMystery.luau": {
+      "path": "ServerScriptService.Server.Modes.MurderMystery",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 473,
+      "bytes": 14284,
+      "hash": 538989886
+    },
+    "ServerScriptService/Server/Modes/SkyWars.luau": {
+      "path": "ServerScriptService.Server.Modes.SkyWars",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 525,
+      "bytes": 16766,
+      "hash": 2383090868
+    },
+    "ServerScriptService/Server/Modes/Spleef.luau": {
+      "path": "ServerScriptService.Server.Modes.Spleef",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 101,
+      "bytes": 3228,
+      "hash": 4221565669
+    },
+    "ServerScriptService/Server/Modes/TNTRun.luau": {
+      "path": "ServerScriptService.Server.Modes.TNTRun",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 158,
+      "bytes": 4527,
+      "hash": 3085473901
+    },
+    "ServerScriptService/Server/Modes/Training.luau": {
+      "path": "ServerScriptService.Server.Modes.Training",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 629,
+      "bytes": 19734,
+      "hash": 628049383
+    },
+    "ServerScriptService/Server/Participant.luau": {
+      "path": "ServerScriptService.Server.Participant",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 292,
+      "bytes": 7502,
+      "hash": 1542899355
+    },
+    "ServerScriptService/Server/RateLimiter.luau": {
+      "path": "ServerScriptService.Server.RateLimiter",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 96,
+      "bytes": 2380,
+      "hash": 3105307771
+    },
+    "ServerScriptService/Server/Services/AnimationCues.luau": {
+      "path": "ServerScriptService.Server.Services.AnimationCues",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 217,
+      "bytes": 7265,
+      "hash": 1996850276
+    },
+    "ServerScriptService/Server/Services/ArenaDecor.luau": {
+      "path": "ServerScriptService.Server.Services.ArenaDecor",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1417,
+      "bytes": 46299,
+      "hash": 351675006
+    },
+    "ServerScriptService/Server/Services/AudioEvents.luau": {
+      "path": "ServerScriptService.Server.Services.AudioEvents",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 180,
+      "bytes": 6097,
+      "hash": 1132636748
+    },
+    "ServerScriptService/Server/Services/BotService.luau": {
+      "path": "ServerScriptService.Server.Services.BotService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 608,
+      "bytes": 20295,
+      "hash": 3519488651
+    },
+    "ServerScriptService/Server/Services/BowService.luau": {
+      "path": "ServerScriptService.Server.Services.BowService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 410,
+      "bytes": 12495,
+      "hash": 979575466
+    },
+    "ServerScriptService/Server/Services/BuildBudget.luau": {
+      "path": "ServerScriptService.Server.Services.BuildBudget",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 365,
+      "bytes": 11053,
+      "hash": 550804287
+    },
+    "ServerScriptService/Server/Services/CharacterService.luau": {
+      "path": "ServerScriptService.Server.Services.CharacterService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 257,
+      "bytes": 7595,
+      "hash": 2962341448
+    },
+    "ServerScriptService/Server/Services/ClassKitService.luau": {
+      "path": "ServerScriptService.Server.Services.ClassKitService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 273,
+      "bytes": 9212,
+      "hash": 1647312000
+    },
+    "ServerScriptService/Server/Services/ClassService.luau": {
+      "path": "ServerScriptService.Server.Services.ClassService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 303,
+      "bytes": 10082,
+      "hash": 1174399354
+    },
+    "ServerScriptService/Server/Services/CombatService.luau": {
+      "path": "ServerScriptService.Server.Services.CombatService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 582,
+      "bytes": 21399,
+      "hash": 202860596
+    },
+    "ServerScriptService/Server/Services/CosFxService.luau": {
+      "path": "ServerScriptService.Server.Services.CosFxService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 550,
+      "bytes": 18753,
+      "hash": 2043103807
+    },
+    "ServerScriptService/Server/Services/CosmeticService.luau": {
+      "path": "ServerScriptService.Server.Services.CosmeticService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 574,
+      "bytes": 18406,
+      "hash": 199111582
+    },
+    "ServerScriptService/Server/Services/CrateService.luau": {
+      "path": "ServerScriptService.Server.Services.CrateService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 242,
+      "bytes": 8829,
+      "hash": 1849249489
+    },
+    "ServerScriptService/Server/Services/ExplosionService.luau": {
+      "path": "ServerScriptService.Server.Services.ExplosionService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 321,
+      "bytes": 11229,
+      "hash": 1702103961
+    },
+    "ServerScriptService/Server/Services/FallService.luau": {
+      "path": "ServerScriptService.Server.Services.FallService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 375,
+      "bytes": 14387,
+      "hash": 3595082669
+    },
+    "ServerScriptService/Server/Services/HubDress.luau": {
+      "path": "ServerScriptService.Server.Services.HubDress",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 928,
+      "bytes": 31232,
+      "hash": 653562046
+    },
+    "ServerScriptService/Server/Services/HubStatusService.luau": {
+      "path": "ServerScriptService.Server.Services.HubStatusService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 143,
+      "bytes": 4718,
+      "hash": 3876349024
+    },
+    "ServerScriptService/Server/Services/IndexService.luau": {
+      "path": "ServerScriptService.Server.Services.IndexService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 231,
+      "bytes": 7499,
+      "hash": 2151399418
+    },
+    "ServerScriptService/Server/Services/InventoryService.luau": {
+      "path": "ServerScriptService.Server.Services.InventoryService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 459,
+      "bytes": 14677,
+      "hash": 1800581162
+    },
+    "ServerScriptService/Server/Services/KitArt.luau": {
+      "path": "ServerScriptService.Server.Services.KitArt",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 765,
+      "bytes": 26928,
+      "hash": 3869616775
+    },
+    "ServerScriptService/Server/Services/LeaderboardService.luau": {
+      "path": "ServerScriptService.Server.Services.LeaderboardService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 478,
+      "bytes": 15006,
+      "hash": 3680840575
+    },
+    "ServerScriptService/Server/Services/LoadoutService.luau": {
+      "path": "ServerScriptService.Server.Services.LoadoutService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 170,
+      "bytes": 5873,
+      "hash": 3109911495
+    },
+    "ServerScriptService/Server/Services/LobbyService.luau": {
+      "path": "ServerScriptService.Server.Services.LobbyService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 463,
+      "bytes": 14360,
+      "hash": 705358618
+    },
+    "ServerScriptService/Server/Services/MatchEvents.luau": {
+      "path": "ServerScriptService.Server.Services.MatchEvents",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 58,
+      "bytes": 1452,
+      "hash": 4135199382
+    },
+    "ServerScriptService/Server/Services/MatchService.luau": {
+      "path": "ServerScriptService.Server.Services.MatchService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1215,
+      "bytes": 38233,
+      "hash": 1725233456
+    },
+    "ServerScriptService/Server/Services/PassService.luau": {
+      "path": "ServerScriptService.Server.Services.PassService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 312,
+      "bytes": 9759,
+      "hash": 3246889215
+    },
+    "ServerScriptService/Server/Services/PolicyGate.luau": {
+      "path": "ServerScriptService.Server.Services.PolicyGate",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 94,
+      "bytes": 3213,
+      "hash": 2879037427
+    },
+    "ServerScriptService/Server/Services/QueueService.luau": {
+      "path": "ServerScriptService.Server.Services.QueueService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 601,
+      "bytes": 21277,
+      "hash": 155710094
+    },
+    "ServerScriptService/Server/Services/ReceiptService.luau": {
+      "path": "ServerScriptService.Server.Services.ReceiptService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 86,
+      "bytes": 3331,
+      "hash": 2982299489
+    },
+    "ServerScriptService/Server/Services/RewardService.luau": {
+      "path": "ServerScriptService.Server.Services.RewardService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 254,
+      "bytes": 8421,
+      "hash": 721032871
+    },
+    "ServerScriptService/Server/Services/ShopService.luau": {
+      "path": "ServerScriptService.Server.Services.ShopService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 275,
+      "bytes": 9045,
+      "hash": 2407771697
+    },
+    "ServerScriptService/Server/Services/StanceService.luau": {
+      "path": "ServerScriptService.Server.Services.StanceService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 208,
+      "bytes": 6406,
+      "hash": 3405157689
+    },
+    "ServerScriptService/Server/Services/StatsService.luau": {
+      "path": "ServerScriptService.Server.Services.StatsService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1341,
+      "bytes": 41693,
+      "hash": 3849873045
+    },
+    "ServerScriptService/Server/Services/StoreService.luau": {
+      "path": "ServerScriptService.Server.Services.StoreService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 291,
+      "bytes": 10126,
+      "hash": 1276912941
+    },
+    "ServerScriptService/Server/Services/TrainingService.luau": {
+      "path": "ServerScriptService.Server.Services.TrainingService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 418,
+      "bytes": 13985,
+      "hash": 3758205279
+    },
+    "ServerScriptService/Server/Services/UpgradeService.luau": {
+      "path": "ServerScriptService.Server.Services.UpgradeService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 81,
+      "bytes": 2448,
+      "hash": 3541653607
+    },
+    "ServerScriptService/Server/Services/VoxelService.luau": {
+      "path": "ServerScriptService.Server.Services.VoxelService",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1085,
+      "bytes": 35182,
+      "hash": 3362097141
+    },
+    "ServerStorage/VoxelTest/ArenaHarness.luau": {
+      "path": "ServerStorage.VoxelTest.ArenaHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2555,
+      "bytes": 83578,
+      "hash": 2871923394
+    },
+    "ServerStorage/VoxelTest/AudioHarness.luau": {
+      "path": "ServerStorage.VoxelTest.AudioHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 479,
+      "bytes": 15473,
+      "hash": 131096228
+    },
+    "ServerStorage/VoxelTest/BotHarness.luau": {
+      "path": "ServerStorage.VoxelTest.BotHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3201,
+      "bytes": 102572,
+      "hash": 925613664
+    },
+    "ServerStorage/VoxelTest/DressControls.luau": {
+      "path": "ServerStorage.VoxelTest.DressControls",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 615,
+      "bytes": 20291,
+      "hash": 2981235900
+    },
+    "ServerStorage/VoxelTest/FeelHarness.luau": {
+      "path": "ServerStorage.VoxelTest.FeelHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 507,
+      "bytes": 17185,
+      "hash": 3145856503
+    },
+    "ServerStorage/VoxelTest/FxHarness.luau": {
+      "path": "ServerStorage.VoxelTest.FxHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1328,
+      "bytes": 43950,
+      "hash": 3009686574
+    },
+    "ServerStorage/VoxelTest/GameplayHarness.luau": {
+      "path": "ServerStorage.VoxelTest.GameplayHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2019,
+      "bytes": 70716,
+      "hash": 2132954391
+    },
+    "ServerStorage/VoxelTest/GearHarness.luau": {
+      "path": "ServerStorage.VoxelTest.GearHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1563,
+      "bytes": 53448,
+      "hash": 1043727424
+    },
+    "ServerStorage/VoxelTest/KitArtHarness.luau": {
+      "path": "ServerStorage.VoxelTest.KitArtHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1539,
+      "bytes": 52103,
+      "hash": 3689983399
+    },
+    "ServerStorage/VoxelTest/KitHarness.luau": {
+      "path": "ServerStorage.VoxelTest.KitHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2946,
+      "bytes": 102420,
+      "hash": 2339749719
+    },
+    "ServerStorage/VoxelTest/LoadHarness.luau": {
+      "path": "ServerStorage.VoxelTest.LoadHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3015,
+      "bytes": 104434,
+      "hash": 3518850774
+    },
+    "ServerStorage/VoxelTest/LoopHarness.luau": {
+      "path": "ServerStorage.VoxelTest.LoopHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2341,
+      "bytes": 84202,
+      "hash": 3143962596
+    },
+    "ServerStorage/VoxelTest/LootHarness.luau": {
+      "path": "ServerStorage.VoxelTest.LootHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2448,
+      "bytes": 77460,
+      "hash": 929736459
+    },
+    "ServerStorage/VoxelTest/MapHarness.luau": {
+      "path": "ServerStorage.VoxelTest.MapHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3643,
+      "bytes": 117879,
+      "hash": 1763906451
+    },
+    "ServerStorage/VoxelTest/MapPrint.luau": {
+      "path": "ServerStorage.VoxelTest.MapPrint",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 564,
+      "bytes": 18151,
+      "hash": 1581442001
+    },
+    "ServerStorage/VoxelTest/MetaHarness.luau": {
+      "path": "ServerStorage.VoxelTest.MetaHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 4949,
+      "bytes": 160519,
+      "hash": 3487484410
+    },
+    "ServerStorage/VoxelTest/TrainingHarness.luau": {
+      "path": "ServerStorage.VoxelTest.TrainingHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 4883,
+      "bytes": 161743,
+      "hash": 4001965177
+    },
+    "ServerStorage/VoxelTest/WardrobeHarness.luau": {
+      "path": "ServerStorage.VoxelTest.WardrobeHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1536,
+      "bytes": 52192,
+      "hash": 680314484
+    },
+    "ServerStorage/VoxelTest/WearHarness.luau": {
+      "path": "ServerStorage.VoxelTest.WearHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1081,
+      "bytes": 37221,
+      "hash": 2753966203
+    },
+    "ServerStorage/VoxelTest/WearHarnessMarks.luau": {
+      "path": "ServerStorage.VoxelTest.WearHarnessMarks",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 910,
+      "bytes": 32085,
+      "hash": 2199169854
+    },
+    "ServerStorage/VoxelTest/WorldHarness.luau": {
+      "path": "ServerStorage.VoxelTest.WorldHarness",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2593,
+      "bytes": 88091,
+      "hash": 3540244059
+    },
+    "StarterPlayer/StarterCharacterScripts/Animate.client.luau": {
+      "path": "StarterPlayer.StarterCharacterScripts.Animate",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 4,
+      "bytes": 175,
+      "hash": 3928794690
+    },
+    "StarterPlayer/StarterPlayerScripts/ClientMain.client.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.ClientMain",
+      "className": "LocalScript",
+      "runContext": "Legacy",
+      "enabled": true,
+      "lines": 202,
+      "bytes": 7297,
+      "hash": 3000590774
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AnimationPlayer.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AnimationPlayer",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2469,
+      "bytes": 84039,
+      "hash": 1921171574
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/ArrowFlight.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.ArrowFlight",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 239,
+      "bytes": 6792,
+      "hash": 2292155084
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Audio.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Audio",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 36,
+      "bytes": 1364,
+      "hash": 1013767184
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioBlocks.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioBlocks",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 386,
+      "bytes": 12233,
+      "hash": 2766267748
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioCharacters.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioCharacters",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 520,
+      "bytes": 15248,
+      "hash": 280110240
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioCombat.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioCombat",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 214,
+      "bytes": 7200,
+      "hash": 168926462
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioMix.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioMix",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 840,
+      "bytes": 22644,
+      "hash": 1246649706
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioMusic.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioMusic",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 232,
+      "bytes": 6938,
+      "hash": 856811559
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1963,
+      "bytes": 64815,
+      "hash": 2781021250
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioToggles.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioToggles",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 121,
+      "bytes": 3896,
+      "hash": 3160138289
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/AudioWorld.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.AudioWorld",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 487,
+      "bytes": 13322,
+      "hash": 742130109
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/BowRig.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.BowRig",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 231,
+      "bytes": 7454,
+      "hash": 397027351
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/CharacterSkin.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.CharacterSkin",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 454,
+      "bytes": 15582,
+      "hash": 596731870
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/ChestCutscene.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.ChestCutscene",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2231,
+      "bytes": 73616,
+      "hash": 957499909
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/CosmeticFx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.CosmeticFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2092,
+      "bytes": 72431,
+      "hash": 2744569665
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/CutsceneProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.CutsceneProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2829,
+      "bytes": 93362,
+      "hash": 617572837
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/FeelFx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.FeelFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 369,
+      "bytes": 11766,
+      "hash": 3282366397
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/FxProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.FxProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2627,
+      "bytes": 97308,
+      "hash": 880669183
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Hotbar.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Hotbar",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 427,
+      "bytes": 11638,
+      "hash": 499572625
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/HubFx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.HubFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 215,
+      "bytes": 6089,
+      "hash": 1766590805
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/HubLighting.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.HubLighting",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 508,
+      "bytes": 15538,
+      "hash": 950716329
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/HubShowpieces.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.HubShowpieces",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 733,
+      "bytes": 21751,
+      "hash": 3665831514
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/HubWorldFx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.HubWorldFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 586,
+      "bytes": 19181,
+      "hash": 1653947536
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Hud.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Hud",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 507,
+      "bytes": 14881,
+      "hash": 987527927
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Icon3D.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Icon3D",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 814,
+      "bytes": 23757,
+      "hash": 1733810138
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Interact.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Interact",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1337,
+      "bytes": 48433,
+      "hash": 3447307235
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/InteriorFade.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.InteriorFade",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 353,
+      "bytes": 10902,
+      "hash": 3184384191
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/ItemShop.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.ItemShop",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 291,
+      "bytes": 8843,
+      "hash": 1298503040
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/KitProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.KitProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 950,
+      "bytes": 33203,
+      "hash": 2939199446
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/LootProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.LootProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1153,
+      "bytes": 42066,
+      "hash": 198821416
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/MatchCamera.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.MatchCamera",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 366,
+      "bytes": 11744,
+      "hash": 4280842086
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/MatchHud.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.MatchHud",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 806,
+      "bytes": 26994,
+      "hash": 2881220713
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Meta.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Meta",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 43,
+      "bytes": 1134,
+      "hash": 4052161072
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/MetaUI.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.MetaUI",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3242,
+      "bytes": 111192,
+      "hash": 221272096
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/ModeStatues.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.ModeStatues",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 654,
+      "bytes": 19594,
+      "hash": 1246278095
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/PhoneLayout.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.PhoneLayout",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 317,
+      "bytes": 9961,
+      "hash": 1627132489
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/PropClips.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.PropClips",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 290,
+      "bytes": 9304,
+      "hash": 2669218965
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/RewardFx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.RewardFx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 444,
+      "bytes": 13449,
+      "hash": 1292320648
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Rewards.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Rewards",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 1976,
+      "bytes": 59012,
+      "hash": 1276414068
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/RigPreview.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.RigPreview",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 298,
+      "bytes": 9773,
+      "hash": 2695443977
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Sfx.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Sfx",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 157,
+      "bytes": 4254,
+      "hash": 3195753926
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/SoundBoard.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.SoundBoard",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 290,
+      "bytes": 8539,
+      "hash": 1671051236
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Stance.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Stance",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 647,
+      "bytes": 21505,
+      "hash": 804004643
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/TouchActions.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.TouchActions",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 455,
+      "bytes": 14938,
+      "hash": 3337673937
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/TrainingPanel.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.TrainingPanel",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 853,
+      "bytes": 28189,
+      "hash": 1153012749
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/TrainingProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.TrainingProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2908,
+      "bytes": 93630,
+      "hash": 2282731930
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/UI.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.UI",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 232,
+      "bytes": 6400,
+      "hash": 4091246417
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/UIKit.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.UIKit",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3054,
+      "bytes": 92022,
+      "hash": 463750265
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/ViewModel.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.ViewModel",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 680,
+      "bytes": 22181,
+      "hash": 3292014695
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/WalletDisplay.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.WalletDisplay",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 201,
+      "bytes": 6219,
+      "hash": 581298670
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/Wardrobe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.Wardrobe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2178,
+      "bytes": 66311,
+      "hash": 2759721951
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/WardrobeLayout.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.WardrobeLayout",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 326,
+      "bytes": 10083,
+      "hash": 2474373339
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/WardrobeProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.WardrobeProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 3826,
+      "bytes": 132633,
+      "hash": 3875666317
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/WardrobeStage.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.WardrobeStage",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2311,
+      "bytes": 78733,
+      "hash": 4187219170
+    },
+    "StarterPlayer/StarterPlayerScripts/Controllers/WorldProbe.luau": {
+      "path": "StarterPlayer.StarterPlayerScripts.Controllers.WorldProbe",
+      "className": "ModuleScript",
+      "runContext": null,
+      "enabled": null,
+      "lines": 2750,
+      "bytes": 91756,
+      "hash": 912109661
+    }
+  }
+}

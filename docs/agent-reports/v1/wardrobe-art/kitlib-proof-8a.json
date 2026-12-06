@@ -1,0 +1,97 @@
+{
+ "slice": "Part B 8a kitlib extraction (2026-11-10)",
+ "harness": "tools/kit/proof_gear.py (Blender 5.1.1 headless): main()'s own build -> check 16 -> scene A views -> layout/raster/edges/AO/paint/dilate -> sheets",
+ "original": {
+  "source": "git HEAD tools/models/make_gear.py",
+  "sourceSha1": "d0aa56cdfdc699b10755c76ccdf17e8098449636",
+  "digestAll": "f6734b81214256a898e2216a786dc0098c3fa471",
+  "sheets": {
+   "1": {
+    "pixelSha1": "d39b117df3d32b27d5c8518bbcc6e27293b62259",
+    "fileSha1": "ef57546e8b2012e6b2a5ee8882d74cb0f60beb51"
+   },
+   "2": {
+    "pixelSha1": "617ff3032f75a1c1e72543b10150d56a2915ac21",
+    "fileSha1": "5269a4f5bbdf31d07efdd7b29aac0550aa883176"
+   }
+  },
+  "compareFails": []
+ },
+ "refactored": {
+  "source": "tools/models/make_gear.py importing tools/kit/kitlib",
+  "sourceSha1": "29942d00bf29177decd6a6ff13173889b51e1641",
+  "digestAll": "f6734b81214256a898e2216a786dc0098c3fa471",
+  "sheets": {
+   "1": {
+    "pixelSha1": "d39b117df3d32b27d5c8518bbcc6e27293b62259",
+    "fileSha1": "ef57546e8b2012e6b2a5ee8882d74cb0f60beb51"
+   },
+   "2": {
+    "pixelSha1": "617ff3032f75a1c1e72543b10150d56a2915ac21",
+    "fileSha1": "5269a4f5bbdf31d07efdd7b29aac0550aa883176"
+   }
+  },
+  "compareFails": []
+ },
+ "committed": {
+  "manifest": "art/gear/gear-manifest.json digestAll f6734b81214256a898e2216a786dc0098c3fa471",
+  "uploaded": "art/gear/uploaded-gear.json GearAtlas1 sha1 d39b117d.. fileSha1 ef57546e.., GearAtlas2 sha1 617ff303.. fileSha1 5269a4f5.."
+ },
+ "pieces": {
+  "Gear_Brawler_Sash": "9dfc4729fdc335ef2eca55210f35f46ac170d2ef",
+  "Gear_Brawler_WrapL": "4938faa38f5f97b00acc195893e62f9bc1086c1c",
+  "Gear_Brawler_Headband": "01f2a4bf00563a9effa299a842c5176dcb969ea2",
+  "Gear_Builder_ToolBelt": "ffa3e86132b31230e101da6fe80c43ff378bbda4",
+  "Gear_Builder_GloveL": "b302c00c23fba270b6b4a3fb771e678c1ce295e0",
+  "Gear_Builder_Cap": "02b4a03b1aa72d5cd5ae39196ea33f651a354e6b",
+  "Gear_Miner_OreSack": "05593d072e17ffd160a367aac9c6413f0ae948d7",
+  "Gear_Miner_Lantern": "c08b58eba17071521b645549e346f39d6725a0a1",
+  "Gear_Miner_HardHat": "1bf11704c4d194bb0c59649366c92119c4ac7118",
+  "Gear_Scout_Neckerchief": "b48016872f9269a065b6ec7cb19e2fc0ac971ce7",
+  "Gear_Scout_CompassBracer": "5e7160147b01134ee990934f4735c61c0b31d8ae",
+  "Gear_Scout_Goggles": "c97096f6b1fe196acbaffa748fe5483868fa8660",
+  "Gear_Knight_Shield": "02abbd7641af81bb61158a6a6de49724daebd969",
+  "Gear_Knight_Pauldron": "8b2c293c24588519a93bc5a4549e79e11b40caca",
+  "Gear_Forager_ForageBasket": "860cd982036f29bf64a579e7d2e261f7293768b0",
+  "Gear_Forager_LeafMantle": "f3d0076d1bf9417a541ce57b5664f3cd7ec109d2",
+  "Gear_Forager_Bandana": "f108036a3a09d328caf5de78a69633de3224c8fc",
+  "Gear_Medic_MedBelt": "144a90617418182ef22a7c309894f4d47211baf7",
+  "Gear_Medic_ArmBand": "ae9d40960d65bda25bec817d95527961c86733d2",
+  "Gear_Medic_HeadMirror": "5cf18aeca0c6eb37be90f62a1b6eeff1fdbc0416",
+  "Gear_Tank_PauldronR": "5bbca9528cf864e285cdf0b83b3bbc7db2204369",
+  "Gear_Tank_PauldronL": "9b204ce32563ac4e43855ca9eab576da28dad4af",
+  "Gear_Tank_GauntletL": "42bb7efe1a1aae9980939195a0cd867b5a0c54d8"
+ },
+ "identicalSections": {
+  "digestAll": true,
+  "rows": true,
+  "sheets": true,
+  "layouts": true,
+  "check16": true,
+  "check15": true,
+  "check2Texels": true,
+  "check3Weld": true
+ },
+ "sweepScoutCheck5": {
+  "fieldsCompared": [
+   "class",
+   "frames",
+   "looseRunCount",
+   "looseRuns",
+   "looseRunsOver",
+   "pass",
+   "seconds",
+   "sets",
+   "setsOut",
+   "strictFailCount",
+   "strictFails",
+   "worstExcess",
+   "worstLoose"
+  ],
+  "differ": [
+   "seconds"
+  ]
+ },
+ "static": "every one of the 259 top-level defs/classes AST-identical to the original (class_of copied into kitlib.rig), all 132 constants equal, every global a function reads resolves in its new module",
+ "artWritten": []
+}

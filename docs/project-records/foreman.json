@@ -1,0 +1,16 @@
+{
+  "name": "voxelwars script mirror",
+  "srcDir": "src-mirror",
+  "blockOn": [
+    "critical",
+    "high"
+  ],
+  "dataSchemaFile": "src-mirror/ServerScriptService/Server/Services/StatsService.luau",
+  "notes": "Read by `node T-Interactive/pipeline/foreman.mjs mirror-gate T-Interactive/games/voxelwars`. Paths are relative to this folder. The one-shot game VoxelWars (Studio place 102398406188704, universe 10773531246, started 2026-10-28); never point this at gamemaster/.",
+  "remoteAudit": {
+    "testRoots": [
+      "ServerStorage/VoxelTest"
+    ],
+    "why": "Studio-only harnesses (Main requires them under `if Config.IsStudio`); remote-audit skips only their run-time-named listener R1 medium (TrainingHarness tUiWatch). Literal-named handlers there still block. Aiden's OK 2026-11-12 with the af6cdc2a merge."
+  }
+}
