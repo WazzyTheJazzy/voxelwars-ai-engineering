@@ -32,7 +32,8 @@ failed in a way that changed how the next was built.
 | 6. Documentation | This file and [`docs/`](docs/) |
 | Security | [`docs/security.md`](docs/security.md) |
 | AI context files | [`CLAUDE.md`](CLAUDE.md), [`.claude/agents/`](.claude/agents/), [`docs/context/`](docs/context/) |
-| Prompt screenshots | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
+| Every prompt, word for word | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
+| **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 589 captures of the actual app window across 25 sessions, showing my prompts and the replies as the app draws them |
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
 | Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
@@ -473,8 +474,10 @@ code or write 63,000 lines of tests.
   commits across four branches.
 - `CLAUDE.md` and the agent files are the studio-wide versions, unedited, so they use the original
   paths (`gamemaster/` is Hold Fast; `T-Interactive/games/...` are the others).
-- The prompt images are rendered from the saved Claude Code session transcripts, word for word.
-  They are not captures of the app window. See [`screenshots/README.md`](screenshots/README.md).
+- There are two kinds of prompt image. [`screenshots/app-window/`](screenshots/app-window/) holds real captures
+  of the Claude app, for the part of each session the app still displays. `screenshots/prompts/` and
+  `screenshots/prompts-studio/` hold every prompt rendered word for word from the saved transcripts, because the
+  app no longer loads the early part of the longest sessions. See [`screenshots/README.md`](screenshots/README.md).
 - Prompts from before 22 September, and from the Hype Drop sessions on a second PC, were not
   recoverable. My words from those survive as quotes in the state files.
 - [`docs/requirements.md`](docs/requirements.md), the personas and the user stories were written

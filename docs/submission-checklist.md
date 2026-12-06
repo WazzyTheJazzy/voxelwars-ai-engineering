@@ -36,6 +36,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 
 | Requirement | Status | Where |
 |---|---|---|
+| Real screenshots of prompts and interactions | Met for what the app still displays | `screenshots/app-window/` (589 captures, 25 sessions) |
 | Screenshots of all prompts | Met as renders | `screenshots/prompts/` (239), `screenshots/prompts-studio/` (232). See "Gaps" |
 | Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
 | Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
@@ -71,7 +72,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 
 | Gap | Why | What stands in for it |
 |---|---|---|
-| Prompt images are renders of the transcripts, not captures of the app window | The work ran for ten weeks and was not screenshotted as it happened | Every prompt, word for word and timestamped, from the app's own saved transcripts. Each page says how it was made |
+| Real app captures do not reach the start of the longest sessions | The app itself says "Earlier messages aren't shown. This session is too large to load in full" | 589 real captures of everything the app still displays, plus every prompt rendered word for word and timestamped from the app's own saved transcripts |
 | No prompts before 22 September 2026 | The app no longer keeps those transcripts | Five from the input history; the kickoff prompts in `docs/context/`; the decision and session logs in `docs/project-records/` |
 | No prompts from the Hype Drop build | It ran on a second PC | My decisions quoted in `other-games/hype-drop/docs/state.json` |
 | The claude.ai chat that made VoxelWars' first build is not captured | Its share link needs a sign-in | My paste of that chat's own summary is prompt P002a; its 27 scripts were reviewed in `docs/agent-reports/v1/luau-reviewer.md` |

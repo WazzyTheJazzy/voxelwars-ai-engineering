@@ -1,5 +1,10 @@
 # Screenshots
 
+## app-window/
+
+589 real captures of the Claude desktop app, from 25 sessions. Start here. The folder has its own
+[index](app-window/README.md), which says how they were taken and what they cover.
+
 Two sets of prompt pages: `prompts/` for VoxelWars and `prompts-studio/` for the games before it. 471 prompts in all.
 
 ## prompts/
