@@ -52,8 +52,8 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | Requirement | Status | Where |
 |---|---|---|
 | Public GitHub repository | Met | https://github.com/WazzyTheJazzy/voxelwars-ai-engineering |
-| All source code | Met | `src/`, `studio-build/`, `tools/`, `other-games/*/src/` |
-| All required assets | Partly. See "Gaps" | Scripts and build chunks are here; binary art is not |
+| All source code | Met | `src/`, `studio-build/`, `tools/`, `other-games/*/src/`; the public build as a place file in `build/` |
+| All required assets | Partly. See "Gaps" | Scripts, build chunks and the place file of the public build are here; models, images and sounds are referenced by Roblox asset id, not stored |
 | A `/screenshots` folder | Met | `screenshots/`, with an index in `screenshots/README.md` |
 | Screenshots of the completed application | Met | `screenshots/app/` (103) |
 | Intermediate development steps | Met | `screenshots/development/`, `screenshots/planning/` |
@@ -83,7 +83,8 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | Requirements, plan, security and testing documents cover VoxelWars only | VoxelWars is the application submitted | Each other game has a README and its own blueprint, bug list and reports |
 | The game can be played only with a Roblox account aged 16 or over | Roblox limits new games to 16+ until they pass its engaged-player review | VoxelWars is public since 6 December 2026: https://www.roblox.com/games/102398406188704/VoxelWars. Heavyweight Harvest: https://www.roblox.com/games/94361761899405/Heavyweight-Harvest. Screenshots of the real build for anyone without an account |
 | Binary art (models, textures, sounds) is not in the repository | Size, and some sound and icon assets are Roblox library items that are not mine to redistribute | The scripts that generate the models; the asset id lists; renders in the screenshot folders |
-| A clone cannot rebuild the game by itself | The source of truth is a Roblox place; scripts are mirrored from it | `src/` holds every script; `studio-build/` holds the chunks that rebuild GUI and world |
+| The build needs Roblox Studio, and its art loads from Roblox | The game is a Roblox place; models, images and sounds are stored by Roblox and referenced by id | `build/VoxelWars-v806.rbxl` is the public version and opens in Studio; I have not tested it under another account. `src/` holds every script and `studio-build/` the chunks that rebuild GUI and world |
+| `src/` is newer than the public build | `src/` is my working copy of 1 December, which has the start of the next release, switched off | `build/README.md` lists the 20 of 166 files that differ; the other 146 are identical to the build |
 | Three of five tool test files do not run from a clone | They expect the original repository's folder layout | Their output from the original repository is in `docs/test-results/` |
 | Two real players have never fought each other; no live server has run 60 players | It needs people I did not have | Stated in `docs/testing.md` section 11 and `docs/security.md` section 5 |
 | Git history is short | This is an extract; the original holds third-party kit source and must stay private | `docs/project-records/commit-log.txt`: 1,179 commit subjects with dates |

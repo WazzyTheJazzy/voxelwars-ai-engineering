@@ -10,7 +10,7 @@ failed in a way that changed how the next was built.
 | | |
 |---|---|
 | Application | **VoxelWars** ([play it on Roblox](https://www.roblox.com/games/102398406188704/VoxelWars)): a voxel minigame network on Roblox. Six modes, bots, a hub town, a saved account, a store |
-| VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
+| VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code) in the working copy; 500 commits, 28 Oct to 1 Dec 2026. The public version, v806, has 163 scripts and is here as a place file: [`build/`](build/) |
 | The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public: [play it on Roblox](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest)), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
 | My prompts | 533 typed, every one shown in [`screenshots/`](screenshots/); plus the scheduled, session-start and delegation prompts that ran without me typing |
@@ -61,7 +61,8 @@ One link per rubric line, each to the strongest single piece of evidence.
 
 | Requirement | Where |
 |---|---|
-| Source code | VoxelWars: [`src/`](src/), [`studio-build/`](studio-build/), [`tools/`](tools/). Other games: [`other-games/`](other-games/) |
+| Source code | VoxelWars: [`src/`](src/) (my working copy of 1 December), [`studio-build/`](studio-build/), [`tools/`](tools/). Other games: [`other-games/`](other-games/) |
+| A build of the application | [`build/VoxelWars-v806.rbxl`](build/VoxelWars-v806.rbxl): the public version as one Roblox place file, downloaded from Roblox. What it holds and how it was checked: [`build/README.md`](build/README.md) |
 | 1. Project planning | [`docs/project-plan.md`](docs/project-plan.md), [`docs/planning/`](docs/planning/) |
 | 2. Requirements, personas, user stories | [`docs/requirements.md`](docs/requirements.md) |
 | 3. System and UI design | [`docs/architecture.md`](docs/architecture.md), [`docs/architecture/`](docs/architecture/) |
@@ -127,6 +128,8 @@ repository. The live build is v806, and the experience has been public since 6 D
 players aged 16 and over until they reach 100 highly engaged players, so a grader needs a Roblox
 account of that age. Heavyweight Harvest, the second game, is also public. The screenshots in
 [`screenshots/app/`](screenshots/app/) are of the real VoxelWars build, taken in play sessions.
+The public build is also in this repository as one file, [`build/VoxelWars-v806.rbxl`](build/VoxelWars-v806.rbxl),
+which opens in Roblox Studio; [`build/README.md`](build/README.md) says what does and does not work from it.
 What does run from a clone is the tooling: `node tools/pipeline/tests/gates.test.mjs` and the other
 test files in that folder.
 
