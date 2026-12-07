@@ -6,7 +6,7 @@ My typed prompts are in the three prompt logs one folder up. This folder holds t
 |---|---|---|
 | [`scheduled-task_t-interactive-hq-sync.md`](scheduled-task_t-interactive-hq-sync.md) | A standing prompt run by the app's scheduler | 1 prompt, 44 runs |
 | [`scheduled-wakeups.md`](scheduled-wakeups.md) | One-off prompts the Game Master scheduled to resume work | 38 |
-| [`session-briefs.md`](session-briefs.md) | Briefs that opened a side session I approved | 6 |
+| [`session-briefs.md`](session-briefs.md) | Briefs that opened a side session I approved, plus 2 I did not start | 6 + 2 |
 | [`cross-session-messages.md`](cross-session-messages.md) | Messages between sessions | 19 |
 | [`../delegation-prompts/`](../delegation-prompts/) | Prompts the Game Master wrote for its specialist agents | 1,281 (all in `all-delegations.md`) |
 

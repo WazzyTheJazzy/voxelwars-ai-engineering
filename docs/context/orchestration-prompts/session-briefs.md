@@ -2,6 +2,87 @@
 
 6 briefs that opened a new session. Claude wrote each one in the main session and proposed it as a task card; the session started when I approved the card. B1 is an earlier form of the same thing: a task chip Claude proposed, which I clicked. They are the first message of the side sessions captured in [`../../../screenshots/app-window/`](../../../screenshots/app-window/).
 
+## Proposed and started: what the transcripts show
+
+Checked on 2026-12-06 by comparing each brief Claude proposed (the input of its `start_session` call in the parent session) with the first message of the session that then ran.
+
+- B2 to B6 started with the brief exactly as Claude proposed it. Each is Claude's "Background" paragraph, then its task text, then one line the app adds about a shared notes folder. No wording differs.
+- Claude proposed 7 different briefs in all. I started five. The 2 below were proposed as cards and never started as sessions on this PC.
+- B1 has no proposal record to compare with.
+
+So my part in these is which ones ran, and what I typed inside them afterwards (A001 to A007 in [`../prompt-log-addendum.md`](../prompt-log-addendum.md)), not their wording.
+
+### N1 — proposed 2026-10-13 21:29 in session 0b16eaeb — not started
+
+**Giant Pumpkin polish drop (fresh-eyes notes)**
+
+Background: Giant Pumpkin Weigh-Off (Roblox, universe 10770294697, place 94361761899405) is a live public game that Aiden owns. Drop 2 "The Weigh-Off" went live on 2026-10-13 as place version 173 (record: T-Interactive/games/giant-pumpkin/releases/release-2026-10-13-drop2.md).
+
+Drop 2 adds:
+- a server-owned weigh-off every 10 minutes at the stage, with a podium;
+- fair growers Fern 120, Theo 350 and Mabel 900 lbs;
+- kept rosettes on the patch gate and a Ribbons satchel tab;
+- a round marker beside the goal chip, with lanterns, a medal and a short caption;
+- a two-beat First card with a mini podium;
+- save schema v2, additive, snapshotted at v173.
+
+The game uses one-shot folder mode: everything lives in T-Interactive/games/giant-pumpkin/ (state.json v2, architecture-v2-drop2.md with Game Master decisions through 36, buglist.md, reports/v2/, src-mirror/, tools/review/).
+
+Fresh eyes run 3 (reports/v2/73) passed, with non-blocking ideas logged as buglist LOW #40, #41, #43 and #44. This polish drop ships those.
+
+Task: Run a small polish drop on Giant Pumpkin Weigh-Off as the Game Master. Follow CLAUDE.md's cycle and roles in one-shot folder mode.
+
+Every gamemaster/ path in the agent files means T-Interactive/games/giant-pumpkin/. Never read or write gamemaster/. Never open the HOLD FAST place, and never use the CI key: Hold Fast stays paused at #42.
+
+Scope: the four buglist items from fresh eyes run 3 (reports/v2/73). Read each item's text in T-Interactive/games/giant-pumpkin/buglist.md.
+1. #40: give the round marker a time ("Next weigh-off in {n} min" or similar, measured at 844x390 and 667x375). Keep a short label after the caption hides, so a bare medal never stands alone.
+2. #41: make ribbons (weight goals) and rosettes (weigh-off places) look and sound different, so "A Green ribbon!" and "3rd so far" don't read as one prize. "Rosette" is Aiden's approved word: changing the icons and sounds is fine, but ask him before renaming it (AskUserQuestion), and keep the word until he answers.
+3. #43: on the First card, add a results word to beat 1 and show the player's own entry (for example "You: 70 lbs") on or under the mini podium.
+4. #44: make the podium plates readable from the stage camera on a phone, and mark the growers as the fair's own (with #32).
+Fold in any LOW item that sits in a module you already touch (#24, #29, #38, #39), if it is cheap.
+
+Expected changes are client and Content/Balance only, with no saved-field change. If schema-guard reports anything, stop and ask Aiden.
+
+Rules (the game is live as v173):
+- Never save or publish: Alt+P is Aiden's.
+- Keep saves compatible (schema v2), and leave product and pass ids and prices alone.
+- Kid safety stays as is: label Minimal, no free text, no paid random items, no gambling look, no countdown next to a Robux price.
+- Every Studio write chunk asserts game.GameId == 10770294697 and game.PlaceId == 94361761899405.
+- Never request computer-use for Studio. Script changes go through luau-scripter only; the Game Master's own multi_edit on scripts is refused by the permission classifier.
+- Subagents return their reports; the Game Master files them verbatim under reports/v2/ (next number after 73).
+
+Flow:
+1. experience-designer (Mode look, then a short spec).
+2. luau-scripter.
+3. luau-reviewer until PASS.
+4. Mirror: write-mirror ... --out T-Interactive/games/giant-pumpkin/src-mirror --prune, then foreman.mjs mirror-gate T-Interactive/games/giant-pumpkin.
+5. A focused roblox-playtester run.
+6. A new fresh-eyes capture on real 600 s rounds, with a new context-free judge.
+7. A before/after board (tools/review/build_review.py with a new content file; publish a private artifact).
+8. Release clean-up and preflight (no AgentHelpers, no Dev* attributes, Studio = mirror 40/40) BEFORE writing "gates passed" anywhere, including commit messages. Aiden presses Alt+P on that text.
+9. Ask Aiden for Alt+P.
+10. Verify the published version read-only (published-versions in his Chrome only with his explicit OK; PROP chunk sizes against Studio).
+11. Record it: a release doc, state, buglist, decisions, session-log and STUDIO.md.
+12. Commit and push to master. Every commit ends with "Co-Authored-By: Claude Opus 5.5 <[email removed]>". Before every commit, git status --porcelain -- gamemaster/ must print nothing.
+
+Done means: the four items are built and every gate has passed, the board is published, the clean-up and preflight are done, Aiden has been asked for Alt+P, and the work is committed and pushed. After his publish: verified and recorded.
+
+### N2 — proposed 2026-11-09 15:11 in session 94fadc9d — not started
+
+**VoxelWars kit program: design, kitlib, first boards**
+
+Background: VoxelWars is a blocky Roblox PvP minigame game (Bed Wars, Sky Wars, Duels, TNT Run, Spleef, Murder Mystery, Training) built by the T-Interactive studio process in `CLAUDE.md` (Game Master delegates to agents, verifies via the Studio MCP, stops at Aiden's gates). On 2026-11-09 Aiden approved a plan: (A) fix bots not joining queued matches and ship it (being done in another session in Studio now); (B) replace voxel items, armor (now visible), cutscene chests, hats and capes with Blender-modelled kit art like the Slice 7 class gear he liked, and add 3D outfit sets, more hats/capes, textured trails, VFX cosmetics and bigger crate pools; (C) 16+ monetization with a R$399 single-item ceiling and progress-only boosts. Everything new stays behind Theme.Polish (Studio-only). Placeable blocks stay textured cubes. This session is Part B's first, Studio-free phase.
+
+Task: Run Part B's design and tooling phase of the approved plan at `C:\Users\aiden\.claude\plans\typed-imagining-dragon.md` (read it first, then `CLAUDE.md` and `T-Interactive/games/voxelwars/architecture-gear.md`, the Slice 7 class-gear doc this program generalizes). Three deliverables:
+
+1. **`T-Interactive/games/voxelwars/architecture-kit.md`** — call the `roblox-architect` agent with the plan's Part B as its brief (TYPE C, Slices 8-12; detail 8a foundation, 8b items, 8c visible armor fully; 9-12 at outline level). The architect has no Write tool: file its final message verbatim. Verify the CLAUDE.md completeness list (HOOK, ORIGINALITY CHECK, CONTENT LABEL TARGET, KITS USED, PART BUDGET, remotes with validation, PLAY-TEST WALKTHROUGH, ARCHITECTURE COMPLETE); send gaps back.
+2. **`tools/kit/kitlib/`** extracted from `tools/models/make_gear.py` (modules geom, uv, paint, rig, checks, stage, export with a generic `write_filing_chunk`). Byte-identical proof: run the refactored `make_gear.py` headless in Blender 5.1 and show every piece digest in `art/gear/gear-manifest.json` and the pixel sha1 of both uploaded gear sheets (`art/gear/uploaded-gear.json`) are unchanged. If they are not, leave `make_gear.py` untouched and make kitlib a fork; say which.
+3. **Boards I0 (items) and T0 (armor)** by the `experience-designer` agent (Mode: board), HTML for Aiden's phone with Blender renders, under `T-Interactive/games/voxelwars/art/kit/items/` and `art/kit/armor/`: the 14 items + bow parts built to the voxel grip/pivot/thickness contract (show voxel beside Blender), and the armor tiers Chain (leggings+boots) → Iron (+breastplate with team-band window) → Diamond (+pauldrons), no helmet, with a second direction where a real choice exists.
+
+Done = the doc, kitlib plus a proof report, and both boards, with a short summary in `T-Interactive/games/voxelwars/reports/v1/kit-design-phase.md` naming what Aiden should pick. Ultracode is on: use a Workflow with adversarial review for the architecture and the proof.
+
+Hard limits: this checkout is shared with the session doing the bots fix in Studio. Touch only `architecture-kit.md`, `tools/kit/**`, `tools/models/make_gear.py` (only if the proof holds), `art/kit/**` and `reports/v1/*kit*`. Commit nothing, switch no branch, do not edit `state.json` or `buglist.md`. No Roblox Studio MCP writes or play sessions, no uploads, no Meshy calls, no Import 3D, no saves, no publishing. Aiden decides the boards.
+
 ## B1 — 2026-09-28 22:26 — session d6c09f42
 
 In C:\Users\aiden\Documents\Claude\Projects\LifeIsRoblox\.claude\agents\luau-notes.md, under the "# KNOWN GOTCHAS" heading (near the end of the file, alongside the other cycle-numbered entries like "cycle 11" glyph and Team Create ones), add a new bullet documenting this: the M4 Treasure walkthrough (gamemaster/architecture.md, "### Treasure walkthrough (M4, cycle 11)", "Navigation (M4)" subsection) specifies aboard-ship waypoints as points relative to the ship's HullRoot (e.g. "the hatch stand point (3, 8, -2)"), but mcp__Roblox_Studio__character_navigation's x/y/z parameters are world-space only — there is no ship-relative mode. A computer-player agent that passes the relative point literally sends the character to that literal world position (in cycle 11 call 2 this put the character off the ship into open water, though no damage occurred since Harbor water isn't a hazard). The fix: read the ship's HullRoot CFrame via execute_luau (Server) and convert with `hullRoot.CFrame:PointToWorldSpace(Vector3.new(x, y, z))`, then pass THAT world position to character_navigation. This only holds while the ship is stationary (moored/anchored) — the note should say so. Keep it to 3-5 lines in the same terse style as the existing gotchas, follow the same "**Bold lead-in (cycle N).**" format, and keep the whole file under the 650-line cap mentioned in cycle 11's decisions. Do not touch anything else in the file. This is a documentation-only change — no code or Studio edits.

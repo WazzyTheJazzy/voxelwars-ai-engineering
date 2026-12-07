@@ -398,7 +398,7 @@ Counted on 2026-12-06 from the saved session transcripts of both PCs and from th
 |---|---|---|---|
 | Scheduled task (`t-interactive-hq-sync`) | 1 prompt, 44 runs | Claude | I asked for the HQ page and its sync |
 | Scheduled wake-ups | 38 | Claude | They follow rules I set, such as "at 95% weekly usage, save progress and notify him" |
-| Session-start briefs | 6 | Claude | Each session started when I approved its card |
+| Session-start briefs | 6 started, 2 proposed and not started | Claude | Each session started when I approved its card; I left two cards unstarted |
 | Messages between sessions | 19 | Claude | None; sessions coordinating Studio and reporting back |
 | Delegations to specialist agents | 1,281 | Claude (the Game Master) | The agent files and gates they follow |
 | Workflow scripts | 250 | Claude | I opted in to each multi-agent run |
