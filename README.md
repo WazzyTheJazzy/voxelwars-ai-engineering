@@ -17,7 +17,27 @@ failed in a way that changed how the next was built.
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
 | AI work records | About 1,850 agent reports and gate results across the four games |
 
-![Hub arrival](screenshots/app/hub-look-01-arrival.jpg)
+[![VoxelWars: six modes, bots fill every match](screenshots/app/thumb-1.png)](https://www.roblox.com/games/102398406188704/VoxelWars)
+
+<sub>The store art on the game's Roblox page, composed from the game's own renders. Click it to play. The nine pictures below are captures of the real build in play.</sub>
+
+<table>
+<tr>
+<td width="33%"><a href="screenshots/app/hub-look-01-arrival.jpg"><img src="screenshots/app/hub-look-01-arrival.jpg" alt="The town hub: where every player arrives"></a><br><sub>The town hub: where every player arrives</sub></td>
+<td width="33%"><a href="screenshots/app/hub-look-06-shop.jpg"><img src="screenshots/app/hub-look-06-shop.jpg" alt="Shop, training and upgrades around the square"></a><br><sub>Shop, training and upgrades around the square</sub></td>
+<td width="33%"><a href="screenshots/app/vault-look-03-chests.jpg"><img src="screenshots/app/vault-look-03-chests.jpg" alt="The Vault: chests with odds shown"></a><br><sub>The Vault: chests with odds shown</sub></td>
+</tr>
+<tr>
+<td width="33%"><a href="screenshots/app/gear-look-04-bedwars.jpg"><img src="screenshots/app/gear-look-04-bedwars.jpg" alt="Bed Wars, in class gear"></a><br><sub>Bed Wars, in class gear</sub></td>
+<td width="33%"><a href="screenshots/app/r4-wave-a_duels-arena.jpg"><img src="screenshots/app/r4-wave-a_duels-arena.jpg" alt="The Duels arena (30 Nov, Release 4)"></a><br><sub>The Duels arena (30 Nov, Release 4)</sub></td>
+<td width="33%"><a href="screenshots/app/r4-wave-a_murder-mystery-manor.jpg"><img src="screenshots/app/r4-wave-a_murder-mystery-manor.jpg" alt="The Murder Mystery manor (30 Nov)"></a><br><sub>The Murder Mystery manor (30 Nov)</sub></td>
+</tr>
+<tr>
+<td width="33%"><a href="screenshots/app/arena-play-skywars-wide.jpg"><img src="screenshots/app/arena-play-skywars-wide.jpg" alt="Sky Wars: islands and a centre isle"></a><br><sub>Sky Wars: islands and a centre isle</sub></td>
+<td width="33%"><a href="screenshots/app/late_ph2-release_cape.jpg"><img src="screenshots/app/late_ph2-release_cape.jpg" alt="The dressing room: every cosmetic on your character"></a><br><sub>The dressing room: every cosmetic on your character</sub></td>
+<td width="33%"><a href="screenshots/app/r4-wave-a_training-yard.jpg"><img src="screenshots/app/r4-wave-a_training-yard.jpg" alt="The training yard and its dummies (30 Nov)"></a><br><sub>The training yard and its dummies (30 Nov)</sub></td>
+</tr>
+</table>
 
 ## Grade this in ten minutes
 
