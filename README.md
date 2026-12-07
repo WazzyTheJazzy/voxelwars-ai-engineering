@@ -9,7 +9,7 @@ failed in a way that changed how the next was built.
 
 | | |
 |---|---|
-| Application | **VoxelWars**: a voxel minigame network on Roblox. Six modes, bots, a hub town, a saved account, a store |
+| Application | **VoxelWars** ([play it on Roblox](https://www.roblox.com/games/102398406188704/VoxelWars)): a voxel minigame network on Roblox. Six modes, bots, a hub town, a saved account, a store |
 | VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
 | The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public: [play it on Roblox](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest)), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
@@ -33,7 +33,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | AI Orchestration, in practice | [`screenshots/delegation/`](screenshots/delegation/), [`screenshots/orchestration/`](screenshots/orchestration/) | The prompts the orchestrator wrote for its nine specialist agents; the scheduled task, wake-ups and session briefs that ran work with nobody typing |
 | **System Completeness** | [`docs/submission-checklist.md`](docs/submission-checklist.md) | Every assignment line, where it is met, and every gap stated plainly |
 | **Critical Reflection** | [Section 4](#4-ai-engineering-analysis) and [Section 5](#5-engineering-reflection) below | 16 AI failures, 17 times I overruled it, and what I would change |
-| **Play one** | [Heavyweight Harvest on Roblox](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest) | The one game that is public. Built by the same agent system as VoxelWars, which is still private. Needs a Roblox account |
+| **Play it** | [VoxelWars on Roblox](https://www.roblox.com/games/102398406188704/VoxelWars); also [Heavyweight Harvest](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest) | The submitted application, public since 6 December 2026 (version 806), and the earlier public game. Both need a Roblox account; Roblox limits new games to players 16 and over |
 | The real thing | [`screenshots/app-window/`](screenshots/app-window/) and [`screenshots/app/`](screenshots/app/) | 577 captures of the actual Claude sessions; the game itself |
 
 ## Where to find each required item
