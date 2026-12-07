@@ -98,4 +98,4 @@ Stated plainly, because a requirements page that claims everything is not useful
 - F3 and all two-player combat have never been run with two real people (ask 3, open).
 - One real pass purchase on the live game has not been made (ask 16, open).
 - N7 is measured in Studio on one PC, not on a live 60-player server.
-- The game is still private on Roblox, so no requirement has been tested by a real audience.
+- The game has been public only since 6 December 2026 (version 806), so no requirement has yet been tested by a real audience.

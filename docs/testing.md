@@ -162,7 +162,8 @@ this layer could not be replaced.
   ever been measured on the PC.
 - **Feel and sound.** The bow passed its checks and was wrong. Sounds were picked by a level meter
   and one sounded "like helicopters".
-- **Not run.** Two real players; a real pass purchase on live; a live 60-player server.
+- **Not run.** Two real players; a real pass purchase on live; a live 60-player server. These
+  were still not run when the game went public on 6 December 2026.
 
 The lesson drawn in the README: AI testing was strong on anything that could be stated as an
 assertion and weak on anything a person has to feel.

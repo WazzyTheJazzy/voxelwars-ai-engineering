@@ -600,6 +600,9 @@ code or write 63,000 lines of tests.
   from evidence rather than memory.
 - Work I cannot do at all: Blender modelling by script, animation clips, a load harness, turning a
   sentence into a rigged character.
+- A second opinion. Gemini comes from a different company and sat outside the long Claude sessions.
+  I took direction from it to Claude: the ad board that started the cast refresh, the name
+  Heavyweight Harvest, and the kick-off prompt for VoxelWars (section 3, "Gemini's part").
 
 **What AI made harder or worse.**
 
@@ -611,6 +614,18 @@ code or write 63,000 lines of tests.
 - Process can replace progress. Hold Fast passed nineteen cycles and shipped nothing.
 - My own skills. I directed about 289,000 lines of Luau and wrote almost none of it. I can judge
   the games; I cannot yet judge all of the code.
+- A second model is a second source of confident mistakes. Gemini's fix for the upside-down fish
+  was wrong, and the build that came from its kick-off prompt had nine HIGH defects in review.
+- Work done outside the main tool leaves no record. I saved none of my Gemini chats at the time.
+  Five are in this repository only because I could still open them on the day I submitted.
+
+**Releasing it.** I made VoxelWars public on 6 December 2026, the day I submitted this, at version
+806. Before I said yes, Claude listed what had never been checked on that build: two real players
+in one match, a real Robux purchase, and a live server under load. Every fight so far had been
+against bots, and purchases only ran in Studio, where no Robux moves. I went ahead knowing that.
+Claude pressed the switch in my browser; the decision was mine. Those three checks are still open,
+and they are the first things to do on the live game. Setting it back to private is one switch,
+but anyone who joins or buys before then does so for real.
 
 **What I learned.**
 
@@ -619,7 +634,8 @@ code or write 63,000 lines of tests.
 3. Different agents should check each other, with narrow tools. The reviewer cannot edit. The
    architect cannot touch Studio.
 4. Use checks the AI cannot argue with: a gate with no force flag, a control that must fail first.
-5. Keep the irreversible decisions. Publishing, prices and spending were always mine.
+5. Keep the irreversible decisions. Publishing, prices and spending were always mine. The public
+   release was the last of them, and I made it with the list of unproven things in front of me.
 6. Choose the tool by what the style and budget need. Generated 3D shipped raw in one game, rebuilt
    in another and not at all in a third.
 7. The human's job moves from writing to judging, and the judgment that mattered most was playing
@@ -627,6 +643,9 @@ code or write 63,000 lines of tests.
    playing something that had passed its tests.
 8. Next time I would write personas and user stories at the start. Here they were consolidated at
    the end from recorded decisions (see [`docs/requirements.md`](docs/requirements.md)).
+9. A second model is worth having for direction and for shaping a prompt, but its answer is a draft
+   like any other. Structure is not correctness. And I should save every AI conversation as I go,
+   not only the ones in the tool that builds.
 
 ---
 

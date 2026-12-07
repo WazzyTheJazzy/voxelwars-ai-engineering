@@ -40,7 +40,7 @@ Out of scope, by decision:
   stays in one place (`state.json` `decisions[1]`).
 - Any Minecraft name, logo, texture, mob, sound or music. Release 3 takes mechanics only
   (`project-records/decisions.md`, 2026-11-23).
-- An audience under 16. Roblox requires 250 highly engaged players first; the game has none yet.
+- An audience under 16. Roblox requires highly engaged players first (250 when this plan was written; the Creator Hub page showed 100 on 6 December 2026); the game has none yet.
 
 ## 3. Constraints
 
