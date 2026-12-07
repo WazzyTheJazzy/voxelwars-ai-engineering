@@ -10,7 +10,9 @@ Checked on 2026-12-06 by comparing each brief Claude proposed (the input of its 
 - Claude proposed 7 different briefs in all. I started five. The 2 below were proposed as cards and never started as sessions on this PC.
 - B1 has no proposal record to compare with.
 
-So my part in these is which ones ran, and what I typed inside them afterwards (A001 to A007 in [`../prompt-log-addendum.md`](../prompt-log-addendum.md)), not their wording.
+My own account differs: I remember changing some of these briefs, and other conversations, heavily. I do not remember which, and I have nothing saved that shows it, so the comparison above is the only checkable record.
+
+What the record supports as my part is which ones ran, and what I typed inside them afterwards (A001 to A007 in [`../prompt-log-addendum.md`](../prompt-log-addendum.md)), not their wording.
 
 ### N1 — proposed 2026-10-13 21:29 in session 0b16eaeb — not started
 

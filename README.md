@@ -200,7 +200,8 @@ Seventeen published versions are on record. The dated timeline with commit hashe
 
 "Evidence" says what the claim rests on. *Recorded* means files in this repository. *Transcripts*
 means tool calls counted in the saved Claude Code sessions on 2026-12-06. *Prompt only* means I
-used it and said so in a prompt, but its output is not in the repository.
+used it and said so in a prompt, but its output is not in the repository. *My account* means I am
+stating it from memory and nothing in the repository records it.
 
 ### Language models
 
@@ -211,7 +212,7 @@ used it and said so in a prompt, but its output is not in the repository.
 | **Claude Haiku** | `luau-notes`, the shared reference agent | Studio | Recorded: agent file. I found no record of it being called as an agent; the others read its file |
 | **Claude Opus 5, Fable 5.1, Fable 5.2** | Side sessions: the studio dashboard, a store page, assembling this submission | Studio | Recorded: commit trailers |
 | **Claude (claude.ai chat)** | The first VoxelWars build, 27 scripts, in one conversation | VoxelWars | Recorded: prompt P001 and the 27-script backup the reviewer then tore apart |
-| **Gemini** | I used it myself for ad ideas. Its characters "look much better than ours", which started the cast refresh | Heavyweight Harvest | Prompt only (S118) |
+| **Gemini** | My second opinion and a decision-maker on direction. I used it myself, outside the Claude sessions. When a game got a large overhaul, Gemini often led it: I worked the new direction out with Gemini first, then brought it to Claude to build. See "Gemini's part" below | Heavyweight Harvest (recorded); the other overhauls (my account) | One case is prompt only (S118, the cast refresh). The rest is my account |
 
 ### Generative media
 
@@ -249,6 +250,7 @@ One orchestrator, specialists with narrow tools, and a fixed order of who checks
 
 ```
 Me (genre, publish, pricing, spending, questionnaire)
+ ├─ Gemini                      outside the sessions; direction for large overhauls (my account)
  └─ Game Master (Opus)          checks every claim in Studio before accepting it
      ├─ roblox-architect        no Studio access; writes the blueprint            83 launches
      ├─ luau-scripter           the only code writer                              329
@@ -265,6 +267,26 @@ Me (genre, publish, pricing, spending, questionnaire)
 
 Each agent has one file defining its role, tools, model and the exact markers its report must
 contain. The orchestrator parses the markers and refuses a report that lacks one.
+
+**Gemini's part.** Gemini sat above the build, next to me, not inside it. It never touched Studio or
+the code. I used it in its own app to think through direction, and when a game needed a large
+overhaul, Gemini often led it: the new direction came out of a conversation with Gemini, and I
+carried it into a Claude session as my prompt. Claude's agents then planned, built and checked it.
+
+What the repository can and cannot show of this:
+
+- *Recorded, one case.* On 17 October I was using Gemini for ad ideas and it drew characters that
+  "look much better than ours" (prompt S118). I gave Claude Gemini's board as the reference. That
+  started the ad board and the Heavyweight Harvest cast refresh
+  ([`ad-mockups.md`](other-games/heavyweight-harvest/docs/prompts/ad-mockups.md); agent reports
+  v2/158 and v2/198, where the designer names the Gemini board as the reference it worked from).
+- *My account, the rest.* For the other overhauls I did not save the Gemini conversations and did not
+  name Gemini in my prompts, so those prompts read as mine alone. I cannot point to which overhauls
+  or how many. This is a gap in my record-keeping, and it is listed in
+  [`docs/submission-checklist.md`](docs/submission-checklist.md).
+
+Using a second model from a different company for direction, and a separate agent system to build,
+was deliberate: it gave me an opinion that had not been shaped by the long Claude sessions.
 
 **Why each tool where it is.**
 
@@ -398,10 +420,15 @@ Counted on 2026-12-06 from the saved session transcripts of both PCs and from th
 |---|---|---|---|
 | Scheduled task (`t-interactive-hq-sync`) | 1 prompt, 44 runs | Claude | I asked for the HQ page and its sync |
 | Scheduled wake-ups | 38 | Claude | They follow rules I set, such as "at 95% weekly usage, save progress and notify him" |
-| Session-start briefs | 6 started, 2 proposed and not started | Claude | Each session started when I approved its card; I left two cards unstarted |
+| Session-start briefs | 6 started, 2 proposed and not started | Claude; some changed by me (my account) | Each session started when I approved its card; I left two cards unstarted |
 | Messages between sessions | 19 | Claude | None; sessions coordinating Studio and reporting back |
 | Delegations to specialist agents | 1,281 | Claude (the Game Master) | The agent files and gates they follow |
 | Workflow scripts | 250 | Claude | I opted in to each multi-agent run |
+
+I changed some of these conversations heavily while they ran, the session briefs among them. That is
+my account: I do not remember which ones, and the saved transcripts keep only final wording. Where
+they can be checked, the five started briefs B2 to B6 match what Claude proposed word for word
+([`session-briefs.md`](docs/context/orchestration-prompts/session-briefs.md)).
 
 All are in [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) and
 [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/), with images in

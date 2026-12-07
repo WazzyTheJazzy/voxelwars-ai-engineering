@@ -1,6 +1,6 @@
 # Prompts that ran the work without me typing
 
-My typed prompts are in the three prompt logs one folder up. This folder holds the other prompts that started or steered work: ones a schedule fired, ones Claude wrote to open a session I approved, and ones sessions sent each other. Claude wrote the wording of all of them; what I did was ask for them, approve them, or set the rule they follow. The transcripts keep only the final wording of each, so earlier drafts are not here.
+My typed prompts are in the three prompt logs one folder up. This folder holds the other prompts that started or steered work: ones a schedule fired, ones Claude wrote to open a session I approved, and ones sessions sent each other. In the saved record Claude wrote the wording of all of them; what I did was ask for them, approve them, or set the rule they follow. I remember changing some of them heavily, the session briefs among them, but I cannot say which and the record does not show it (see `session-briefs.md`). The transcripts keep only the final wording of each, so earlier drafts are not here.
 
 | File | What | Count |
 |---|---|---|
