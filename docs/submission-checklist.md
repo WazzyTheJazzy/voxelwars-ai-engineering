@@ -38,7 +38,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 |---|---|---|
 | Real screenshots of prompts and interactions | Met for what the app still displays | `screenshots/app-window/` (577 captures, 24 sessions) |
 | Screenshots of all prompts | Met as renders | `screenshots/prompts/` (246), `screenshots/prompts-studio/` (232), `screenshots/prompts-laptop/` (55); prompts that ran without typing in `screenshots/orchestration/`. See "Gaps" |
-| Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
+| Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets; text in `docs/decision-log.md`) |
 | Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
 | Iterations: improving prompts | Met | `docs/prompt-engineering.md` section 2 |
 | Clear, purposeful prompts | Met | `docs/best-prompts.md` (twelve in full) |

@@ -200,7 +200,7 @@ as text. Replies longer than 5,200 characters are cut and say so.
 ## decisions/
 
 78 sets of questions Claude put to me with options and a recommendation, and what I chose, D001 to
-D078 on 17 pages. This is where much of my direction went: I often overruled the
+D078 on 17 pages. The same choices as text, with each option lettered and my pick marked, are in [`../docs/decision-log.md`](../docs/decision-log.md). This is where much of my direction went: I often overruled the
 recommended option. These answers are not in the prompt pages, because they were clicked or typed
 into a question card, not sent as a chat message.
 

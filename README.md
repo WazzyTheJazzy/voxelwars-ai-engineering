@@ -52,7 +52,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | Every prompt, word for word | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
 | **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 577 captures of the actual app window across 24 sessions, showing my prompts and the replies as the app draws them |
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
-| Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
+| Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/) and [`docs/decision-log.md`](docs/decision-log.md): 78 sets of options the AI put to me, with my answers |
 | Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
 | Prompts that ran on a schedule or opened a session | [`screenshots/orchestration/`](screenshots/orchestration/), [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) |
 | My best prompts, in full | [`docs/best-prompts.md`](docs/best-prompts.md) |
@@ -444,11 +444,18 @@ All are in [`docs/context/orchestration-prompts/`](docs/context/orchestration-pr
 
 | Measure | Main PC | Laptop | All |
 |---|---|---|---|
-| Questions from Claude that I answered | 162 | 10 | **172** |
-| Took the recommended option | 90 | 4 | **94** (55%) |
-| Picked a different option | 45 | 4 | **49** |
-| Wrote my own answer | 27 | 2 | **29** |
+| A/B choices Claude put to me (lettered options, usually one recommended) | 163 | 10 | **173** |
+| Took the recommended option | 91 | 4 | **95** (55%) |
+| Picked a different single option | 53 | 4 | **57** |
+| Picked several options | 6 | 0 | **6** |
+| Wrote my own answer | 8 | 2 | **10** |
+| Skipped the card and answered in chat | 5 | 0 | **5** |
 | Plans approved | 14 | 1 | **15** |
+
+Every one of these choices, with the options, Claude's recommendation and my pick, is in
+[`docs/decision-log.md`](docs/decision-log.md) (recounted on 6 December; an earlier count here was
+one short and grouped the rows differently). Five more picks I typed in chat ("B", "I like A more...")
+are listed at the top of that file.
 
 On the laptop I also rejected one plan with a written reason
 ([`other-games/hype-drop/docs/decisions/`](other-games/hype-drop/docs/decisions/)). In VoxelWars alone
@@ -529,7 +536,7 @@ changed each.
 | | Where a build is staged | My choice of the game's own private place | `CLAUDE.md`: "Aiden's choice 2026-09-25" |
 | | Which model each agent runs on | L053: "No, keep every agent on its current model." | Claude had proposed changing them |
 | Plans | One rejected with my reason; Claude rewrote it and I approved the rewrite six minutes later | "The story doesn't have any pressure or threat..." | `other-games/hype-drop/docs/decisions/` |
-| Claude's recommended answers | I took a different option, or wrote my own, in 78 of 172 questions | | `screenshots/decisions/` |
+| Claude's recommended answers | I took a different option, or wrote my own, in 78 of 173 choices | | [`docs/decision-log.md`](docs/decision-log.md), `screenshots/decisions/` |
 | A blueprint | Sent back with measured numbers | L023: "Have the architect fold the measured Phase 2 socket numbers into C1/C4 and the UI brief" | `screenshots/prompts-laptop/` page 03 |
 | Design boards and builds | Changed after I looked or played | S118 (cast), S145 (layout: "I am still unhappy"), P067 ("revert back to what we used before"), A005 ("Hat and Cape I prefer B...") | The prompt pages; the next agent report in each case |
 | The scheduled prompt | I asked for the dashboard and its daily sync | S106, S110 | `docs/context/orchestration-prompts/` |
