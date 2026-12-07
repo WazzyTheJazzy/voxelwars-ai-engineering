@@ -1,6 +1,6 @@
 # Scheduled wake-ups
 
-38 prompts the Game Master scheduled for itself, to resume work at a set time (a season opening, a review window, a check after a publish). Each was written by Claude during a session with me and fired later with nobody typing. Times are when they fired, UTC.
+38 prompts the Game Master scheduled for itself, to resume work at a set time (a season opening, a review window, a check after a publish). Each was built by Claude during a session with me, for work I had asked for or under a rule I had set, and fired later with nobody typing. Times are when they fired, UTC.
 
 ### W01 — 2026-10-23 16:24 — session 0f8eab21
 

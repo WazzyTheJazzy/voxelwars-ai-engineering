@@ -225,15 +225,16 @@ into a question card, not sent as a chat message.
 | `HubIsland.png`, `ClassesHall.png`, `ShopStall.png`, `CrateStage.png`, `Leaderboard.png`, `AutumnCorner.png`, `Textured_*.png` | Renders from the first hub direction board, made before anything was built |
 | `arena-look-*.png` | The look approved for each arena's decor |
 
-Each plan was written by Claude in plan mode from my request and approved by me before any build.
+Each plan was built with Claude in plan mode from my request and approved by me before any build.
 The images show the first 9,000 characters; the full text is in
 [`../docs/planning/approved-plans/`](../docs/planning/approved-plans/). Planning prompts of mine
 are P058, P095, P220, P226 and S088, S096, S145.
 
 ## orchestration/
 
-Prompts that started or steered work without me typing. Claude wrote the words; my part was asking for
-them, approving them or setting the rule they follow. Text in
+Prompts built from my direction that started or steered work without me typing. The thought came from
+me (I asked for them, approved them or set the rule they follow) and Claude supplied the words. The page
+headers say "written by Claude", which is the wording only. Text in
 [`../docs/context/orchestration-prompts/`](../docs/context/orchestration-prompts/).
 
 | Files | What |

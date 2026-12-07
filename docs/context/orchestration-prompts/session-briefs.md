@@ -1,6 +1,6 @@
 # Session-start briefs
 
-6 briefs that opened a new session. Claude wrote each one in the main session and proposed it as a task card; the session started when I approved the card. B1 is an earlier form of the same thing: a task chip Claude proposed, which I clicked. They are the first message of the side sessions captured in [`../../../screenshots/app-window/`](../../../screenshots/app-window/).
+6 briefs that opened a new session. Each was built by Claude in the main session from work I had asked for there, and proposed as a task card; the session started when I approved the card. B1 is an earlier form of the same thing: a task chip Claude proposed, which I clicked. They are the first message of the side sessions captured in [`../../../screenshots/app-window/`](../../../screenshots/app-window/).
 
 ## Proposed and started: what the transcripts show
 

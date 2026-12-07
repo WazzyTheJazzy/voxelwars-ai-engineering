@@ -74,7 +74,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 577 captures of the actual app window across 24 sessions, showing my prompts and the replies as the app draws them |
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/) and [`docs/decision-log.md`](docs/decision-log.md): 78 sets of options the AI put to me, with my answers |
-| Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
+| Prompts built for the specialist agents, from my requests | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
 | Prompts that ran on a schedule or opened a session | [`screenshots/orchestration/`](screenshots/orchestration/), [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) |
 | My best prompts, in full | [`docs/best-prompts.md`](docs/best-prompts.md) |
 | How prompts were improved; course practices | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) |
@@ -442,16 +442,21 @@ Counted on 2026-12-06 from the saved session transcripts of both PCs and from th
 | 60 words or more | 12 | 0 | **12** |
 | Total words | 6,232 | 729 | **6,961** |
 
-**Prompts that ran without me typing**
+**How I count authorship.** A prompt, plan or document built with an AI is mine when the thought
+came from me: I asked for it, set the rule it follows, or approved it, and I answer for the result.
+The AI supplied the wording. Each table below keeps both facts apart, so a reader can see where the
+thought came from and who produced the words.
 
-| Kind | Count | Who wrote the words | My part |
+**Prompts built from my direction, run without me typing**
+
+| Kind | Count | Wording by | Where the thought came from |
 |---|---|---|---|
-| Scheduled task (`t-interactive-hq-sync`) | 1 prompt, 44 runs | Claude | I asked for the HQ page and its sync |
-| Scheduled wake-ups | 38 | Claude | They follow rules I set, such as "at 95% weekly usage, save progress and notify him" |
-| Session-start briefs | 6 started, 2 proposed and not started | Claude; some changed by me (my account) | Each session started when I approved its card; I left two cards unstarted |
-| Messages between sessions | 19 | Claude | None; sessions coordinating Studio and reporting back |
-| Delegations to specialist agents | 1,281 | Claude (the Game Master) | The agent files and gates they follow |
-| Workflow scripts | 250 | Claude | I opted in to each multi-agent run |
+| Scheduled task (`t-interactive-hq-sync`) | 1 prompt, 44 runs | Claude | Me: I asked for the HQ page and its daily sync (S106, S110) |
+| Scheduled wake-ups | 38 | Claude | Rules I set, such as "at 95% weekly usage, save progress and notify him", and work I had asked to be resumed |
+| Session-start briefs | 6 started, 2 proposed and not started | Claude; some changed by me (my account) | Work I had asked for in the main session; each ran only when I approved its card, and I left two unstarted |
+| Messages between sessions | 19 | Claude | Sessions I started, coordinating the work I gave them. I did not direct these messages one by one |
+| Delegations to specialist agents | 1,281 | Claude (the Game Master) | Each carries out a request of mine, under the agent files and gates I approved |
+| Workflow scripts | 250 | Claude | Me: I opted in to each multi-agent run |
 
 I changed some of these conversations heavily while they ran, the session briefs among them. That is
 my account: I do not remember which ones, and the saved transcripts keep only final wording. Where
@@ -552,14 +557,15 @@ prompts". It was "say what I saw when I played".
 
 ---
 
-### Iterating on what Claude wrote
+### Iterating on what I built with Claude
 
-Claude wrote the first draft of nearly every document in this repository. Few stayed as drafted. My
+Nearly every document in this repository was built with Claude from my direction: I gave the
+thought, Claude produced a draft, and I changed it. Few stayed as drafted. My
 prompts are short because most of them are a reaction to a draft: I read or played what came back
-and said what to change. This table lists the Claude-written things I changed and the prompt that
-changed each.
+and said what to change. This table lists what was drafted, what I changed, and the prompt that
+changed it.
 
-| What Claude wrote | What I changed | My prompt or decision | Where it shows |
+| What Claude drafted for me | What I changed | My prompt or decision | Where it shows |
 |---|---|---|---|
 | The rules file and the agent files | Art direction for every game | S008: "I want all of my games as for now to be voxel" | `.claude/agents/roblox-architect.md` and `world-builder.md`: "(Aiden, 2026-09-24)" |
 | | The safety rules all agents carry | S223: "Let's allow Gacha and loot boxes, pay-for-advantage competition, streak-loss pressure, and free-text player chat" | [`CLAUDE.md`](CLAUDE.md) and eight agent files: "amended 2026-10-26 by Aiden" |
@@ -574,8 +580,7 @@ changed each.
 | This README | Reworked through my prompts on 6 December across 11 commits | Z01 onward in [`prompt-log-addendum.md`](docs/context/prompt-log-addendum.md) | This repository's commit history |
 
 In the original private repository the rules file was revised in 13 commits and the agent files in
-22 (counted from its history on 2026-12-06). Claude typed those revisions; the reasons for many came
-from me, and the dated lines above are the ones that say so in the files themselves.
+22 (counted from its history on 2026-12-06). Claude typed those revisions from my prompts and from what its own reviews found, and the dated lines above are the ones that say so in the files themselves.
 
 ## 5. Engineering reflection
 

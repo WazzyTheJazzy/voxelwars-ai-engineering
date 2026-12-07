@@ -1,6 +1,6 @@
 # Messages between sessions
 
-19 messages one Claude session sent to another (a parent steering a side session, a side session reporting back, one session asking another to release Studio). Written by Claude, not by me.
+19 messages one Claude session sent to another (a parent steering a side session, a side session reporting back, one session asking another to release Studio). Claude wrote them. They belong to sessions I started and carry the work I gave those sessions; I did not direct them one by one.
 
 ### X01 — 2026-09-28 15:57 — from "Design system extraction" to session e966fcba
 
