@@ -374,6 +374,63 @@ I also chose save format v4 against the AI's recommendation of v3, and declined 
   takedown risk for an early skin and item pack and I accepted it; from Release 3 the rule is
   mechanics only. A fresh project should set that rule on day one.
 
+### My part of the work, in numbers
+
+Counted on 2026-12-06 from the saved session transcripts of both PCs and from the state files.
+
+**What I typed**
+
+| Measure | Main PC | Laptop | All |
+|---|---|---|---|
+| Prompts | 471 | 55 | **526** |
+| Days with at least one prompt | 57 | 6 | **57** |
+| Median length (words) | 4 | 11 | **4** |
+| Mean length (words) | 12.8 | 13.3 | **12.9** |
+| Three words or fewer | 229 | 11 | **240** (46%) |
+| 25 words or more | 49 | 8 | **57** |
+| 60 words or more | 11 | 0 | **11** |
+| Total words | 6,036 | 729 | **6,765** |
+
+**What I decided**
+
+| Measure | Main PC | Laptop | All |
+|---|---|---|---|
+| Questions from Claude that I answered | 162 | 10 | **172** |
+| Took the recommended option | 90 | 4 | **94** (55%) |
+| Picked a different option | 45 | 4 | **49** |
+| Wrote my own answer | 27 | 2 | **29** |
+| Plans approved | 14 | 1 | **15** |
+
+On the laptop I also rejected one plan with a written reason
+([`other-games/hype-drop/docs/decisions/`](other-games/hype-drop/docs/decisions/)). In VoxelWars alone
+the AI put 108 numbered requests to me: 78 Studio actions, 16 on pricing, 8 on going live, 4 on the
+content questionnaire and 2 on spending.
+
+**What I did by hand in Roblox Studio and on the PC**
+
+The AI cannot save or publish a place, change Game Settings, spend money or hold a phone. Counts are
+from my own messages reporting each action, so they are a floor.
+
+| Action | About how often |
+|---|---|
+| Published a place (17 VoxelWars and 21 Heavyweight Harvest versions on record) | 37 |
+| Saved the place to Roblox | 31 |
+| Opened Studio, reopened it after a crash, or brought it to the front | 22 |
+| Closed other programs so a timed test session was valid | 15 |
+| Played or tested a build myself | 9 |
+| Woke the display so Studio would draw frames | 7 |
+| Installed or reconnected a tool connection (Studio, Meshy) | 11 |
+
+One-off actions: created each game's experience; turned on Studio API access; made the Studio test
+purchase; started the three-client local test; answered the content questionnaire; set the audience;
+renamed Giant Pumpkin to Heavyweight Harvest; made the store thumbnails; uploaded the video; published
+the ad campaign; set the Meshy budget (a 200-credit pilot, then a limit of 1,000). Still open: a
+two-player local test, and a second listening pass on the Training sounds.
+
+About 46% of my prompts are three words or fewer. Roughly 120 of the 526 report something I had just
+done by hand. My direction is in the decisions, the plans, the play notes and the longer prompts in
+[`docs/best-prompts.md`](docs/best-prompts.md).
+
 ### Prompting strategies
 
 **What worked**
