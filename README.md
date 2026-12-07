@@ -11,7 +11,7 @@ failed in a way that changed how the next was built.
 |---|---|
 | Application | **VoxelWars**: a voxel minigame network on Roblox. Six modes, bots, a hub town, a saved account, a store |
 | VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
-| The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public on Roblox), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
+| The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public: [play it on Roblox](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest)), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
 | My prompts | 533 typed, every one shown in [`screenshots/`](screenshots/); plus the scheduled, session-start and delegation prompts that ran without me typing |
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
@@ -33,7 +33,8 @@ One link per rubric line, each to the strongest single piece of evidence.
 | AI Orchestration, in practice | [`screenshots/delegation/`](screenshots/delegation/), [`screenshots/orchestration/`](screenshots/orchestration/) | The prompts the orchestrator wrote for its nine specialist agents; the scheduled task, wake-ups and session briefs that ran work with nobody typing |
 | **System Completeness** | [`docs/submission-checklist.md`](docs/submission-checklist.md) | Every assignment line, where it is met, and every gap stated plainly |
 | **Critical Reflection** | [Section 4](#4-ai-engineering-analysis) and [Section 5](#5-engineering-reflection) below | 16 AI failures, 17 times I overruled it, and what I would change |
-| The real thing | [`screenshots/app-window/`](screenshots/app-window/) and [`screenshots/app/`](screenshots/app/) | 589 captures of the actual Claude sessions; the game itself |
+| **Play one** | [Heavyweight Harvest on Roblox](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest) | The one game that is public. Built by the same agent system as VoxelWars, which is still private. Needs a Roblox account |
+| The real thing | [`screenshots/app-window/`](screenshots/app-window/) and [`screenshots/app/`](screenshots/app/) | 577 captures of the actual Claude sessions; the game itself |
 
 ## Where to find each required item
 
@@ -49,7 +50,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | Security | [`docs/security.md`](docs/security.md) |
 | AI context files | [`CLAUDE.md`](CLAUDE.md), [`.claude/agents/`](.claude/agents/), [`docs/context/`](docs/context/) |
 | Every prompt, word for word | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
-| **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 589 captures of the actual app window across 25 sessions, showing my prompts and the replies as the app draws them |
+| **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 577 captures of the actual app window across 24 sessions, showing my prompts and the replies as the app draws them |
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
 | Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |

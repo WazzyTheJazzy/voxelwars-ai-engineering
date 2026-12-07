@@ -1,6 +1,6 @@
 # Heavyweight Harvest
 
-Formerly Giant Pumpkin Weigh-Off. **Public on Roblox since 11 October 2026.**
+Formerly Giant Pumpkin Weigh-Off. **Public on Roblox since 11 October 2026:** [play it](https://www.roblox.com/games/94361761899405/Heavyweight-Harvest).
 
 **Hook:** "Your pumpkin keeps growing while you're away." Each patch holds one giant that never
 stops growing. Harvest when you like; it sells by weight. Around it: a ten-minute Weigh-Off contest,

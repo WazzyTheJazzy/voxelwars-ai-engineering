@@ -1,6 +1,6 @@
 # Real screenshots of the Claude app
 
-589 captures of the actual Claude desktop app window (Code tab), taken on 2026-12-06 from 25 of
+577 captures of the actual Claude desktop app window (Code tab), taken on 2026-12-06 from 24 of
 the sessions this project was built in. These are not renders: each is a crop of the app's own window showing the
 session title at the top, the conversation as the app draws it, and the model line at the bottom.
 
@@ -48,4 +48,3 @@ frame 001 is the oldest and the numbers run forward in time. Consecutive frames 
 | Studio | [`studio-project-organization-hq/`](studio-project-organization-hq/) | Project organization strategy | 7 | frames with my prompts | The HQ dashboard |
 | Studio | [`studio-meshy-mcp-setup/`](studio-meshy-mcp-setup/) | Meshy MCP server setup | 2 | frames with my prompts | Installing Meshy without pasting a key into chat |
 | Studio | [`studio-retention-research/`](studio-retention-research/) | Video game retention and monetization | 5 | frames with my prompts | The retention papers and the policy change |
-| Studio | [`submission-session/`](submission-session/) | Roblox games final project data collection | 12 | frames with my prompts | The session that assembled this submission; the part the app loads |

@@ -2,7 +2,7 @@
 
 ## app-window/
 
-589 real captures of the Claude desktop app, from 25 sessions. Start here. The folder has its own
+577 real captures of the Claude desktop app, from 24 sessions. Start here. The folder has its own
 [index](app-window/README.md), which says how they were taken and what they cover.
 
 Three sets of prompt pages: `prompts/` for VoxelWars, `prompts-studio/` for the games before it, and `prompts-laptop/` for the sessions on my second PC. 533 typed prompts in all. `orchestration/` holds the prompts that ran with nobody typing.

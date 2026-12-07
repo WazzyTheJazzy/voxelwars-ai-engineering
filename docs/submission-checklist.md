@@ -36,7 +36,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 
 | Requirement | Status | Where |
 |---|---|---|
-| Real screenshots of prompts and interactions | Met for what the app still displays | `screenshots/app-window/` (589 captures, 25 sessions) |
+| Real screenshots of prompts and interactions | Met for what the app still displays | `screenshots/app-window/` (577 captures, 24 sessions) |
 | Screenshots of all prompts | Met as renders | `screenshots/prompts/` (246), `screenshots/prompts-studio/` (232), `screenshots/prompts-laptop/` (55); prompts that ran without typing in `screenshots/orchestration/`. See "Gaps" |
 | Screenshots of interactions | Met as renders | `screenshots/interactions/` (54), `screenshots/decisions/` (78 sets) |
 | Screenshots for planning | Met | `screenshots/planning/` (14 plans, boards), `screenshots/decisions/` |
@@ -73,7 +73,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 
 | Gap | Why | What stands in for it |
 |---|---|---|
-| Real app captures do not reach the start of the longest sessions | The app itself says "Earlier messages aren't shown. This session is too large to load in full" | 589 real captures of everything the app still displays, plus every prompt rendered word for word and timestamped from the app's own saved transcripts |
+| Real app captures do not reach the start of the longest sessions | The app itself says "Earlier messages aren't shown. This session is too large to load in full" | 577 real captures of everything the app still displays, plus every prompt rendered word for word and timestamped from the app's own saved transcripts |
 | No prompts before 22 September 2026 | The app no longer keeps those transcripts | Five from the input history; the kickoff prompts in `docs/context/`; the decision and session logs in `docs/project-records/` |
 | No real app captures of the Hype Drop sessions | They ran on my laptop | Its 55 prompts, exported from the laptop's transcripts, are rendered in `screenshots/prompts-laptop/`; my answers and the plan I rejected are in `other-games/hype-drop/docs/decisions/` |
 | The claude.ai chat that made VoxelWars' first build is not captured | Its share link needs a sign-in | My paste of that chat's own summary is prompt P002a; its 27 scripts were reviewed in `docs/agent-reports/v1/luau-reviewer.md` |
@@ -81,7 +81,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | My changes to session briefs and conversations are not recorded | The transcripts keep only final wording; I do not remember which I changed | The comparison in `docs/context/orchestration-prompts/session-briefs.md`: the five started briefs that can be checked match Claude's proposals |
 | Personas and user stories were not written during the build | The agent system did not ask for them | Written at submission from recorded decisions, and labelled so. Listed as a lesson in README section 5 |
 | Requirements, plan, security and testing documents cover VoxelWars only | VoxelWars is the application submitted | Each other game has a README and its own blueprint, bug list and reports |
-| The game cannot be played by the grader | It is private on Roblox until I open it; Roblox limits new games to 16+ | Screenshots of the real build. Heavyweight Harvest is public |
+| The game cannot be played by the grader | It is private on Roblox until I open it; Roblox limits new games to 16+ | Screenshots of the real build. Heavyweight Harvest is public and playable: https://www.roblox.com/games/94361761899405/Heavyweight-Harvest |
 | Binary art (models, textures, sounds) is not in the repository | Size, and some sound and icon assets are Roblox library items that are not mine to redistribute | The scripts that generate the models; the asset id lists; renders in the screenshot folders |
 | A clone cannot rebuild the game by itself | The source of truth is a Roblox place; scripts are mirrored from it | `src/` holds every script; `studio-build/` holds the chunks that rebuild GUI and world |
 | Three of five tool test files do not run from a clone | They expect the original repository's folder layout | Their output from the original repository is in `docs/test-results/` |
