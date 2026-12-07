@@ -520,6 +520,14 @@ done by hand. My direction is in the decisions, the plans, the play notes and th
   identifiers, my verdict as four named problems, decisions already made, constraints written as
   prohibitions, numbered steps with a hard stop, and a definition of done that allows an honest
   partial. It points to a long brief in the repository rather than pasting it.
+- **One model to write the prompt for another.** When I knew what I wanted but not how to phrase it
+  for a builder, I gave the thought to one AI and had it shape the prompt for the next. The
+  VoxelWars kick-off prompt was built this way with Gemini and given to a claude.ai chat
+  ([G6](docs/context/gemini/gemini-06_voxelwars-kickoff-prompt.md)); on 31 October my one-line bug
+  report became a structured task the same way ([G5](screenshots/gemini/gemini-05_2026-10-31_fishing-prompt-fix.png));
+  S096 was written with Claude. I count these as my prompts. The idea, the constraints and the
+  decision to send it are mine; the AI supplied the structure. It is also why I read them before
+  sending: in G5 Gemini's structure was good and its guess at the cause was wrong.
 - **Play, then describe the symptom** (S095, S219, P039, P044, P095). These are the prompts that
   changed the product.
 - **Constraints up front.** S088 gives a time box, a size limit and a success measure in three

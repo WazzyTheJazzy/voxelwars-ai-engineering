@@ -128,6 +128,22 @@ early reports claimed more than they had checked.
 More bug threads, each with the prompt, the fix and the proof:
 [`ai-engineering-evidence.md`](ai-engineering-evidence.md) sections 4 and 5.
 
+### Having one model write the prompt for another
+
+Some of my longer prompts were built with an AI. I gave it the thought in my own words and it gave
+back a structured prompt, which I read and then sent to the model doing the work.
+
+| | My words | What the AI built from them | Where it went |
+|---|---|---|---|
+| G5, 31 Oct | "help me improve my prompt for my brainrot roblox fishing game. When pulling the fish back up they are upside down. Assets are much better. However, they don't connect to the world properly" | A task with two named issues, implementation requirements and an output request ([capture](../screenshots/gemini/gemini-05_2026-10-31_fishing-prompt-fix.png)) | A bug prompt for Hooked After Dark |
+| G6, before 28 Oct | A Minecraft-style game on Roblox that hosts fast Hypixel-style minigames (my idea; the Gemini chat is not saved) | A role, a file tree, four numbered systems and output requirements ([text](context/gemini/gemini-06_voxelwars-kickoff-prompt.md)) | The claude.ai chat that made the first VoxelWars build |
+| S096, 11 Oct | Four problems I found playing the game, and my choice of two drops | A 475-word handoff brief, written with Claude | A new Claude session |
+
+These are my prompts: the idea, the constraints and the decision to send are mine, and the AI
+supplied structure. What I learned is that structure and correctness are separate. G5's structure
+was good, but its suggested cause (a fixed 180 degree rotation) was wrong; the real cause was found
+later in Studio. G6 produced a build fast, and review then found nine HIGH defects in it.
+
 ## 3. Course practices and where each shows
 
 | Practice | What I did | Evidence |
