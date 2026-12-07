@@ -70,7 +70,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | 6. Documentation | This file and [`docs/`](docs/) |
 | Security | [`docs/security.md`](docs/security.md) |
 | AI context files | [`CLAUDE.md`](CLAUDE.md), [`.claude/agents/`](.claude/agents/), [`docs/context/`](docs/context/) |
-| Every prompt, word for word | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232). Index: [`screenshots/README.md`](screenshots/README.md) |
+| Every prompt, word for word | [`screenshots/prompts/`](screenshots/prompts/) (VoxelWars, P001 to P236) and [`screenshots/prompts-studio/`](screenshots/prompts-studio/) (the other games, S001 to S232), [`screenshots/prompts-laptop/`](screenshots/prompts-laptop/) (my laptop, L001 to L055), and seven found on a second pass (A001 to A007, the last page in `screenshots/prompts/`). 533 in all. Index: [`screenshots/README.md`](screenshots/README.md) |
 | **Real screenshots of the Claude app** | [`screenshots/app-window/`](screenshots/app-window/): 577 captures of the actual app window across 24 sessions, showing my prompts and the replies as the app draws them |
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/) and [`docs/decision-log.md`](docs/decision-log.md): 78 sets of options the AI put to me, with my answers |
