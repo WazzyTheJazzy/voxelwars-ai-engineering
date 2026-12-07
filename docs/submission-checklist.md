@@ -55,7 +55,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | All source code | Met | `src/`, `studio-build/`, `tools/`, `other-games/*/src/` |
 | All required assets | Partly. See "Gaps" | Scripts and build chunks are here; binary art is not |
 | A `/screenshots` folder | Met | `screenshots/`, with an index in `screenshots/README.md` |
-| Screenshots of the completed application | Met | `screenshots/app/` (90) |
+| Screenshots of the completed application | Met | `screenshots/app/` (103) |
 | Intermediate development steps | Met | `screenshots/development/`, `screenshots/planning/` |
 | Organised and named | Met | Numbered, dated, indexed |
 | README: project overview | Met | Section 1 |

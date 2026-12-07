@@ -286,6 +286,7 @@ The application. All taken from the real build in Studio play sessions, except t
 | `vault-look-01` to `04` | The Vault |
 | `arena-play-*.jpg` | Each of the seven arenas in play (2026-11-09) |
 | `gear-look-*.jpg` | Class gear and cards |
+| `live-2026-12-06_01` to `09` | Taken the day the game went public, in a Studio play session: hub, mode picker, classes, Bed Wars, Duels result, Sky Wars, Murder Mystery, the dressing room and effects. These are the pictures at the top of the main README |
 | `r4-wave-a_*.jpg` | Four arena captures from the Release 4 test sessions (2026-11-30), the newest pictures of the build that is live |
 | `aiden-phone-hub-v451.png` | My phone on live v451: the layout I rejected (P094) |
 | `touch-arc-01.jpg` | The phone touch buttons after Release 1 |

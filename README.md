@@ -17,25 +17,26 @@ failed in a way that changed how the next was built.
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
 | AI work records | About 1,850 agent reports and gate results across the four games |
 
-[![VoxelWars: six modes, bots fill every match](screenshots/app/thumb-1.png)](https://www.roblox.com/games/102398406188704/VoxelWars)
+[![VoxelWars: the town hub, where every player arrives](screenshots/app/live-2026-12-06_01-hub-arrival.jpg)](https://www.roblox.com/games/102398406188704/VoxelWars)
 
-<sub>The store art on the game's Roblox page, composed from the game's own renders. Click it to play. The nine pictures below are captures of the real build in play.</sub>
+<sub>The town hub. Click the picture to play. All nine pictures here were taken on 6 December 2026, the day the game went public, in a play session of the current build in Roblox Studio.</sub>
 
 <table>
 <tr>
-<td width="33%"><a href="screenshots/app/hub-look-01-arrival.jpg"><img src="screenshots/app/hub-look-01-arrival.jpg" alt="The town hub: where every player arrives"></a><br><sub>The town hub: where every player arrives</sub></td>
-<td width="33%"><a href="screenshots/app/hub-look-06-shop.jpg"><img src="screenshots/app/hub-look-06-shop.jpg" alt="Shop, training and upgrades around the square"></a><br><sub>Shop, training and upgrades around the square</sub></td>
-<td width="33%"><a href="screenshots/app/vault-look-03-chests.jpg"><img src="screenshots/app/vault-look-03-chests.jpg" alt="The Vault: chests with odds shown"></a><br><sub>The Vault: chests with odds shown</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_03-mode-picker.jpg"><img src="screenshots/app/live-2026-12-06_03-mode-picker.jpg" alt="PLAY: six modes, and bots fill every match"></a><br><sub>PLAY: six modes, and bots fill every match</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_02-classes.jpg"><img src="screenshots/app/live-2026-12-06_02-classes.jpg" alt="Eight classes, each with a kit"></a><br><sub>Eight classes, each with a kit</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="screenshots/app/gear-look-04-bedwars.jpg"><img src="screenshots/app/gear-look-04-bedwars.jpg" alt="Bed Wars, in class gear"></a><br><sub>Bed Wars, in class gear</sub></td>
-<td width="33%"><a href="screenshots/app/r4-wave-a_duels-arena.jpg"><img src="screenshots/app/r4-wave-a_duels-arena.jpg" alt="The Duels arena (30 Nov, Release 4)"></a><br><sub>The Duels arena (30 Nov, Release 4)</sub></td>
-<td width="33%"><a href="screenshots/app/r4-wave-a_murder-mystery-manor.jpg"><img src="screenshots/app/r4-wave-a_murder-mystery-manor.jpg" alt="The Murder Mystery manor (30 Nov)"></a><br><sub>The Murder Mystery manor (30 Nov)</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_04-bedwars.jpg"><img src="screenshots/app/live-2026-12-06_04-bedwars.jpg" alt="Bed Wars: my home isle and the item shop"></a><br><sub>Bed Wars: my home isle and the item shop</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_06-skywars.jpg"><img src="screenshots/app/live-2026-12-06_06-skywars.jpg" alt="Sky Wars: loot your chest, then the centre isle"></a><br><sub>Sky Wars: loot your chest, then the centre isle</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="screenshots/app/arena-play-skywars-wide.jpg"><img src="screenshots/app/arena-play-skywars-wide.jpg" alt="Sky Wars: islands and a centre isle"></a><br><sub>Sky Wars: islands and a centre isle</sub></td>
-<td width="33%"><a href="screenshots/app/late_ph2-release_cape.jpg"><img src="screenshots/app/late_ph2-release_cape.jpg" alt="The dressing room: every cosmetic on your character"></a><br><sub>The dressing room: every cosmetic on your character</sub></td>
-<td width="33%"><a href="screenshots/app/r4-wave-a_training-yard.jpg"><img src="screenshots/app/r4-wave-a_training-yard.jpg" alt="The training yard and its dummies (30 Nov)"></a><br><sub>The training yard and its dummies (30 Nov)</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_07-murder-mystery.jpg"><img src="screenshots/app/live-2026-12-06_07-murder-mystery.jpg" alt="Murder Mystery in the manor (the murderer got me)"></a><br><sub>Murder Mystery in the manor (the murderer got me)</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_05-duels-result.jpg"><img src="screenshots/app/live-2026-12-06_05-duels-result.jpg" alt="Duels: the result screen after losing to a bot"></a><br><sub>Duels: the result screen after losing to a bot</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_08-locker.jpg"><img src="screenshots/app/live-2026-12-06_08-locker.jpg" alt="The dressing room: skins, hats, capes on my character"></a><br><sub>The dressing room: skins, hats, capes on my character</sub></td>
+<td width="50%"><a href="screenshots/app/live-2026-12-06_09-locker-effects.jpg"><img src="screenshots/app/live-2026-12-06_09-locker-effects.jpg" alt="Effects: an Emerald Dust trail, live as I move"></a><br><sub>Effects: an Emerald Dust trail, live as I move</sub></td>
 </tr>
 </table>
 
