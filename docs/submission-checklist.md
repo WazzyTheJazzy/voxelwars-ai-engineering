@@ -8,7 +8,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | Requirement | Status | Where |
 |---|---|---|
 | A complete, functional application (web, mobile or desktop) | Met | VoxelWars, a Roblox game that runs on PC and phone. Live as version 806. `src/`, `screenshots/app/` |
-| More than one AI model and tool | Met | Five Claude models in ten roles; Meshy; Nano Banana 2; Blender; a local music model; Gemini; five tool bridges. README section 3 |
+| More than one AI model and tool | Met | Five Claude models in ten roles; Meshy; Nano Banana 2; Blender; a local music model; Gemini (direction, `screenshots/gemini/`); five tool bridges. README section 3 |
 | Knowing which tool to use when, and coordinating them | Met | README section 3, "How they were coordinated" and "Why each tool where it is" |
 | Prompt, context, spec and loop engineering; model selection | Met | `docs/prompt-engineering.md` section 3 |
 
@@ -77,7 +77,7 @@ Each line of the assignment, where it is met in this repository, and what is mis
 | No prompts before 22 September 2026 | The app no longer keeps those transcripts | Five from the input history; the kickoff prompts in `docs/context/`; the decision and session logs in `docs/project-records/` |
 | No real app captures of the Hype Drop sessions | They ran on my laptop | Its 55 prompts, exported from the laptop's transcripts, are rendered in `screenshots/prompts-laptop/`; my answers and the plan I rejected are in `other-games/hype-drop/docs/decisions/` |
 | The claude.ai chat that made VoxelWars' first build is not captured | Its share link needs a sign-in | My paste of that chat's own summary is prompt P002a; its 27 scripts were reviewed in `docs/agent-reports/v1/luau-reviewer.md` |
-| Gemini's part is mostly unrecorded | I used it outside these sessions, often to lead the direction of a large overhaul, and did not save those conversations or name Gemini in my prompts | One case is recorded: prompt S118 and the Gemini board Claude worked from (Heavyweight Harvest ad board and cast refresh). The rest is my own account, stated as such in README section 3 |
+| Gemini's part is recorded only for the chats I could still open | I used it outside these sessions and saved nothing at the time | Five chats published and captured on 2026-12-06 (`screenshots/gemini/`, `docs/context/gemini/`), each dated by Gemini. The kick-off prompt G6 has no chat; its Gemini origin is my account. Other overhauls I remember Gemini leading are my account |
 | My changes to session briefs and conversations are not recorded | The transcripts keep only final wording; I do not remember which I changed | The comparison in `docs/context/orchestration-prompts/session-briefs.md`: the five started briefs that can be checked match Claude's proposals |
 | Personas and user stories were not written during the build | The agent system did not ask for them | Written at submission from recorded decisions, and labelled so. Listed as a lesson in README section 5 |
 | Requirements, plan, security and testing documents cover VoxelWars only | VoxelWars is the application submitted | Each other game has a README and its own blueprint, bug list and reports |

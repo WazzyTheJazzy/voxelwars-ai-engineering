@@ -7,6 +7,20 @@
 
 Three sets of prompt pages: `prompts/` for VoxelWars, `prompts-studio/` for the games before it, and `prompts-laptop/` for the sessions on my second PC. 533 typed prompts in all. `orchestration/` holds the prompts that ran with nobody typing.
 
+## gemini/
+
+Five full-page captures of Gemini chats I used for direction, outside the Claude sessions. Each is the
+public share page as it loaded on 2026-12-06; the "Created" date on the page is Gemini's. What each
+led, and my 14 prompts in them, are in [`../docs/context/gemini/README.md`](../docs/context/gemini/README.md).
+
+| Capture | Chat created | What it is |
+|---|---|---|
+| [01](gemini/gemini-01_2026-10-16_ad-prompts.png) | 2026-10-16 | Ad prompts; the "Pumpkin Acres ad campaign" board that started the cast refresh |
+| [02](gemini/gemini-02_2026-10-21_rename-heavyweight-harvest.png) | 2026-10-21 | Renaming Giant Pumpkin Weigh-Off; I pick Heavyweight Harvest |
+| [03](gemini/gemini-03_2026-10-24_incubator-concepts.png) | 2026-10-24 | Game concepts; I drop the one I liked and ask for another set |
+| [04](gemini/gemini-04_2026-10-30_market-data-analysis.png) | 2026-10-30 | Market data on 15 top games |
+| [05](gemini/gemini-05_2026-10-31_fishing-prompt-fix.png) | 2026-10-31 | Gemini rewrites my bug prompt for Hooked After Dark; its suggested cause was wrong |
+
 ## prompts-laptop/
 
 The 55 prompts I typed on my laptop, 22 October to 2 November 2026, numbered L001 to L055 on 6 pages:

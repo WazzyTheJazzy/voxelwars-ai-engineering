@@ -212,7 +212,7 @@ stating it from memory and nothing in the repository records it.
 | **Claude Haiku** | `luau-notes`, the shared reference agent | Studio | Recorded: agent file. I found no record of it being called as an agent; the others read its file |
 | **Claude Opus 5, Fable 5.1, Fable 5.2** | Side sessions: the studio dashboard, a store page, assembling this submission | Studio | Recorded: commit trailers |
 | **Claude (claude.ai chat)** | The first VoxelWars build, 27 scripts, in one conversation | VoxelWars | Recorded: prompt P001 and the 27-script backup the reviewer then tore apart |
-| **Gemini** | My second opinion and a decision-maker on direction. I used it myself, outside the Claude sessions. When a game got a large overhaul, Gemini often led it: I worked the new direction out with Gemini first, then brought it to Claude to build. See "Gemini's part" below | Heavyweight Harvest (recorded); the other overhauls (my account) | One case is prompt only (S118, the cast refresh). The rest is my account |
+| **Gemini** | My second opinion and a decision-maker on direction. I used it myself, outside the Claude sessions. When a game got a large overhaul, Gemini often led it: I worked the new direction out with Gemini first, then brought it to Claude to build. See "Gemini's part" below | Heavyweight Harvest, VoxelWars, Hooked After Dark | Recorded: five chats captured in `screenshots/gemini/`, and prompt S118. Anything beyond those is my account |
 
 ### Generative media
 
@@ -250,7 +250,7 @@ One orchestrator, specialists with narrow tools, and a fixed order of who checks
 
 ```
 Me (genre, publish, pricing, spending, questionnaire)
- ├─ Gemini                      outside the sessions; direction for large overhauls (my account)
+ ├─ Gemini                      outside the sessions; direction for large changes (screenshots/gemini/)
  └─ Game Master (Opus)          checks every claim in Studio before accepting it
      ├─ roblox-architect        no Studio access; writes the blueprint            83 launches
      ├─ luau-scripter           the only code writer                              329
@@ -269,21 +269,26 @@ Each agent has one file defining its role, tools, model and the exact markers it
 contain. The orchestrator parses the markers and refuses a report that lacks one.
 
 **Gemini's part.** Gemini sat above the build, next to me, not inside it. It never touched Studio or
-the code. I used it in its own app to think through direction, and when a game needed a large
-overhaul, Gemini often led it: the new direction came out of a conversation with Gemini, and I
-carried it into a Claude session as my prompt. Claude's agents then planned, built and checked it.
+the code. I used it in its own app to work out direction, and several of the large changes started
+there: the new direction came out of a Gemini chat and I carried it into a Claude session as my
+prompt. Claude's agents then planned, built and checked it. Five of those chats are captured in
+[`screenshots/gemini/`](screenshots/gemini/), with an index in
+[`docs/context/gemini/`](docs/context/gemini/):
 
-What the repository can and cannot show of this:
+| Date | Gemini chat | What it led | Recorded on the Claude side |
+|---|---|---|---|
+| 16 Oct | Ad prompts; Gemini drew the "Pumpkin Acres ad campaign" board | The Heavyweight Harvest ad board and cast refresh | Prompt S118; the board is the named reference in `ad-mockups.md` and designer reports v2/158, v2/198 |
+| 21 Oct | New name for Giant Pumpkin Weigh-Off | The name Heavyweight Harvest, from Gemini's list, picked by me | Same-day sign change in the game's `state.json` |
+| 24 Oct | Game concepts for Roblox's incubator brief | The search for the next game. I dropped the concept I first liked and none was built | VoxelWars started four days later; the link is my reading |
+| before 28 Oct | The structured kick-off prompt for a Hypixel-style minigame game | The first VoxelWars build, in a claude.ai chat | Its script names match the 27-script build in `docs/agent-reports/v1/luau-reviewer.md`. No Gemini link survives; origin is my account |
+| 30 Oct | Market data on 15 top games | Research only | Nothing; I did not pass it to Claude in a prompt |
+| 31 Oct | A better prompt for the upside-down fish in Hooked After Dark | A structured bug prompt | Gemini's suggested cause was wrong; the real one is in that game's README |
 
-- *Recorded, one case.* On 17 October I was using Gemini for ad ideas and it drew characters that
-  "look much better than ours" (prompt S118). I gave Claude Gemini's board as the reference. That
-  started the ad board and the Heavyweight Harvest cast refresh
-  ([`ad-mockups.md`](other-games/heavyweight-harvest/docs/prompts/ad-mockups.md); agent reports
-  v2/158 and v2/198, where the designer names the Gemini board as the reference it worked from).
-- *My account, the rest.* For the other overhauls I did not save the Gemini conversations and did not
-  name Gemini in my prompts, so those prompts read as mine alone. I cannot point to which overhauls
-  or how many. This is a gap in my record-keeping, and it is listed in
-  [`docs/submission-checklist.md`](docs/submission-checklist.md).
+So "Gemini led the overhauls" is recorded for the ad and cast change, the rename and the VoxelWars
+kick-off, and is my account for any others; I could not find more chats. Two entries also count
+as AI output I rejected or that was wrong: on 24 Oct I told Gemini "hmm Im not liking the idea
+anymore", and on 31 Oct its fix (a fixed 180 degree rotation) would not have fixed a bug whose cause
+was a degenerate `CFrame.lookAt`.
 
 Using a second model from a different company for direction, and a separate agent system to build,
 was deliberate: it gave me an opinion that had not been shaped by the long Claude sessions.
