@@ -1,6 +1,6 @@
 # My twelve best prompts
 
-Most of my 526 prompts are short. Many are two words: "Saved it", "Published it", "Yes, as recommended". Those
+Most of my 533 prompts are short. Many are two words: "Saved it", "Published it", "Yes, as recommended". Those
 work because the standing instructions, the approved plan and the question Claude had just asked carry the context
 ([`prompt-engineering.md`](prompt-engineering.md) explains the layers). They are not where my direction shows.
 

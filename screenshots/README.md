@@ -5,7 +5,7 @@
 589 real captures of the Claude desktop app, from 25 sessions. Start here. The folder has its own
 [index](app-window/README.md), which says how they were taken and what they cover.
 
-Three sets of prompt pages: `prompts/` for VoxelWars, `prompts-studio/` for the games before it, and `prompts-laptop/` for the sessions on my second PC. 526 prompts in all.
+Three sets of prompt pages: `prompts/` for VoxelWars, `prompts-studio/` for the games before it, and `prompts-laptop/` for the sessions on my second PC. 533 typed prompts in all. `orchestration/` holds the prompts that ran with nobody typing.
 
 ## prompts-laptop/
 
@@ -215,6 +215,22 @@ Each plan was written by Claude in plan mode from my request and approved by me 
 The images show the first 9,000 characters; the full text is in
 [`../docs/planning/approved-plans/`](../docs/planning/approved-plans/). Planning prompts of mine
 are P058, P095, P220, P226 and S088, S096, S145.
+
+## orchestration/
+
+Prompts that started or steered work without me typing. Claude wrote the words; my part was asking for
+them, approving them or setting the rule they follow. Text in
+[`../docs/context/orchestration-prompts/`](../docs/context/orchestration-prompts/).
+
+| Files | What |
+|---|---|
+| `scheduled-task-01` | The standing prompt the scheduler ran 44 times (17 October to 22 November) to keep the HQ page in step |
+| `wakeups-01` to `13` | 38 prompts the Game Master scheduled for itself: usage guards, season openings, checks after a publish |
+| `briefs-01` to `06` | The briefs that opened six side sessions, each started when I approved it |
+| `messages-01` to `14` | 19 messages one session sent another |
+
+Seven typed prompts found on a second pass (A001 to A007, most typed inside side sessions) are on
+[`prompts/prompts-27_addendum-01_2026-10-22_A001-A007.png`](prompts/prompts-27_addendum-01_2026-10-22_A001-A007.png).
 
 ## delegation/
 

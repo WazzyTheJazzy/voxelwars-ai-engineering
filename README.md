@@ -13,7 +13,7 @@ failed in a way that changed how the next was built.
 | VoxelWars size | 166 Luau scripts, 159,272 lines (about 40% is test code); 500 commits, 28 Oct to 1 Dec 2026; live version v806 |
 | The other games | [Hold Fast](other-games/hold-fast/), [Heavyweight Harvest](other-games/heavyweight-harvest/) (public on Roblox), [Hype Drop](other-games/hype-drop/), [Hooked After Dark](other-games/hooked-after-dark/) |
 | All four agent-built games | 323 scripts, about 289,000 lines, 22 Sep to 1 Dec 2026 |
-| My prompts | 526, every one shown in [`screenshots/`](screenshots/) |
+| My prompts | 533 typed, every one shown in [`screenshots/`](screenshots/); plus the scheduled, session-start and delegation prompts that ran without me typing |
 | AI tools | Five Claude models in ten agent roles, plus Meshy, Nano Banana 2, Blender, a local music model, Gemini and five tool bridges (section 3) |
 | AI work records | About 1,850 agent reports and gate results across the four games |
 
@@ -30,7 +30,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | **Engineering Rigor** | [`docs/testing.md`](docs/testing.md), sections 10 and 11 | Ten defects the tests caught, then where testing failed |
 | Engineering Rigor, security | [`docs/security.md`](docs/security.md), section 4 | What code review found in AI-written code, and what was done about each finding |
 | **AI Orchestration** | [Section 3](#3-ai-models-and-tools-used) below | Every model and tool, what it was for, what shipped, and the evidence for each claim |
-| AI Orchestration, in practice | [`screenshots/delegation/`](screenshots/delegation/) | The prompts the orchestrator wrote for its nine specialist agents |
+| AI Orchestration, in practice | [`screenshots/delegation/`](screenshots/delegation/), [`screenshots/orchestration/`](screenshots/orchestration/) | The prompts the orchestrator wrote for its nine specialist agents; the scheduled task, wake-ups and session briefs that ran work with nobody typing |
 | **System Completeness** | [`docs/submission-checklist.md`](docs/submission-checklist.md) | Every assignment line, where it is met, and every gap stated plainly |
 | **Critical Reflection** | [Section 4](#4-ai-engineering-analysis) and [Section 5](#5-engineering-reflection) below | 16 AI failures, 17 times I overruled it, and what I would change |
 | The real thing | [`screenshots/app-window/`](screenshots/app-window/) and [`screenshots/app/`](screenshots/app/) | 589 captures of the actual Claude sessions; the game itself |
@@ -53,6 +53,7 @@ One link per rubric line, each to the strongest single piece of evidence.
 | Prompts with the AI's replies | [`screenshots/interactions/`](screenshots/interactions/): 54 key exchanges. All 473 as text: [`docs/context/interaction-log.md`](docs/context/interaction-log.md) |
 | Planning screenshots | [`screenshots/planning/`](screenshots/planning/): the 14 plans I approved. [`screenshots/decisions/`](screenshots/decisions/): 78 sets of options the AI put to me, with my answers |
 | Prompts the AI wrote for other AIs | [`screenshots/delegation/`](screenshots/delegation/), [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) |
+| Prompts that ran on a schedule or opened a session | [`screenshots/orchestration/`](screenshots/orchestration/), [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) |
 | My best prompts, in full | [`docs/best-prompts.md`](docs/best-prompts.md) |
 | How prompts were improved; course practices | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) |
 | Test run output | [`docs/test-results/`](docs/test-results/): 967 checks, 0 failures, 2026-12-06 |
@@ -382,14 +383,29 @@ Counted on 2026-12-06 from the saved session transcripts of both PCs and from th
 
 | Measure | Main PC | Laptop | All |
 |---|---|---|---|
-| Prompts | 471 | 55 | **526** |
+| Prompts | 478 | 55 | **533** |
 | Days with at least one prompt | 57 | 6 | **57** |
 | Median length (words) | 4 | 11 | **4** |
-| Mean length (words) | 12.8 | 13.3 | **12.9** |
-| Three words or fewer | 229 | 11 | **240** (46%) |
-| 25 words or more | 49 | 8 | **57** |
-| 60 words or more | 11 | 0 | **11** |
-| Total words | 6,036 | 729 | **6,765** |
+| Mean length (words) | 13.0 | 13.3 | **13.1** |
+| Three words or fewer | 230 | 11 | **241** (45%) |
+| 25 words or more | 51 | 8 | **59** |
+| 60 words or more | 12 | 0 | **12** |
+| Total words | 6,232 | 729 | **6,961** |
+
+**Prompts that ran without me typing**
+
+| Kind | Count | Who wrote the words | My part |
+|---|---|---|---|
+| Scheduled task (`t-interactive-hq-sync`) | 1 prompt, 44 runs | Claude | I asked for the HQ page and its sync |
+| Scheduled wake-ups | 38 | Claude | They follow rules I set, such as "at 95% weekly usage, save progress and notify him" |
+| Session-start briefs | 6 | Claude | Each session started when I approved its card |
+| Messages between sessions | 19 | Claude | None; sessions coordinating Studio and reporting back |
+| Delegations to specialist agents | 1,281 | Claude (the Game Master) | The agent files and gates they follow |
+| Workflow scripts | 250 | Claude | I opted in to each multi-agent run |
+
+All are in [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) and
+[`docs/context/delegation-prompts/`](docs/context/delegation-prompts/), with images in
+[`screenshots/orchestration/`](screenshots/orchestration/).
 
 **What I decided**
 
@@ -427,7 +443,7 @@ renamed Giant Pumpkin to Heavyweight Harvest; made the store thumbnails; uploade
 the ad campaign; set the Meshy budget (a 200-credit pilot, then a limit of 1,000). Still open: a
 two-player local test, and a second listening pass on the Training sounds.
 
-About 46% of my prompts are three words or fewer. Roughly 120 of the 526 report something I had just
+About 45% of my prompts are three words or fewer. Roughly 120 of the 533 report something I had just
 done by hand. My direction is in the decisions, the plans, the play notes and the longer prompts in
 [`docs/best-prompts.md`](docs/best-prompts.md).
 
@@ -435,7 +451,7 @@ done by hand. My direction is in the decisions, the plans, the play notes and th
 
 **What worked**
 
-- **Standing context over long prompts.** Most of my 526 prompts are short. The context was in
+- **Standing context over long prompts.** Most of my 533 prompts are short. The context was in
   [`CLAUDE.md`](CLAUDE.md), ten agent files with exact report formats, a state file each session
   resumes from, and lesson files the AI kept between sessions.
 - **A handoff prompt written with the AI.** S096 (475 words) opens a new session with exact
@@ -547,7 +563,8 @@ code or write 63,000 lines of tests.
 | [`architecture.md`](architecture.md), [`security.md`](security.md) | Root pointers to the two documents above |
 | [`docs/best-prompts.md`](docs/best-prompts.md) | Twelve prompts quoted in full, with what each shows and what came of it |
 | [`docs/prompt-engineering.md`](docs/prompt-engineering.md) | The five layers of a prompt, real before-and-after prompts, and a map of course practices to evidence |
-| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md), [`prompt-log-laptop.md`](docs/context/prompt-log-laptop.md) | All 526 prompts as text |
+| [`docs/context/prompt-log.md`](docs/context/prompt-log.md), [`prompt-log-studio.md`](docs/context/prompt-log-studio.md), [`prompt-log-laptop.md`](docs/context/prompt-log-laptop.md), [`prompt-log-addendum.md`](docs/context/prompt-log-addendum.md) | All 533 prompts as text |
+| [`docs/context/orchestration-prompts/`](docs/context/orchestration-prompts/) | The scheduled task, 38 wake-ups, 6 session briefs and 19 messages between sessions |
 | [`docs/context/interaction-log.md`](docs/context/interaction-log.md) | Every prompt with the AI's closing reply |
 | [`docs/context/delegation-prompts/`](docs/context/delegation-prompts/) | Nine sample prompts from the orchestrator to its subagents, a list of all 1,281, and a workflow script |
 | [`docs/planning/approved-plans/`](docs/planning/approved-plans/) | The 14 plans in full |
