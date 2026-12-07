@@ -101,9 +101,10 @@ first thing the AI did was check what already existed: two Hype Drop pitches wer
 they were already on Roblox.
 
 **Running it.** VoxelWars is a Roblox place, so it runs inside Roblox, not from a clone of this
-repository. The live build is v806. The experience is still set to private: Roblox restricts new
-games to a 16+ audience until they reach 250 highly engaged players, and I have not opened it yet.
-Heavyweight Harvest, the second game, is public on Roblox. The screenshots in
+repository. The live build is v806, and the experience has been public since 6 December 2026:
+[play VoxelWars](https://www.roblox.com/games/102398406188704/VoxelWars). Roblox limits new games to
+players aged 16 and over until they reach 100 highly engaged players, so a grader needs a Roblox
+account of that age. Heavyweight Harvest, the second game, is also public. The screenshots in
 [`screenshots/app/`](screenshots/app/) are of the real VoxelWars build, taken in play sessions.
 What does run from a clone is the tooling: `node tools/pipeline/tests/gates.test.mjs` and the other
 test files in that folder.
