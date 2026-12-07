@@ -514,6 +514,31 @@ prompts". It was "say what I saw when I played".
 
 ---
 
+### Iterating on what Claude wrote
+
+Claude wrote the first draft of nearly every document in this repository. Few stayed as drafted. My
+prompts are short because most of them are a reaction to a draft: I read or played what came back
+and said what to change. This table lists the Claude-written things I changed and the prompt that
+changed each.
+
+| What Claude wrote | What I changed | My prompt or decision | Where it shows |
+|---|---|---|---|
+| The rules file and the agent files | Art direction for every game | S008: "I want all of my games as for now to be voxel" | `.claude/agents/roblox-architect.md` and `world-builder.md`: "(Aiden, 2026-09-24)" |
+| | The safety rules all agents carry | S223: "Let's allow Gacha and loot boxes, pay-for-advantage competition, streak-loss pressure, and free-text player chat" | [`CLAUDE.md`](CLAUDE.md) and eight agent files: "amended 2026-10-26 by Aiden" |
+| | Where a build is staged | My choice of the game's own private place | `CLAUDE.md`: "Aiden's choice 2026-09-25" |
+| | Which model each agent runs on | L053: "No, keep every agent on its current model." | Claude had proposed changing them |
+| Plans | One rejected with my reason; Claude rewrote it and I approved the rewrite six minutes later | "The story doesn't have any pressure or threat..." | `other-games/hype-drop/docs/decisions/` |
+| Claude's recommended answers | I took a different option, or wrote my own, in 78 of 172 questions | | `screenshots/decisions/` |
+| A blueprint | Sent back with measured numbers | L023: "Have the architect fold the measured Phase 2 socket numbers into C1/C4 and the UI brief" | `screenshots/prompts-laptop/` page 03 |
+| Design boards and builds | Changed after I looked or played | S118 (cast), S145 (layout: "I am still unhappy"), P067 ("revert back to what we used before"), A005 ("Hat and Cape I prefer B...") | The prompt pages; the next agent report in each case |
+| The scheduled prompt | I asked for the dashboard and its daily sync | S106, S110 | `docs/context/orchestration-prompts/` |
+| Session briefs | Some reworded by me (my account) | | The five checkable ones match Claude's wording; see `session-briefs.md` |
+| This README | Reworked through my prompts on 6 December across 11 commits | Z01 onward in [`prompt-log-addendum.md`](docs/context/prompt-log-addendum.md) | This repository's commit history |
+
+In the original private repository the rules file was revised in 13 commits and the agent files in
+22 (counted from its history on 2026-12-06). Claude typed those revisions; the reasons for many came
+from me, and the dated lines above are the ones that say so in the files themselves.
+
 ## 5. Engineering reflection
 
 **How I would have approached this without AI.** I know, because I did it first. From June to
